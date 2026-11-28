@@ -2,6 +2,8 @@ import crypto from 'crypto';
 import { getCollections } from '@/lib/db/client';
 import { slugify } from '@/lib/validation/normalize';
 import aadharamEzhuthu100Mcqs from './aadharam-ezhuthu-100-mcqs.json';
+import documentWriterModel100Mcqs from './document-writer-model-100.json';
+import paper022RegistrationAct100Mcqs from './paper-022-registration-act-100.json';
 import type {
   QuizDocument,
   QuizVersionDocument,
@@ -443,6 +445,38 @@ export async function ensureDefaultPublishedQuiz(): Promise<void> {
         'ആധാരരചനയും ഭൂരേഖകളും ഓൺലൈൻ സേവനങ്ങളും (Q081–Q100): മുന്നാധാര ക്രമം, പട്ടികയിലെ വിവരങ്ങൾ, തിരുത്തൽ ആധാരം, പേൾ (PEARL) പോർട്ടൽ സേവനങ്ങൾ, പോക്കുവരവ്, തണ്ടപ്പേർ എന്നിവയെ ആസ്പദമാക്കിയുള്ള 20 ചോദ്യങ്ങൾ.',
       questions: all100Questions.slice(80, 100).map((q, idx) => ({ ...q, order: idx + 1 })),
     },
+    {
+      quizId: 'QUIZ-MODEL-100',
+      slug: 'kerala-document-writers-licence-exam-model-100-layman-guide',
+      topicEn: '100 Model Questions (Parts A–H Layman Concept Quiz)',
+      topicMl: '100 മാതൃകാ ചോദ്യങ്ങൾ (ഭാഗം A–H ലളിതമായ പഠന ക്വിസ്)',
+      titleEn: 'Kerala Document Writers’ Licence Exam — 100 Model Questions (Layman Concept Quiz)',
+      titleMl: 'കേരള ആധാരമെഴുത്ത് ലൈസൻസ് പരീക്ഷ — 100 മാതൃകാ ചോദ്യങ്ങൾ (ലളിതമായ പഠന ക്വിസ്)',
+      descriptionEn:
+        'Beginner & layman-friendly 100-question bilingual quiz covering Parts A to H: Registration Act Basics, Deeds (Sale, Gift, Settlement, Partition, Release, Mortgage, Lease, POA, Will), BTR, FMB, EC, Practical Drafting & 15-Point Checklist.',
+      descriptionMl:
+        'സാധാരണക്കാർക്കും തുടക്കക്കാർക്കും ആധാരമെഴുത്ത് പരീക്ഷാ ആശയങ്ങൾ ലളിതമായി പഠിക്കാൻ സഹായിക്കുന്ന 100 ചോദ്യോത്തരങ്ങൾ (ഭാഗം A മുതൽ H വരെ: തീറാധാരം, ദാനം, ധനനിശ്ചയം, ഭാഗപത്രം, ഒഴിമുറി, പണയം, പാട്ടം, മുക്ത്യാർ, വിൽപത്രം, BTR, FMB, EC).',
+      questions: (documentWriterModel100Mcqs as unknown as QuizQuestionItem[]).map((q, idx) => ({
+        ...q,
+        order: idx + 1,
+      })),
+    },
+    {
+      quizId: 'QUIZ-PAPER-022',
+      slug: 'paper-022-the-indian-registration-act-100-mcqs-final-answer-key',
+      topicEn: 'Paper 022: The Indian Registration Act (100 Official MCQs)',
+      topicMl: 'പേപ്പർ 022: ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് (100 ചോദ്യങ്ങൾ)',
+      titleEn: 'Paper 022 — The Indian Registration Act & Fee Schedule (100 MCQs)',
+      titleMl: 'പേപ്പർ 022 — ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക (100 ചോദ്യങ്ങൾ)',
+      descriptionEn:
+        'Complete 100-question bilingual test from Paper 022 (The Indian Registration Act, Kerala Registration Rules & Table of Registration Fees) with official Final Answer Key explanations.',
+      descriptionMl:
+        'പേപ്പർ 022 (ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട്, കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങൾ, ഫീസ് പട്ടിക) ഫൈനൽ ആൻസർ കീ പ്രകാരമുള്ള 100 ദ്വിഭാഷാ ചോദ്യങ്ങളും വിശദീകരണങ്ങളും.',
+      questions: (paper022RegistrationAct100Mcqs as unknown as QuizQuestionItem[]).map((q, idx) => ({
+        ...q,
+        order: idx + 1,
+      })),
+    },
   ];
 
   for (const item of aadharamQuizzesToSeed) {
@@ -479,37 +513,47 @@ export async function ensureDefaultPublishedQuiz(): Promise<void> {
   // 4. Ensure Demo Live Rooms exist:
   // - MUD207 & LIVE01 -> LRC & IGR Orders Quiz
   // - AAD100 -> Aadharam Ezhuthu 100 MCQs Live Exam Room
-  const fullAeQuiz = await quizzes.findOne({ quizId: 'QUIZ-AE-100' });
-  if (fullAeQuiz) {
-    const aeVersion = await ensureFixedQuizVersion(fullAeQuiz);
-    const existingAAD100 = await quizRooms.findOne({ roomCode: 'AAD100' });
-    if (!existingAAD100) {
-      await quizRooms
-        .insertOne({
-          roomId: 'ROOM-AAD100-DEMO',
-          roomCode: 'AAD100',
-          quizId: fullAeQuiz.quizId,
-          versionId: aeVersion.versionId,
-          version: aeVersion.version,
-          mode: 'auto_live',
-          status: 'lobby',
-          hostUserId: 'system-admin',
-          hostLoginId: 'admin.mudra',
-          capacity: 100,
-          joinLocked: false,
-          revealDurationSeconds: 6,
-          scoringRules: { ...DEFAULT_SCORING_RULES },
-          currentQuestionIndex: -1,
-          questionOpenedAt: null,
-          questionDeadlineAt: null,
-          revealStartedAt: null,
-          revealEndsAt: null,
-          transitionVersion: 1,
-          createdAt: now,
-          updatedAt: now,
-          completedAt: null,
-        })
-        .catch(() => {});
+  // - MOD100 -> 100 Model Questions (Layman Concept Quiz) Live Room
+  // - REG022 -> Paper 022 (Indian Registration Act 100 MCQs) Live Room
+  const demoRoomMappings: Array<{ roomCode: string; roomId: string; quizId: string }> = [
+    { roomCode: 'AAD100', roomId: 'ROOM-AAD100-DEMO', quizId: 'QUIZ-AE-100' },
+    { roomCode: 'MOD100', roomId: 'ROOM-MOD100-DEMO', quizId: 'QUIZ-MODEL-100' },
+    { roomCode: 'REG022', roomId: 'ROOM-REG022-DEMO', quizId: 'QUIZ-PAPER-022' },
+  ];
+
+  for (const mapping of demoRoomMappings) {
+    const targetQuiz = await quizzes.findOne({ quizId: mapping.quizId });
+    if (targetQuiz) {
+      const targetVersion = await ensureFixedQuizVersion(targetQuiz);
+      const existingRoom = await quizRooms.findOne({ roomCode: mapping.roomCode });
+      if (!existingRoom) {
+        await quizRooms
+          .insertOne({
+            roomId: mapping.roomId,
+            roomCode: mapping.roomCode,
+            quizId: targetQuiz.quizId,
+            versionId: targetVersion.versionId,
+            version: targetVersion.version,
+            mode: 'auto_live',
+            status: 'lobby',
+            hostUserId: 'system-admin',
+            hostLoginId: 'admin.mudra',
+            capacity: 100,
+            joinLocked: false,
+            revealDurationSeconds: 6,
+            scoringRules: { ...DEFAULT_SCORING_RULES },
+            currentQuestionIndex: -1,
+            questionOpenedAt: null,
+            questionDeadlineAt: null,
+            revealStartedAt: null,
+            revealEndsAt: null,
+            transitionVersion: 1,
+            createdAt: now,
+            updatedAt: now,
+            completedAt: null,
+          })
+          .catch(() => {});
+      }
     }
   }
 
@@ -1154,7 +1198,7 @@ export async function joinOrReconnectLiveRoom(params: {
   }
 
   const now = new Date();
-  const isDemoRoom = ['MUD207', 'LIVE01', 'AAD100'].includes(normalizedCode);
+  const isDemoRoom = ['MUD207', 'LIVE01', 'AAD100', 'MOD100', 'REG022'].includes(normalizedCode);
 
   // Auto-reset completed demo rooms when a new player joins so demo room codes never fail with "already ended"
   if (room.status === 'completed' && isDemoRoom) {

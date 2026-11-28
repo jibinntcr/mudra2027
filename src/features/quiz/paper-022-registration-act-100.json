@@ -1,0 +1,4102 @@
+[
+  {
+    "questionId": "Q-P022-001",
+    "order": 1,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q1",
+    "promptEn": "The District Registrar shall inspect the Sub-Registrar office ____________ in a year.",
+    "promptMl": "ജില്ലാ രജിസ്ട്രാർ ഒരു വർഷത്തിൽ സബ് രജിസ്ട്രാർ ഓഫീസ് ____________ പരിശോധിക്കണം.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Once",
+        "textMl": "ഒരിക്കൽ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Twice",
+        "textMl": "രണ്ടുതവണ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Thrice",
+        "textMl": "മൂന്ന് തവണ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയിൽ ഒന്നുമില്ല"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Under the Registration Rules, the District Registrar must inspect every Sub-Registrar Office in their district twice a year.",
+    "explanationMl": "രജിസ്ട്രേഷൻ ചട്ടങ്ങൾ പ്രകാരം ജില്ലാ രജിസ്ട്രാർ തന്റെ കീഴിലുള്ള സബ് രജിസ്ട്രാർ ഓഫീസുകൾ വർഷത്തിൽ രണ്ടുതവണ (Twice) പരിശോധിക്കണം.",
+    "laymanTipEn": "Under the Registration Rules, the District Registrar must inspect every Sub-Registrar Office in their district twice a year.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ചട്ടങ്ങൾ പ്രകാരം ജില്ലാ രജിസ്ട്രാർ തന്റെ കീഴിലുള്ള സബ് രജിസ്ട്രാർ ഓഫീസുകൾ വർഷത്തിൽ രണ്ടുതവണ (Twice) പരിശോധിക്കണം.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-002",
+    "order": 2,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q2",
+    "promptEn": "Book 5 is the register of:",
+    "promptMl": "പുസ്തകം 5 (Book 5) എന്തിന്റെ രജിസ്റ്റർ ആണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Record of reasons for refusal to register",
+        "textMl": "രജിസ്റ്റർ ചെയ്യാൻ വിസമ്മതിച്ചതിന്റെ കാരണങ്ങളുടെ രേഖ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Deposit of wills",
+        "textMl": "വിൽപത്രങ്ങൾ നിക്ഷേപിക്കൽ (Deposit of Wills)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Wills",
+        "textMl": "വിൽപത്രങ്ങൾ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Miscellaneous Register",
+        "textMl": "പലവക രജിസ്റ്റർ"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Under Section 51 of the Registration Act 1908, Book 5 is the Register of Deposit of Wills (kept only in the District Registrar’s Office).",
+    "explanationMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 51 പ്രകാരം ബുക്ക് 5 എന്നത് സീൽ ചെയ്ത കവറിലുള്ള വിൽപത്രങ്ങൾ നിക്ഷേപിക്കുന്ന രജിസ്റ്ററാണ് (Register of Deposit of Wills).",
+    "laymanTipEn": "Under Section 51 of the Registration Act 1908, Book 5 is the Register of Deposit of Wills (kept only in the District Registrar’s Office).",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 51 പ്രകാരം ബുക്ക് 5 എന്നത് സീൽ ചെയ്ത കവറിലുള്ള വിൽപത്രങ്ങൾ നിക്ഷേപിക്കുന്ന രജിസ്റ്ററാണ് (Register of Deposit of Wills).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-003",
+    "order": 3,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q3",
+    "promptEn": "Memo fee is assessed as per Article:",
+    "promptMl": "മെമ്മോ ഫീസ് (Memo fee) ഏത് ആർട്ടിക്കിൾ പ്രകാരമാണ് കണക്കാക്കുന്നത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "XI(1)",
+        "textMl": "XI(1)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "VI(a)",
+        "textMl": "VI(a)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "VII(1)",
+        "textMl": "VII(1)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "IV(1)",
+        "textMl": "IV(1)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "In the Table of Registration Fees, Memo fee is assessed under Article IV(1).",
+    "explanationMl": "രജിസ്ട്രേഷൻ ഫീസ് പട്ടികയിലെ ആർട്ടിക്കിൾ IV(1) പ്രകാരമാണ് മെമ്മോ ഫീസ് കണക്കാക്കുന്നത്.",
+    "laymanTipEn": "In the Table of Registration Fees, Memo fee is assessed under Article IV(1).",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ഫീസ് പട്ടികയിലെ ആർട്ടിക്കിൾ IV(1) പ്രകാരമാണ് മെമ്മോ ഫീസ് കണക്കാക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-004",
+    "order": 4,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q4",
+    "promptEn": "Chapter III of the Kerala Registration Rules deals with:",
+    "promptMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ അദ്ധ്യായം III എന്തിനെക്കുറിച്ചാണ് പ്രതിപാദിക്കുന്നത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Power of attorney",
+        "textMl": "പവർ ഓഫ് അറ്റോർണി"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Attendance at private residence",
+        "textMl": "സ്വകാര്യ വസതിയിൽ ഹാജർ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Seals",
+        "textMl": "മുദ്രകൾ (Seals)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Presentation of documents",
+        "textMl": "രേഖകളുടെ അവതരണം"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "Chapter III of the Registration Rules deals with official Seals of Registering Officers.",
+    "explanationMl": "രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ മൂന്നാം അദ്ധ്യായം രജിസ്ട്രേഷൻ ഓഫീസർമാരുടെ ഔദ്യോഗിക മുദ്രകളെ (Seals) കുറിച്ചാണ് പറയുന്നത്.",
+    "laymanTipEn": "Chapter III of the Registration Rules deals with official Seals of Registering Officers.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ മൂന്നാം അദ്ധ്യായം രജിസ്ട്രേഷൻ ഓഫീസർമാരുടെ ഔദ്യോഗിക മുദ്രകളെ (Seals) കുറിച്ചാണ് പറയുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-005",
+    "order": 5,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q5",
+    "promptEn": "Who shall assign the page numbers to the true copy of the documents admitted to registration?",
+    "promptMl": "രജിസ്ട്രേഷനായി അംഗീകരിച്ച രേഖകളുടെ യഥാർത്ഥ പകർപ്പിന് (True Copy) പേജ് നമ്പറുകൾ ആരാണ് നൽകേണ്ടത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Senior Clerk",
+        "textMl": "സീനിയർ ക്ലർക്ക്"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Junior Superintendent",
+        "textMl": "ജൂനിയർ സൂപ്രണ്ട്"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Office Attendant",
+        "textMl": "ഓഫീസ് അറ്റൻഡന്റ്"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Sub Registrar",
+        "textMl": "സബ് രജിസ്ട്രാർ"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "The Sub-Registrar (Registering Officer) personally assigns and authenticates the page numbers on the true copy admitted to registration.",
+    "explanationMl": "രജിസ്ട്രേഷനായി സ്വീകരിച്ച രേഖകളുടെ ട്രൂ കോപ്പിക്ക് (യഥാർത്ഥ പകർപ്പിന്) പേജ് നമ്പറുകൾ നൽകേണ്ടത് സബ് രജിസ്ട്രാർ ആണ്.",
+    "laymanTipEn": "The Sub-Registrar (Registering Officer) personally assigns and authenticates the page numbers on the true copy admitted to registration.",
+    "laymanTipMl": "രജിസ്ട്രേഷനായി സ്വീകരിച്ച രേഖകളുടെ ട്രൂ കോപ്പിക്ക് (യഥാർത്ഥ പകർപ്പിന്) പേജ് നമ്പറുകൾ നൽകേണ്ടത് സബ് രജിസ്ട്രാർ ആണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-006",
+    "order": 6,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q6",
+    "promptEn": "What is the fine for the regulation of delay in presentation of a document where the delay is 25 days (after the initial 4 months)?",
+    "promptMl": "25 ദിവസത്തെ കാലതാമസമുള്ള ഒരു രേഖയുടെ അവതരണത്തിലെ കാലതാമസം മാപ്പാക്കുന്നതിനുള്ള പിഴ എന്താണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "A fine equal to three times the registration fee",
+        "textMl": "രജിസ്ട്രേഷൻ ഫീസിന്റെ മൂന്നിരട്ടിക്ക് തുല്യമായ പിഴ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "A fine equal to two times the registration fee",
+        "textMl": "രജിസ്ട്രേഷൻ ഫീസിന്റെ ഇരട്ടിക്ക് തുല്യമായ പിഴ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "A fine equal to five times the registration fee",
+        "textMl": "രജിസ്ട്രേഷൻ ഫീസിന്റെ അഞ്ചിരട്ടിക്ക് തുല്യമായ പിഴ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "A fine equal to four times the registration fee",
+        "textMl": "രജിസ്ട്രേഷൻ ഫീസിന്റെ നാലിരട്ടിക്ക് തുല്യമായ പിഴ"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Where the delay in presentation does not exceed one month (e.g., 25 days), the fine under Section 25 rules is two times the registration fee.",
+    "explanationMl": "ഒരു മാസത്തിൽ കവിയാത്ത കാലതാമസത്തിന് (25 ദിവസം) രജിസ്ട്രേഷൻ ഫീസിന്റെ രണ്ടിരട്ടിക്ക് (Two times) തുല്യമായ പിഴയാണ് ഈടാക്കുന്നത്.",
+    "laymanTipEn": "Where the delay in presentation does not exceed one month (e.g., 25 days), the fine under Section 25 rules is two times the registration fee.",
+    "laymanTipMl": "ഒരു മാസത്തിൽ കവിയാത്ത കാലതാമസത്തിന് (25 ദിവസം) രജിസ്ട്രേഷൻ ഫീസിന്റെ രണ്ടിരട്ടിക്ക് (Two times) തുല്യമായ പിഴയാണ് ഈടാക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-007",
+    "order": 7,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q7",
+    "promptEn": "Report of private attendance of the Sub-Registrar shall be sent to the Registrar within ____________.",
+    "promptMl": "സബ് രജിസ്ട്രാറുടെ സ്വകാര്യ ഹാജർ (Private Attendance) റിപ്പോർട്ട് ____________ നുള്ളിൽ രജിസ്ട്രാർക്ക് അയയ്ക്കണം.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Five days",
+        "textMl": "അഞ്ച് ദിവസം"
+      },
+      {
+        "optionId": "B",
+        "textEn": "24 hours",
+        "textMl": "24 മണിക്കൂർ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "7 days",
+        "textMl": "7 ദിവസം"
+      },
+      {
+        "optionId": "D",
+        "textEn": "14 days",
+        "textMl": "14 ദിവസം"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Whenever a Sub-Registrar attends a private residence, the report must be dispatched to the District Registrar within 24 hours.",
+    "explanationMl": "സബ് രജിസ്ട്രാർ സ്വകാര്യ വസതിയിൽ പോയി രജിസ്ട്രേഷൻ നടത്തിയാൽ 24 മണിക്കൂറിനുള്ളിൽ ജില്ലാ രജിസ്ട്രാർക്ക് റിപ്പോർട്ട് അയയ്ക്കണം.",
+    "laymanTipEn": "Whenever a Sub-Registrar attends a private residence, the report must be dispatched to the District Registrar within 24 hours.",
+    "laymanTipMl": "സബ് രജിസ്ട്രാർ സ്വകാര്യ വസതിയിൽ പോയി രജിസ്ട്രേഷൻ നടത്തിയാൽ 24 മണിക്കൂറിനുള്ളിൽ ജില്ലാ രജിസ്ട്രാർക്ക് റിപ്പോർട്ട് അയയ്ക്കണം.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-008",
+    "order": 8,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q8",
+    "promptEn": "As per the Registration Act 1908 (Section 81), what is the maximum term of punishment for incorrectly endorsing, copying, translating, or registering a document with intent to injure?",
+    "promptMl": "1908-ലെ രജിസ്ട്രേഷൻ ആക്ട് പ്രകാരം, ആർക്കെങ്കിലും ദോഷം വരുത്തണമെന്ന ഉദ്ദേശ്യത്തോടെ തെറ്റായി പകർത്തുകയോ വിവർത്തനം ചെയ്യുകയോ രജിസ്റ്റർ ചെയ്യുകയോ ചെയ്താലുള്ള ശിക്ഷ എന്താണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Three years imprisonment",
+        "textMl": "മൂന്ന് വർഷം തടവ്"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Seven years imprisonment",
+        "textMl": "ഏഴ് വർഷം തടവ്"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Six years imprisonment",
+        "textMl": "ആറ് വർഷം തടവ്"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Under Section 81 and Section 82 of the Registration Act 1908, offences committed with intent to cause injury carry imprisonment up to 7 years, or fine, or both.",
+    "explanationMl": "രജിസ്ട്രേഷൻ നിയമം വകുപ്പ് 81/82 പ്രകാരം ഏഴ് വർഷം വരെ തടവ് (Seven years imprisonment) ലഭിക്കാവുന്ന കുറ്റമാണിത്.",
+    "laymanTipEn": "Under Section 81 and Section 82 of the Registration Act 1908, offences committed with intent to cause injury carry imprisonment up to 7 years, or fine, or both.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ നിയമം വകുപ്പ് 81/82 പ്രകാരം ഏഴ് വർഷം വരെ തടവ് (Seven years imprisonment) ലഭിക്കാവുന്ന കുറ്റമാണിത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-009",
+    "order": 9,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q9",
+    "promptEn": "Which of the following is/are valid reasons for refusal of registration of a document?",
+    "promptMl": "രേഖയുടെ രജിസ്ട്രേഷൻ നിരസിക്കുന്നതിനുള്ള കാരണങ്ങൾ ഏതാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Description of property is insufficient",
+        "textMl": "സ്വത്തിന്റെ വിവരണം അപര്യാപ്തമാണ്"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Document is presented after the prescribed time",
+        "textMl": "നിശ്ചിത സമയത്തിന് ശേഷം രേഖ അവതരിപ്പിക്കുന്നു"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Presented by a person who has no right to present it",
+        "textMl": "അവതരിപ്പിക്കാൻ അവകാശമില്ലാത്ത ഒരു വ്യക്തി അവതരിപ്പിക്കുന്നു"
+      },
+      {
+        "optionId": "D",
+        "textEn": "All the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Insufficient property description (Sec 21), presentation after time limit (Sec 23/25), and presentation by an unauthorized person (Sec 32) are all valid grounds for refusing registration.",
+    "explanationMl": "സ്വത്തിന്റെ വിവരണം അപര്യാപ്തമായിരിക്കുക, സമയപരിധി കഴിയുക, അവകാശമില്ലാത്ത ആൾ ഹാജരാക്കുക എന്നിവയെല്ലാം രജിസ്ട്രേഷൻ നിരസിക്കാനുള്ള കാരണങ്ങളാണ്.",
+    "laymanTipEn": "Insufficient property description (Sec 21), presentation after time limit (Sec 23/25), and presentation by an unauthorized person (Sec 32) are all valid grounds for refusing registration.",
+    "laymanTipMl": "സ്വത്തിന്റെ വിവരണം അപര്യാപ്തമായിരിക്കുക, സമയപരിധി കഴിയുക, അവകാശമില്ലാത്ത ആൾ ഹാജരാക്കുക എന്നിവയെല്ലാം രജിസ്ട്രേഷൻ നിരസിക്കാനുള്ള കാരണങ്ങളാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-010",
+    "order": 10,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q10",
+    "promptEn": "The Table of Registration Fees in Kerala came into existence with effect from ______________.",
+    "promptMl": "കേരളത്തിലെ രജിസ്ട്രേഷൻ ഫീസ് പട്ടിക ______________ മുതൽ പ്രാബല്യത്തിൽ വന്നു.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "1 January 1978",
+        "textMl": "1978 ജനുവരി 1"
+      },
+      {
+        "optionId": "B",
+        "textEn": "1 April 1978",
+        "textMl": "1978 ഏപ്രിൽ 1"
+      },
+      {
+        "optionId": "C",
+        "textEn": "1 January 1979",
+        "textMl": "1979 ജനുവരി 1"
+      },
+      {
+        "optionId": "D",
+        "textEn": "1 April 1979",
+        "textMl": "1979 ഏപ്രിൽ 1"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The revised Table of Registration Fees came into effect from 1 January 1978.",
+    "explanationMl": "1978 ജനുവരി 1 മുതലാണ് ഈ ഫീസ് പട്ടിക പ്രാബല്യത്തിൽ വന്നത്.",
+    "laymanTipEn": "The revised Table of Registration Fees came into effect from 1 January 1978.",
+    "laymanTipMl": "1978 ജനുവരി 1 മുതലാണ് ഈ ഫീസ് പട്ടിക പ്രാബല്യത്തിൽ വന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-011",
+    "order": 11,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q11",
+    "promptEn": "Who shall arrange for the supply of books and forms required for use of subordinate registration officers?",
+    "promptMl": "സബോർഡിനേറ്റ് ഓഫീസറുടെ ഉപയോഗത്തിന് ആവശ്യമായ പുസ്തകങ്ങളും ഫോമും ആരാണ് വിതരണം ചെയ്യേണ്ടത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "District Registrar",
+        "textMl": "ജില്ലാ രജിസ്ട്രാർ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Deputy Inspector General",
+        "textMl": "ഡെപ്യൂട്ടി ഇൻസ്പെക്ടർ ജനറൽ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Inspector General of Registration",
+        "textMl": "ഇൻസ്പെക്ടർ ജനറൽ ഓഫ് രജിസ്ട്രേഷൻ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "State Government",
+        "textMl": "സംസ്ഥാന സർക്കാർ"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "The Inspector General of Registration (IGR) arranges the supply of prescribed register books and forms to registration offices.",
+    "explanationMl": "ഇൻസ്പെക്ടർ ജനറൽ ഓഫ് രജിസ്ട്രേഷൻ (IGR) ആണ് രജിസ്റ്റർ പുസ്തകങ്ങളും ഫോമുകളും വിതരണം ചെയ്യുന്നതിനുള്ള ക്രമീകരണം ചെയ്യുന്നത്.",
+    "laymanTipEn": "The Inspector General of Registration (IGR) arranges the supply of prescribed register books and forms to registration offices.",
+    "laymanTipMl": "ഇൻസ്പെക്ടർ ജനറൽ ഓഫ് രജിസ്ട്രേഷൻ (IGR) ആണ് രജിസ്റ്റർ പുസ്തകങ്ങളും ഫോമുകളും വിതരണം ചെയ്യുന്നതിനുള്ള ക്രമീകരണം ചെയ്യുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-012",
+    "order": 12,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q12",
+    "promptEn": "Fee for registration of a Will is assessed as per Article:",
+    "promptMl": "ഒരു വിൽപത്രം രജിസ്റ്റർ ചെയ്യുന്നതിനുള്ള ഫീസ് ഏത് ആർട്ടിക്കിൾ പ്രകാരമാണ് കണക്കാക്കുന്നത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "V(2)",
+        "textMl": "V(2)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "VI(1)",
+        "textMl": "VI(1)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "XI(1)",
+        "textMl": "XI(1)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "V(1)",
+        "textMl": "V(1)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The fee for registering a Will is assessed under Article V(2) of the Table of Registration Fees.",
+    "explanationMl": "വിൽപത്രം രജിസ്റ്റർ ചെയ്യുന്നതിനുള്ള ഫീസ് ഫീസ് പട്ടികയിലെ ആർട്ടിക്കിൾ V(2) പ്രകാരമാണ് കണക്കാക്കുന്നത്.",
+    "laymanTipEn": "The fee for registering a Will is assessed under Article V(2) of the Table of Registration Fees.",
+    "laymanTipMl": "വിൽപത്രം രജിസ്റ്റർ ചെയ്യുന്നതിനുള്ള ഫീസ് ഫീസ് പട്ടികയിലെ ആർട്ടിക്കിൾ V(2) പ്രകാരമാണ് കണക്കാക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-013",
+    "order": 13,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q13",
+    "promptEn": "For every true copy of the documents presented for registration, extra fees shall be levied for every additional sheet above the first ___________ sheets.",
+    "promptMl": "രജിസ്ട്രേഷനായി ഹാജരാക്കുന്ന രേഖകളുടെ ഓരോ യഥാർത്ഥ പകർപ്പിനും, ആദ്യത്തെ ___________ ഷീറ്റുകൾക്ക് മുകളിലുള്ള ഓരോ അധിക ഷീറ്റിനും അധിക ഫീസ് ഈടാക്കും.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "One",
+        "textMl": "ഒന്ന്"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Five",
+        "textMl": "അഞ്ച്"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Four",
+        "textMl": "നാല്"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവ ഒന്നുമില്ല"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "As per the Final Answer Key for Paper 022, Option D (None of the above — standard rule is above the first 3 sheets) is the correct answer.",
+    "explanationMl": "പേപ്പർ 022 ഫൈനൽ ആൻസർ കീ പ്രകാരം Option D (മുകളിൽ പറഞ്ഞവ ഒന്നുമില്ല) ആണ് ശരിയുത്തരം.",
+    "laymanTipEn": "As per the Final Answer Key for Paper 022, Option D (None of the above — standard rule is above the first 3 sheets) is the correct answer.",
+    "laymanTipMl": "പേപ്പർ 022 ഫൈനൽ ആൻസർ കീ പ്രകാരം Option D (മുകളിൽ പറഞ്ഞവ ഒന്നുമില്ല) ആണ് ശരിയുത്തരം.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-014",
+    "order": 14,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q14",
+    "promptEn": "Form of Application for cancellation of documents is included in __________.",
+    "promptMl": "രേഖകൾ റദ്ദാക്കുന്നതിനുള്ള അപേക്ഷാ ഫോം __________-ൽ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Appendix VI",
+        "textMl": "അനുബന്ധം VI"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Appendix XI",
+        "textMl": "അനുബന്ധം XI"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Appendix XII",
+        "textMl": "അനുബന്ധം XII"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Appendix XV",
+        "textMl": "അനുബന്ധം XV"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "The application form for cancellation is prescribed in Appendix XI of the Registration Rules.",
+    "explanationMl": "രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ അനുബന്ധം XI (Appendix XI)-ലാണ് ഇത് ഉൾപ്പെടുത്തിയിരിക്കുന്നത്.",
+    "laymanTipEn": "The application form for cancellation is prescribed in Appendix XI of the Registration Rules.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ അനുബന്ധം XI (Appendix XI)-ലാണ് ഇത് ഉൾപ്പെടുത്തിയിരിക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-015",
+    "order": 15,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q15",
+    "promptEn": "Which of the following documents has optional registration under Section 18?",
+    "promptMl": "താഴെ പറയുന്നവയിൽ ഏത് രേഖയുടെ രജിസ്ട്രേഷനാണ് ഓപ്ഷണൽ (ഐച്ഛികം)?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Instrument of Gift of immovable property",
+        "textMl": "സ്ഥാവര വസ്തുക്കളുടെ ദാനാധാരം"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Leases of immovable property from year to year",
+        "textMl": "വർഷംതോറുമുള്ള സ്ഥാവര വസ്തുക്കളുടെ പാട്ടം"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Wills",
+        "textMl": "വിൽപത്രങ്ങൾ (Wills)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Power of Attorney transferring immovable property over Rs.100",
+        "textMl": "പവർ ഓഫ് അറ്റോർണി"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "Under Section 18(e) of the Registration Act 1908, registration of Wills is optional.",
+    "explanationMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 18 പ്രകാരം വിൽപത്രങ്ങൾ (Wills) രജിസ്റ്റർ ചെയ്യുന്നത് ഓപ്ഷണൽ (ഐച്ഛികം) ആണ്.",
+    "laymanTipEn": "Under Section 18(e) of the Registration Act 1908, registration of Wills is optional.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 18 പ്രകാരം വിൽപത്രങ്ങൾ (Wills) രജിസ്റ്റർ ചെയ്യുന്നത് ഓപ്ഷണൽ (ഐച്ഛികം) ആണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-016",
+    "order": 16,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q16",
+    "promptEn": "Which of the following documents is registered in Book III?",
+    "promptMl": "താഴെ പറയുന്നവയിൽ ഏത് രേഖയാണ് ബുക്ക് III-ൽ രജിസ്റ്റർ ചെയ്യുന്നത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Gift",
+        "textMl": "ദാനാധാരം"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Power of Attorney",
+        "textMl": "പവർ ഓഫ് അറ്റോർണി"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Mortgage",
+        "textMl": "പണയാധാരം"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Authority to Adopt (and Wills)",
+        "textMl": "ദത്തെടുക്കാനുള്ള അധികാരപത്രം (Authority to Adopt)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Under Section 51 of the Registration Act, Book 3 is the Register of Wills and Authorities to Adopt.",
+    "explanationMl": "രജിസ്ട്രേഷൻ നിയമം വകുപ്പ് 51 പ്രകാരം വിൽപത്രങ്ങളും ദത്തെടുക്കാനുള്ള അധികാരപത്രവും (Authority to Adopt) ബുക്ക് 3-ലാണ് രജിസ്റ്റർ ചെയ്യുന്നത്.",
+    "laymanTipEn": "Under Section 51 of the Registration Act, Book 3 is the Register of Wills and Authorities to Adopt.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ നിയമം വകുപ്പ് 51 പ്രകാരം വിൽപത്രങ്ങളും ദത്തെടുക്കാനുള്ള അധികാരപത്രവും (Authority to Adopt) ബുക്ക് 3-ലാണ് രജിസ്റ്റർ ചെയ്യുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-017",
+    "order": 17,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q17",
+    "promptEn": "Every year in ___________ a list of unclaimed documents which are to be destroyed in the succeeding year shall be published in the Gazette.",
+    "promptMl": "ഓരോ വർഷവും ___________ മാസത്തിൽ തുടർന്നുള്ള വർഷത്തിൽ നശിപ്പിക്കേണ്ട ക്ലെയിം ചെയ്യാത്ത രേഖകളുടെ ലിസ്റ്റ് ഗസറ്റിൽ പ്രസിദ്ധീകരിക്കും.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "March",
+        "textMl": "മാർച്ച്"
+      },
+      {
+        "optionId": "B",
+        "textEn": "April",
+        "textMl": "ഏപ്രിൽ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "September",
+        "textMl": "സെപ്റ്റംബർ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "December",
+        "textMl": "ഡിസംബർ"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "Every year in September, the list of unclaimed documents proposed to be destroyed under Section 85 is published in the Gazette.",
+    "explanationMl": "എല്ലാ വർഷവും സെപ്റ്റംബർ (September) മാസത്തിലാണ് ഉടമകൾ കൈപ്പറ്റാത്ത നശിപ്പിക്കേണ്ട രേഖകളുടെ പട്ടിക ഗസറ്റിൽ പ്രസിദ്ധീകരിക്കുന്നത്.",
+    "laymanTipEn": "Every year in September, the list of unclaimed documents proposed to be destroyed under Section 85 is published in the Gazette.",
+    "laymanTipMl": "എല്ലാ വർഷവും സെപ്റ്റംബർ (September) മാസത്തിലാണ് ഉടമകൾ കൈപ്പറ്റാത്ത നശിപ്പിക്കേണ്ട രേഖകളുടെ പട്ടിക ഗസറ്റിൽ പ്രസിദ്ധീകരിക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-018",
+    "order": 18,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q18",
+    "promptEn": "Compulsory affixing of photograph and thumb-impression of executants is dealt with in:",
+    "promptMl": "ആധാരത്തിൽ ഫോട്ടോ നിർബന്ധമായും ഒട്ടിക്കേണ്ടത് രജിസ്ട്രേഷൻ ആക്ടിലെ ഏത് വകുപ്പിലാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Section 26 A",
+        "textMl": "സെക്ഷൻ 26 A"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Section 82 (B)",
+        "textMl": "സെക്ഷൻ 82 (B)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Section 32 A",
+        "textMl": "സെക്ഷൻ 32 A"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Section 33 A",
+        "textMl": "സെക്ഷൻ 33 A"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "Section 32A of the Registration Act 1908 mandates affixing passport-size photographs and fingerprints of executants (and claimants in conveyances).",
+    "explanationMl": "രജിസ്ട്രേഷൻ ആക്ട് സെക്ഷൻ 32 A പ്രകാരമാണ് ആധാരങ്ങളിൽ ഫോട്ടോയും വിരലടയാളവും നിർബന്ധമാക്കിയിട്ടുള്ളത്.",
+    "laymanTipEn": "Section 32A of the Registration Act 1908 mandates affixing passport-size photographs and fingerprints of executants (and claimants in conveyances).",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ആക്ട് സെക്ഷൻ 32 A പ്രകാരമാണ് ആധാരങ്ങളിൽ ഫോട്ടോയും വിരലടയാളവും നിർബന്ധമാക്കിയിട്ടുള്ളത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-019",
+    "order": 19,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q19",
+    "promptEn": "What is the maximum fee for ratification of a sale deed previously registered?",
+    "promptMl": "മുമ്പ് രജിസ്റ്റർ ചെയ്ത ഒരു സെയിൽ ഡീഡിന്റെ അംഗീകാരത്തിനുള്ള (Ratification) പരമാവധി ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 200/-",
+        "textMl": "രൂപ 200/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "As per the Kerala Table of Registration Fees, the maximum fee for a ratification deed is Rs. 525/-.",
+    "explanationMl": "മുമ്പ് രജിസ്റ്റർ ചെയ്ത ആധാരത്തിന്റെ Ratification ഡീഡിനുള്ള പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 525 രൂപയാണ്.",
+    "laymanTipEn": "As per the Kerala Table of Registration Fees, the maximum fee for a ratification deed is Rs. 525/-.",
+    "laymanTipMl": "മുമ്പ് രജിസ്റ്റർ ചെയ്ത ആധാരത്തിന്റെ Ratification ഡീഡിനുള്ള പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 525 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-020",
+    "order": 20,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q20",
+    "promptEn": "Which of the following documents has optional registration?",
+    "promptMl": "താഴെ പറയുന്നവയിൽ ഏത് രേഖയുടെ രജിസ്ട്രേഷനാണ് ഓപ്ഷണൽ?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Instrument of Gift of immovable property",
+        "textMl": "സ്ഥാവര വസ്തുക്കളുടെ ദാനാധാരം"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Leases exceeding one year",
+        "textMl": "ഒരു വർഷത്തിൽ കൂടുതലുള്ള പാട്ടങ്ങൾ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Sale of immovable property of the value of One hundred rupees and upwards",
+        "textMl": "നൂറ് രൂപയും അതിൽ കൂടുതലുമുള്ള സ്ഥാവര വസ്തുക്കളുടെ വിൽപ്പന"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Gifts of immovable property, leases exceeding 1 year, and sales of immovable property of Rs.100 or more are all compulsorily registrable under Section 17. Hence, None of the above is optional.",
+    "explanationMl": "മുകളിൽ പറഞ്ഞ മൂന്നും വകുപ്പ് 17 പ്രകാരം നിർബന്ധമായും രജിസ്റ്റർ ചെയ്യേണ്ടവയാണ്. അതിനാൽ \"മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല\" (Option D) ആണ് ശരിയുത്തരം.",
+    "laymanTipEn": "Gifts of immovable property, leases exceeding 1 year, and sales of immovable property of Rs.100 or more are all compulsorily registrable under Section 17. Hence, None of the above is optional.",
+    "laymanTipMl": "മുകളിൽ പറഞ്ഞ മൂന്നും വകുപ്പ് 17 പ്രകാരം നിർബന്ധമായും രജിസ്റ്റർ ചെയ്യേണ്ടവയാണ്. അതിനാൽ \"മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല\" (Option D) ആണ് ശരിയുത്തരം.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-021",
+    "order": 21,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q21",
+    "promptEn": "Which of the following books and files may NOT be preserved permanently?",
+    "promptMl": "താഴെ പറയുന്ന പുസ്തകങ്ങളിലും ഫയലുകളിലും സ്ഥിരമായി സൂക്ഷിക്കേണ്ടതില്ലാത്തത് ഏതാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Register of deposit of wills (Book 5)",
+        "textMl": "വിൽപത്രങ്ങളുടെ നിക്ഷേപ രജിസ്റ്റർ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "File of translation",
+        "textMl": "വിവർത്തന ഫയൽ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "File of Power of Attorney",
+        "textMl": "പവർ ഓഫ് അറ്റോർണി ഫയൽ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Application for Certified copy",
+        "textMl": "സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പിനുള്ള അപേക്ഷ"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Register Books and translation/POA files are permanent records, whereas applications for certified copies are destroyed after their prescribed retention period.",
+    "explanationMl": "സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പിനുള്ള അപേക്ഷകൾ (Application for Certified copy) സ്ഥിരമായി സൂക്ഷിക്കേണ്ട രേഖയല്ല.",
+    "laymanTipEn": "Register Books and translation/POA files are permanent records, whereas applications for certified copies are destroyed after their prescribed retention period.",
+    "laymanTipMl": "സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പിനുള്ള അപേക്ഷകൾ (Application for Certified copy) സ്ഥിരമായി സൂക്ഷിക്കേണ്ട രേഖയല്ല.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-022",
+    "order": 22,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q22",
+    "promptEn": "A search fee shall NOT be levied for the grant of a copy of a document ____________.",
+    "promptMl": "പ്രമാണത്തിന്റെ ഒരു പകർപ്പ് അനുവദിക്കുന്നതിന് ഏത് സാഹചര്യത്തിലാണ് തിരയൽ ഫീസ് (Search Fee) ഈടാക്കാത്തത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Admitted to registration but not transcribed into the register",
+        "textMl": "രജിസ്ട്രേഷന് അനുവദിച്ചു, പക്ഷേ രജിസ്റ്ററിൽ പകർത്തിയിട്ടില്ല"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Presented but not yet admitted to registration",
+        "textMl": "അവതരിപ്പിച്ചു, പക്ഷേ ഇതുവരെ രജിസ്ട്രേഷനിൽ അനുവദിച്ചിട്ടില്ല"
+      },
+      {
+        "optionId": "C",
+        "textEn": "A document on which registration has been refused",
+        "textMl": "രജിസ്ട്രേഷൻ നിരസിച്ച രേഖ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "All the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "When a document is currently pending admission/filing or has just been refused registration, no separate search fee is levied for granting its copy.",
+    "explanationMl": "മുകളിൽ പറഞ്ഞ എല്ലാ സാഹചര്യങ്ങളിലും (Option D - All the above) പകർപ്പിനായി പ്രത്യേക തിരയൽ ഫീസ് ഈടാക്കില്ല.",
+    "laymanTipEn": "When a document is currently pending admission/filing or has just been refused registration, no separate search fee is levied for granting its copy.",
+    "laymanTipMl": "മുകളിൽ പറഞ്ഞ എല്ലാ സാഹചര്യങ്ങളിലും (Option D - All the above) പകർപ്പിനായി പ്രത്യേക തിരയൽ ഫീസ് ഈടാക്കില്ല.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-023",
+    "order": 23,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q23",
+    "promptEn": "_____________ is deemed to be a commonly used language in Kerala State under the Registration Rules.",
+    "promptMl": "കേരള സംസ്ഥാനത്ത് രജിസ്ട്രേഷൻ ആവശ്യങ്ങൾക്കായി സാധാരണയായി ഉപയോഗിക്കുന്ന ഭാഷയായി കണക്കാക്കപ്പെടുന്നത് ഏതാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Malayalam Only",
+        "textMl": "മലയാളം മാത്രം"
+      },
+      {
+        "optionId": "B",
+        "textEn": "English and Malayalam",
+        "textMl": "ഇംഗ്ലീഷും മലയാളവും"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Tamil and Malayalam",
+        "textMl": "തമിഴും മലയാളവും"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയിൽ ഒന്നുമില്ല"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Under the Kerala Registration Rules (Rule 15), both English and Malayalam are deemed to be commonly used languages across Kerala State.",
+    "explanationMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങൾ പ്രകാരം ഇംഗ്ലീഷും മലയാളവും (English and Malayalam) കേരളത്തിൽ പൊതുവായി ഉപയോഗിക്കുന്ന ഭാഷകളായി അംഗീകരിച്ചിട്ടുണ്ട്.",
+    "laymanTipEn": "Under the Kerala Registration Rules (Rule 15), both English and Malayalam are deemed to be commonly used languages across Kerala State.",
+    "laymanTipMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങൾ പ്രകാരം ഇംഗ്ലീഷും മലയാളവും (English and Malayalam) കേരളത്തിൽ പൊതുവായി ഉപയോഗിക്കുന്ന ഭാഷകളായി അംഗീകരിച്ചിട്ടുണ്ട്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-024",
+    "order": 24,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q24",
+    "promptEn": "What is the maximum registration fee for a cancellation deed?",
+    "promptMl": "റദ്ദാക്കൽ ഡീഡിനുള്ള (Cancellation Deed) പരമാവധി ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 1050/-",
+        "textMl": "രൂപ 1050/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "As per the Final Answer Key for Paper 022 (Q24 & Q77), the maximum fee for a cancellation deed under the fee table is Rs. 210/-.",
+    "explanationMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം റദ്ദാക്കൽ ആധാരത്തിനുള്ള പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 210 രൂപയാണ്.",
+    "laymanTipEn": "As per the Final Answer Key for Paper 022 (Q24 & Q77), the maximum fee for a cancellation deed under the fee table is Rs. 210/-.",
+    "laymanTipMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം റദ്ദാക്കൽ ആധാരത്തിനുള്ള പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 210 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-025",
+    "order": 25,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q25",
+    "promptEn": "What is the fee for keeping a document pending appearance of parties executing it?",
+    "promptMl": "ഒരു രേഖ നടപ്പിലാക്കുന്ന കക്ഷികൾ ഹാജരാകുന്നതുവരെ സൂക്ഷിക്കുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "The fee for keeping a document in safe custody pending the appearance of executing parties is Rs. 105/-.",
+    "explanationMl": "കക്ഷികൾ ഹാജരാകുന്നതുവരെ രേഖ സൂക്ഷിക്കുന്നതിനുള്ള ഫീസ് 105 രൂപയാണ്.",
+    "laymanTipEn": "The fee for keeping a document in safe custody pending the appearance of executing parties is Rs. 105/-.",
+    "laymanTipMl": "കക്ഷികൾ ഹാജരാകുന്നതുവരെ രേഖ സൂക്ഷിക്കുന്നതിനുള്ള ഫീസ് 105 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-026",
+    "order": 26,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q26",
+    "promptEn": "A Registering Officer shall NOT use the official registration seal in authenticating:",
+    "promptMl": "ഒരു രജിസ്റ്ററിംഗ് ഓഫീസർ ആധികാരികത ഉറപ്പാക്കുമ്പോൾ ഔദ്യോഗിക സീൽ ഉപയോഗിക്കാൻ പാടില്ലാത്തത് എന്തിലാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "A registered Document",
+        "textMl": "ഒരു രജിസ്റ്റർ ചെയ്ത രേഖ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Gehan",
+        "textMl": "ഗെഹാൻ (Gehan)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Power of attorney",
+        "textMl": "പവർ ഓഫ് അറ്റോർണി"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Will",
+        "textMl": "വിൽപത്രം"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "As per the Final Answer Key (Q26), Option B (Gehan filing) is the marked answer.",
+    "explanationMl": "പേപ്പർ 022 ഫൈനൽ ആൻസർ കീ പ്രകാരം Option B (ഗെഹാൻ / Gehan) ആണ് ശരിയുത്തരം.",
+    "laymanTipEn": "As per the Final Answer Key (Q26), Option B (Gehan filing) is the marked answer.",
+    "laymanTipMl": "പേപ്പർ 022 ഫൈനൽ ആൻസർ കീ പ്രകാരം Option B (ഗെഹാൻ / Gehan) ആണ് ശരിയുത്തരം.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-027",
+    "order": 27,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q27",
+    "promptEn": "The residence of a registering officer shall be within a distance of ____________ from his Office.",
+    "promptMl": "ഒരു രജിസ്റ്ററിംഗ് ഓഫീസറുടെ വസതി അദ്ദേഹത്തിന്റെ ഓഫീസിൽ നിന്ന് _____________ ദൂരത്തിനുള്ളിൽ ആയിരിക്കണം.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "4 km",
+        "textMl": "4 കി.മീ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "8 km",
+        "textMl": "8 കി.മീ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "10 km",
+        "textMl": "10 കി.മീ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "5 km",
+        "textMl": "5 കി.മീ"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "Under the Kerala Registration Rules, the residence of a Registering Officer shall ordinarily be within 4 km of their office.",
+    "explanationMl": "രജിസ്ട്രേഷൻ ചട്ടപ്രകാരം രജിസ്ട്രേഷൻ ഓഫീസറുടെ താമസസ്ഥലം ഓഫീസിൽ നിന്ന് 4 കിലോമീറ്ററിനുള്ളിൽ ആയിരിക്കണം.",
+    "laymanTipEn": "Under the Kerala Registration Rules, the residence of a Registering Officer shall ordinarily be within 4 km of their office.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ചട്ടപ്രകാരം രജിസ്ട്രേഷൻ ഓഫീസറുടെ താമസസ്ഥലം ഓഫീസിൽ നിന്ന് 4 കിലോമീറ്ററിനുള്ളിൽ ആയിരിക്കണം.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-028",
+    "order": 28,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q28",
+    "promptEn": "“Endorsement” is defined under Section ____________ of the Registration Act 1908.",
+    "promptMl": "1908-ലെ രജിസ്ട്രേഷൻ ആക്ടിലെ സെക്ഷൻ ____________ പ്രകാരം എൻഡോഴ്സ്മെന്റ് (Endorsement) നിർവചിച്ചിരിക്കുന്നു.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "2(5)",
+        "textMl": "2(5)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "2(7)",
+        "textMl": "2(7)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "2(9)",
+        "textMl": "2(9)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "2(3)",
+        "textMl": "2(3)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "Section 2(5) of the Registration Act 1908 defines \"Endorsement\" and \"Endorsed\".",
+    "explanationMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 2(5)-ലാണ് Endorsement എന്ന പദം നിർവചിച്ചിരിക്കുന്നത്.",
+    "laymanTipEn": "Section 2(5) of the Registration Act 1908 defines \"Endorsement\" and \"Endorsed\".",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 2(5)-ലാണ് Endorsement എന്ന പദം നിർവചിച്ചിരിക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-029",
+    "order": 29,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q29",
+    "promptEn": "Enquiry Officer as per Section 83A(1) of the Registration Act 1908 is ____________.",
+    "promptMl": "1908-ലെ രജിസ്ട്രേഷൻ ആക്ടിലെ സെക്ഷൻ 83 എ(1) പ്രകാരം അന്വേഷണ ഉദ്യോഗസ്ഥൻ ____________ ആണ്.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Inspector General of Registration",
+        "textMl": "ഇൻസ്പെക്ടർ ജനറൽ ഓഫ് രജിസ്ട്രേഷൻ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Deputy Inspector General",
+        "textMl": "ഡെപ്യൂട്ടി ഇൻസ്പെക്ടർ ജനറൽ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "District Registrar",
+        "textMl": "ജില്ലാ രജിസ്ട്രാർ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Joint Inspector General",
+        "textMl": "ജോയിന്റ് ഇൻസ്പെക്ടർ ജനറൽ"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Under Section 83A(1) (Kerala Amendment), an officer not below the rank of Deputy Inspector General of Registration is appointed as Enquiry Officer.",
+    "explanationMl": "വകുപ്പ് 83A(1) പ്രകാരം ഡെപ്യൂട്ടി ഇൻസ്പെക്ടർ ജനറൽ (Deputy Inspector General) ആണ് അന്വേഷണ ഉദ്യോഗസ്ഥൻ.",
+    "laymanTipEn": "Under Section 83A(1) (Kerala Amendment), an officer not below the rank of Deputy Inspector General of Registration is appointed as Enquiry Officer.",
+    "laymanTipMl": "വകുപ്പ് 83A(1) പ്രകാരം ഡെപ്യൂട്ടി ഇൻസ്പെക്ടർ ജനറൽ (Deputy Inspector General) ആണ് അന്വേഷണ ഉദ്യോഗസ്ഥൻ.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-030",
+    "order": 30,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q30",
+    "promptEn": "Fee for Chitty or Kuri bonds is assessed as per Article ____________.",
+    "promptMl": "ചിട്ടി അല്ലെങ്കിൽ കുറി ബോണ്ടുകൾക്കുള്ള ഫീസ് ആർട്ടിക്കിൾ ____________ പ്രകാരം വിലയിരുത്തപ്പെടുന്നു.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "I(n)",
+        "textMl": "I(n)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "V(2)",
+        "textMl": "V(2)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "XIII(2)",
+        "textMl": "XIII(2)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "VI(a)",
+        "textMl": "VI(a)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "Chitty or Kuri bonds are assessed for registration fee under Article I(n) of the Table of Fees.",
+    "explanationMl": "ചിട്ടി / കുറി ബോണ്ടുകൾക്കുള്ള രജിസ്ട്രേഷൻ ഫീസ് ആർട്ടിക്കിൾ I(n) പ്രകാരമാണ് കണക്കാക്കുന്നത്.",
+    "laymanTipEn": "Chitty or Kuri bonds are assessed for registration fee under Article I(n) of the Table of Fees.",
+    "laymanTipMl": "ചിട്ടി / കുറി ബോണ്ടുകൾക്കുള്ള രജിസ്ട്രേഷൻ ഫീസ് ആർട്ടിക്കിൾ I(n) പ്രകാരമാണ് കണക്കാക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-031",
+    "order": 31,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q31",
+    "promptEn": "Documents remaining unclaimed in any registration office for a period exceeding _________________ may be destroyed under Section 85.",
+    "promptMl": "ഏതെങ്കിലും രജിസ്ട്രേഷൻ ഓഫീസിൽ __________________-ൽ കൂടുതൽ കാലയളവിൽ അവകാശപ്പെടാതെ അവശേഷിക്കുന്ന രേഖകൾ നശിപ്പിക്കപ്പെടാം.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Two years",
+        "textMl": "രണ്ട് വർഷം"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Three years",
+        "textMl": "മൂന്ന് വർഷം"
+      },
+      {
+        "optionId": "C",
+        "textEn": "One year",
+        "textMl": "ഒരു വർഷം"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Will be kept permanently",
+        "textMl": "സ്ഥിരമായി സൂക്ഷിക്കും"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "Under Section 85 of the Registration Act 1908, documents Type-other-than-Wills remaining unclaimed for a period exceeding two years may be destroyed.",
+    "explanationMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 85 പ്രകാരം വിൽപത്രമല്ലാത്ത രേഖകൾ രണ്ട് വർഷത്തിലധികം (Two years) ആരും കൈപ്പറ്റാതെ കിടന്നാൽ നശിപ്പിക്കാവുന്നതാണ്.",
+    "laymanTipEn": "Under Section 85 of the Registration Act 1908, documents Type-other-than-Wills remaining unclaimed for a period exceeding two years may be destroyed.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 85 പ്രകാരം വിൽപത്രമല്ലാത്ത രേഖകൾ രണ്ട് വർഷത്തിലധികം (Two years) ആരും കൈപ്പറ്റാതെ കിടന്നാൽ നശിപ്പിക്കാവുന്നതാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-032",
+    "order": 32,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q32",
+    "promptEn": "Memorandum received under Section 65 shall be filed in:",
+    "promptMl": "സെക്ഷൻ 65 പ്രകാരം ലഭിച്ച മെമ്മോറാണ്ടം ഏത് പുസ്തകത്തിലാണ് ഫയൽ ചെയ്യേണ്ടത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Book I",
+        "textMl": "ബുക്ക് I"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Book II",
+        "textMl": "ബുക്ക് II"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Book III",
+        "textMl": "ബുക്ക് III"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Book IV",
+        "textMl": "ബുക്ക് IV"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "Under Section 65(2) of the Registration Act, the Registrar receiving a memorandum of a document affecting immovable property files it in Book 1.",
+    "explanationMl": "വകുപ്പ് 65 പ്രകാരം സ്ഥാവര സ്വത്തിനെ സംബന്ധിച്ച് ലഭിക്കുന്ന മെമ്മോറാണ്ടം ബുക്ക് I-ലാണ് ഫയൽ ചെയ്യേണ്ടത്.",
+    "laymanTipEn": "Under Section 65(2) of the Registration Act, the Registrar receiving a memorandum of a document affecting immovable property files it in Book 1.",
+    "laymanTipMl": "വകുപ്പ് 65 പ്രകാരം സ്ഥാവര സ്വത്തിനെ സംബന്ധിച്ച് ലഭിക്കുന്ന മെമ്മോറാണ്ടം ബുക്ക് I-ലാണ് ഫയൽ ചെയ്യേണ്ടത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-033",
+    "order": 33,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q33",
+    "promptEn": "The Registering Officer shall affix the date and signature to all endorsements made under Sections 52 and 58:",
+    "promptMl": "സെക്ഷൻ 52, 58 പ്രകാരം നൽകിയ എല്ലാ എൻഡോഴ്സ്മെന്റുകളിലും രജിസ്റ്ററിംഗ് ഓഫീസർ എപ്പോഴാണ് തീയതിയും ഒപ്പും രേഖപ്പെടുത്തേണ്ടത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Within two days",
+        "textMl": "രണ്ട് ദിവസത്തിനുള്ളിൽ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "One month",
+        "textMl": "ഒരു മാസം"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Seven days",
+        "textMl": "ഏഴ് ദിവസം"
+      },
+      {
+        "optionId": "D",
+        "textEn": "On the same day",
+        "textMl": "അതേ ദിവസം (On the same day)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Under Section 59 of the Registration Act 1908, the Registering Officer must affix the date and his signature to all endorsements made under Sections 52 and 58 on the same day.",
+    "explanationMl": "വകുപ്പ് 59 പ്രകാരം എൻഡോഴ്സ്മെന്റുകളിൽ അതേ ദിവസം തന്നെ (On the same day) രജിസ്ട്രേഷൻ ഓഫീസർ തീയതിയും ഒപ്പും രേഖപ്പെടുത്തണം.",
+    "laymanTipEn": "Under Section 59 of the Registration Act 1908, the Registering Officer must affix the date and his signature to all endorsements made under Sections 52 and 58 on the same day.",
+    "laymanTipMl": "വകുപ്പ് 59 പ്രകാരം എൻഡോഴ്സ്മെന്റുകളിൽ അതേ ദിവസം തന്നെ (On the same day) രജിസ്ട്രേഷൻ ഓഫീസർ തീയതിയും ഒപ്പും രേഖപ്പെടുത്തണം.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-034",
+    "order": 34,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q34",
+    "promptEn": "The abstract of a Power of Attorney authenticated by a Registering Officer shall be in the form prescribed in:",
+    "promptMl": "പവർ ഓഫ് അറ്റോർണിയുടെ സംഗ്രഹം (Abstract) ഏത് അനുബന്ധത്തിൽ നിർദ്ദേശിച്ചിരിക്കുന്ന ഫോമിലായിരിക്കും?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Appendix IV",
+        "textMl": "അനുബന്ധം IV"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Appendix III",
+        "textMl": "അനുബന്ധം III"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Appendix VIII",
+        "textMl": "അനുബന്ധം VIII"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Appendix VI",
+        "textMl": "അനുബന്ധം VI"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "The abstract of an authenticated Power of Attorney is retained in the form prescribed in Appendix III.",
+    "explanationMl": "സാക്ഷ്യപ്പെടുത്തിയ പവർ ഓഫ് അറ്റോർണിയുടെ സംഗ്രഹം അനുബന്ധം III (Appendix III) ഫോമിലാണ് സൂക്ഷിക്കുന്നത്.",
+    "laymanTipEn": "The abstract of an authenticated Power of Attorney is retained in the form prescribed in Appendix III.",
+    "laymanTipMl": "സാക്ഷ്യപ്പെടുത്തിയ പവർ ഓഫ് അറ്റോർണിയുടെ സംഗ്രഹം അനുബന്ധം III (Appendix III) ഫോമിലാണ് സൂക്ഷിക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-035",
+    "order": 35,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q35",
+    "promptEn": "Maximum registration fee for dissolution of partnership is:",
+    "promptMl": "പങ്കാളിത്തം പിരിച്ചുവിടുന്നതിനുള്ള (Dissolution of Partnership) പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "As per the Table of Registration Fees, the maximum fee for a deed of dissolution of partnership is Rs. 525/-.",
+    "explanationMl": "പങ്കാളിത്തം പിരിച്ചുവിടുന്ന ആധാരത്തിന്റെ പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 525 രൂപയാണ്.",
+    "laymanTipEn": "As per the Table of Registration Fees, the maximum fee for a deed of dissolution of partnership is Rs. 525/-.",
+    "laymanTipMl": "പങ്കാളിത്തം പിരിച്ചുവിടുന്ന ആധാരത്തിന്റെ പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 525 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-036",
+    "order": 36,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q36",
+    "promptEn": "What is the fee for an application to accept a document on holidays?",
+    "promptMl": "അവധി ദിവസങ്ങളിൽ ഒരു പ്രമാണം സ്വീകരിക്കുന്നതിനുള്ള അപേക്ഷയ്ക്കുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 500/-",
+        "textMl": "500/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "1,050/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 105/-",
+        "textMl": "105/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "The fee for an application to accept a document for registration on a holiday is Rs. 1,050/-.",
+    "explanationMl": "അവധി ദിവസങ്ങളിൽ പ്രമാണം സ്വീകരിക്കാനുള്ള അപേക്ഷാ ഫീസ് 1,050 രൂപയാണ്.",
+    "laymanTipEn": "The fee for an application to accept a document for registration on a holiday is Rs. 1,050/-.",
+    "laymanTipMl": "അവധി ദിവസങ്ങളിൽ പ്രമാണം സ്വീകരിക്കാനുള്ള അപേക്ഷാ ഫീസ് 1,050 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-037",
+    "order": 37,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q37",
+    "promptEn": "A Power of Attorney may be brought to a registering officer for _____________.",
+    "promptMl": "_____________ എന്നതിനായി ഒരു രജിസ്ട്രേഷൻ ഓഫീസർക്ക് മുമ്പാകെ ഒരു പവർ ഓഫ് അറ്റോർണി കൊണ്ടുവരാവുന്നതാണ്.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Authentication",
+        "textMl": "പ്രാമാണീകരണം (Authentication)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Registration",
+        "textMl": "രജിസ്ട്രേഷൻ (Registration)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Both authentication and registration",
+        "textMl": "പ്രാമാണീകരണവും രജിസ്ട്രേഷനും"
+      },
+      {
+        "optionId": "D",
+        "textEn": "All the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "A Power of Attorney may be presented before a Registering Officer for Authentication (under Sec 33), for Registration (in Book 4), or both.",
+    "explanationMl": "പവർ ഓഫ് അറ്റോർണി പ്രാമാണീകരണത്തിനായോ (Authentication) രജിസ്ട്രേഷനായോ ഇവ രണ്ടിനുമായോ ഹാജരാക്കാവുന്നതാണ് (All the above).",
+    "laymanTipEn": "A Power of Attorney may be presented before a Registering Officer for Authentication (under Sec 33), for Registration (in Book 4), or both.",
+    "laymanTipMl": "പവർ ഓഫ് അറ്റോർണി പ്രാമാണീകരണത്തിനായോ (Authentication) രജിസ്ട്രേഷനായോ ഇവ രണ്ടിനുമായോ ഹാജരാക്കാവുന്നതാണ് (All the above).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-038",
+    "order": 38,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q38",
+    "promptEn": "Documents destroyable under Section 85 of the Registration Act 1908 shall be destroyed _____________ in a year.",
+    "promptMl": "1908-ലെ രജിസ്ട്രേഷൻ ആക്ടിലെ സെക്ഷൻ 85 പ്രകാരം നശിപ്പിക്കാവുന്ന രേഖകൾ ഒരു വർഷത്തിനുള്ളിൽ _____________ നശിപ്പിക്കപ്പെടും.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Once",
+        "textMl": "ഒരിക്കൽ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Twice",
+        "textMl": "രണ്ടുതവണ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Thrice",
+        "textMl": "മൂന്ന് തവണ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവ ഒന്നുമില്ല"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "As per the Final Answer Key for Paper 022 (Q38), Option B (Twice) is the marked answer.",
+    "explanationMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം Option B (രണ്ടുതവണ / Twice) ആണ് ശരിയുത്തരം.",
+    "laymanTipEn": "As per the Final Answer Key for Paper 022 (Q38), Option B (Twice) is the marked answer.",
+    "laymanTipMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം Option B (രണ്ടുതവണ / Twice) ആണ് ശരിയുത്തരം.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-039",
+    "order": 39,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q39",
+    "promptEn": "_____________ ink alone shall be used for preparing true copy in manuscript.",
+    "promptMl": "കൈയെഴുത്തുപ്രതിയിൽ യഥാർത്ഥ പകർപ്പ് തയ്യാറാക്കുന്നതിന് _____________ മഷി മാത്രം ഉപയോഗിക്കേണ്ടതാണ്.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Blue",
+        "textMl": "നീല"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Black",
+        "textMl": "കറുപ്പ്"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Any ink",
+        "textMl": "ഏതെങ്കിലും മഷി"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Black or Blue black",
+        "textMl": "കറുപ്പ് അല്ലെങ്കിൽ നീല കറുപ്പ്"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "Note: While permanence rules specify black/blue-black ink, the official Paper 022 Answer Key prints Option-C (see Q39 in PDF key).",
+    "explanationMl": "പേപ്പർ 022 ഒഫീഷ്യൽ ആൻസർ കീയിൽ Q39-ന് Option-C ആണ് രേഖപ്പെടുത്തിയിരിക്കുന്നത് (ചട്ടപ്രകാരം സ്ഥിരമായ കറുപ്പ്/നീല-കറുപ്പ് മഷിയാണ് ഉപയോഗിക്കുന്നത്).",
+    "laymanTipEn": "Note: While permanence rules specify black/blue-black ink, the official Paper 022 Answer Key prints Option-C (see Q39 in PDF key).",
+    "laymanTipMl": "പേപ്പർ 022 ഒഫീഷ്യൽ ആൻസർ കീയിൽ Q39-ന് Option-C ആണ് രേഖപ്പെടുത്തിയിരിക്കുന്നത് (ചട്ടപ്രകാരം സ്ഥിരമായ കറുപ്പ്/നീല-കറുപ്പ് മഷിയാണ് ഉപയോഗിക്കുന്നത്).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-040",
+    "order": 40,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q40",
+    "promptEn": "Which of the following is the Miscellaneous Register?",
+    "promptMl": "താഴെ പറയുന്നവയിൽ ഏതാണ് പലവക രജിസ്റ്റർ (Miscellaneous Register)?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Book I",
+        "textMl": "പുസ്തകം I"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Book II",
+        "textMl": "പുസ്തകം II"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Book III",
+        "textMl": "പുസ്തകം III"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Book IV",
+        "textMl": "പുസ്തകം IV (Book IV)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Under Section 51 of the Registration Act 1908, Book 4 is titled the \"Miscellaneous Register\" (for documents not relating to immovable property).",
+    "explanationMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 51 പ്രകാരം ബുക്ക് IV ആണ് പലവക രജിസ്റ്റർ (Miscellaneous Register).",
+    "laymanTipEn": "Under Section 51 of the Registration Act 1908, Book 4 is titled the \"Miscellaneous Register\" (for documents not relating to immovable property).",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ആക്ട് വകുപ്പ് 51 പ്രകാരം ബുക്ക് IV ആണ് പലവക രജിസ്റ്റർ (Miscellaneous Register).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-041",
+    "order": 41,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q41",
+    "promptEn": "What is the fee for deposit of a sealed cover containing a Will?",
+    "promptMl": "വിൽപത്രം അടങ്ങിയ സീൽ ചെയ്ത കവർ നിക്ഷേപിക്കുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 265/-",
+        "textMl": "രൂപ 265/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 500/-",
+        "textMl": "രൂപ 500/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The fee for depositing a sealed cover containing a Will with the District Registrar is Rs. 1,050/-.",
+    "explanationMl": "വിൽപത്രം അടങ്ങിയ സീൽ ചെയ്ത കവർ ജില്ലാ രജിസ്ട്രാർ ഓഫീസിൽ നിക്ഷേപിക്കുന്നതിനുള്ള ഫീസ് 1,050 രൂപയാണ്.",
+    "laymanTipEn": "The fee for depositing a sealed cover containing a Will with the District Registrar is Rs. 1,050/-.",
+    "laymanTipMl": "വിൽപത്രം അടങ്ങിയ സീൽ ചെയ്ത കവർ ജില്ലാ രജിസ്ട്രാർ ഓഫീസിൽ നിക്ഷേപിക്കുന്നതിനുള്ള ഫീസ് 1,050 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-042",
+    "order": 42,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q42",
+    "promptEn": "What is the fee for registration of an Adoption Deed?",
+    "promptMl": "ദത്തെടുക്കൽ രേഖ (Adoption Deed) രജിസ്റ്റർ ചെയ്യുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 250/-",
+        "textMl": "രൂപ 250/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "The fee for registering an Adoption Deed / Authority to Adopt is Rs. 1,050/-.",
+    "explanationMl": "ദത്തെടുക്കൽ രേഖ രജിസ്റ്റർ ചെയ്യുന്നതിനുള്ള ഫീസ് 1,050 രൂപയാണ്.",
+    "laymanTipEn": "The fee for registering an Adoption Deed / Authority to Adopt is Rs. 1,050/-.",
+    "laymanTipMl": "ദത്തെടുക്കൽ രേഖ രജിസ്റ്റർ ചെയ്യുന്നതിനുള്ള ഫീസ് 1,050 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-043",
+    "order": 43,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q43",
+    "promptEn": "Rule 41 of the Kerala Registration Rules deals with:",
+    "promptMl": "കേരള രജിസ്ട്രേഷൻ നിയമത്തിലെ റൂൾ 41 കൈകാര്യം ചെയ്യുന്നത് എന്താണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Power of attorney",
+        "textMl": "പവർ ഓഫ് അറ്റോർണി"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Minute Book",
+        "textMl": "മിനിറ്റ് ബുക്ക് (Minute Book)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Encumbrance Certificate",
+        "textMl": "എൻകംബറൻസ് സർട്ടിഫിക്കറ്റ്"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Presentation of documents",
+        "textMl": "രേഖകളുടെ അവതരണം"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Rule 41 of the Kerala Registration Rules, 1958 deals with the maintenance of the Minute Book by the Registering Officer.",
+    "explanationMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ റൂൾ 41 മിനിറ്റ് ബുക്കിനെ (Minute Book) കുറിച്ചാണ് പ്രതിപാദിക്കുന്നത്.",
+    "laymanTipEn": "Rule 41 of the Kerala Registration Rules, 1958 deals with the maintenance of the Minute Book by the Registering Officer.",
+    "laymanTipMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ റൂൾ 41 മിനിറ്റ് ബുക്കിനെ (Minute Book) കുറിച്ചാണ് പ്രതിപാദിക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-044",
+    "order": 44,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q44",
+    "promptEn": "A document is presented with three duplicates and the delay for presentation exceeds one month; the fine for delay shall be levied for:",
+    "promptMl": "ഒരു രേഖ മൂന്ന് ഡ്യൂപ്ലിക്കേറ്റുകൾ സഹിതം ഹാജരാക്കുകയും അവതരണത്തിനുള്ള കാലതാമസം ഒരു മാസം കവിയുകയും ചെയ്താൽ പിഴ ഈടാക്കുന്നത് എത്ര രേഖയ്ക്കാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Four documents",
+        "textMl": "നാല് രേഖകൾ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Two documents",
+        "textMl": "രണ്ട് രേഖകൾ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "One document",
+        "textMl": "ഒരു രേഖ (One document)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയല്ല"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "When an original document is presented along with duplicates, the delay fine under Section 25 is levied as for one document only.",
+    "explanationMl": "അസ്സൽ ആധാരത്തോടൊപ്പം ഡ്യൂപ്ലിക്കേറ്റുകൾ ഹാജരാക്കുമ്പോൾ കാലതാമസത്തിനുള്ള പിഴ ഒരു രേഖയ്ക്ക് (One document) മാത്രമേ ഈടാക്കുകയുള്ളൂ.",
+    "laymanTipEn": "When an original document is presented along with duplicates, the delay fine under Section 25 is levied as for one document only.",
+    "laymanTipMl": "അസ്സൽ ആധാരത്തോടൊപ്പം ഡ്യൂപ്ലിക്കേറ്റുകൾ ഹാജരാക്കുമ്പോൾ കാലതാമസത്തിനുള്ള പിഴ ഒരു രേഖയ്ക്ക് (One document) മാത്രമേ ഈടാക്കുകയുള്ളൂ.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-045",
+    "order": 45,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q45",
+    "promptEn": "The District Registrar shall submit the report of private attendance to ______________.",
+    "promptMl": "ജില്ലാ രജിസ്ട്രാർ തന്റെ സ്വകാര്യ ഹാജർ റിപ്പോർട്ട് ______________-ന് സമർപ്പിക്കും.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Inspector General of Registration",
+        "textMl": "രജിസ്ട്രേഷൻ ഇൻസ്പെക്ടർ ജനറൽ (IGR)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Joint Inspector General of Registration",
+        "textMl": "ജോയിന്റ് ഇൻസ്പെക്ടർ ജനറൽ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Deputy Inspector General of Registration",
+        "textMl": "ഡെപ്യൂട്ടി ഇൻസ്പെക്ടർ ജനറൽ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയല്ല"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "When a District Registrar attends a private residence, the report is submitted to the Inspector General of Registration (IGR).",
+    "explanationMl": "ജില്ലാ രജിസ്ട്രാർ സ്വകാര്യ വസതിയിൽ ഹാജരായാൽ അതിന്റെ റിപ്പോർട്ട് രജിസ്ട്രേഷൻ ഇൻസ്പെക്ടർ ജനറലിനാണ് (IGR) സമർപ്പിക്കേണ്ടത്.",
+    "laymanTipEn": "When a District Registrar attends a private residence, the report is submitted to the Inspector General of Registration (IGR).",
+    "laymanTipMl": "ജില്ലാ രജിസ്ട്രാർ സ്വകാര്യ വസതിയിൽ ഹാജരായാൽ അതിന്റെ റിപ്പോർട്ട് രജിസ്ട്രേഷൻ ഇൻസ്പെക്ടർ ജനറലിനാണ് (IGR) സമർപ്പിക്കേണ്ടത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-046",
+    "order": 46,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q46",
+    "promptEn": "Fee for an application for transfer of revenue registry (Pokkuvaravu) presented along with documents involving mutation of names in revenue records is ____________.",
+    "promptMl": "റവന്യൂ രേഖകളിലെ പേരുകളുടെ മ്യൂട്ടേഷൻ (പോക്കുവരവ്) ഉൾപ്പെടുന്ന രേഖകളോടൊപ്പം സമർപ്പിക്കുന്ന ട്രാൻസ്ഫർ ഓഫ് രജിസ്ട്രി അപേക്ഷയ്ക്കുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 10/-",
+        "textMl": "രൂപ 10/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 25/-",
+        "textMl": "രൂപ 25/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "The fee for a Transfer of Revenue Registry (Pokkuvaravu) application presented along with a document for registration is Rs. 55/-.",
+    "explanationMl": "ആധാരത്തോടൊപ്പം സമർപ്പിക്കുന്ന പോക്കുവരവ് (Transfer of Registry) അപേക്ഷയ്ക്കുള്ള ഫീസ് 55 രൂപയാണ്.",
+    "laymanTipEn": "The fee for a Transfer of Revenue Registry (Pokkuvaravu) application presented along with a document for registration is Rs. 55/-.",
+    "laymanTipMl": "ആധാരത്തോടൊപ്പം സമർപ്പിക്കുന്ന പോക്കുവരവ് (Transfer of Registry) അപേക്ഷയ്ക്കുള്ള ഫീസ് 55 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-047",
+    "order": 47,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q47",
+    "promptEn": "A fixed fee of ______________ shall be levied in respect of survey maps accompanying the documents for registration presented to the Registering Officer.",
+    "promptMl": "രജിസ്ട്രേഷൻ ഓഫീസർക്ക് സമർപ്പിക്കുന്ന രേഖകൾക്കൊപ്പമുള്ള സർവേ മാപ്പുകളുടെ കാര്യത്തിൽ ______________ എന്ന നിശ്ചിത ഫീസ് ഈടാക്കും.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 100/-",
+        "textMl": "രൂപ 100/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "A fixed fee of Rs. 55/- is levied for filing survey maps accompanying a document presented for registration.",
+    "explanationMl": "ആധാരത്തോടൊപ്പം ഹാജരാക്കുന്ന സർവേ മാപ്പുകൾക്ക് 55 രൂപ നിശ്ചിത ഫീസ് ഈടാക്കുന്നതാണ്.",
+    "laymanTipEn": "A fixed fee of Rs. 55/- is levied for filing survey maps accompanying a document presented for registration.",
+    "laymanTipMl": "ആധാരത്തോടൊപ്പം ഹാജരാക്കുന്ന സർവേ മാപ്പുകൾക്ക് 55 രൂപ നിശ്ചിത ഫീസ് ഈടാക്കുന്നതാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-048",
+    "order": 48,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q48",
+    "promptEn": "Fee for filing a translation under Section 19 of the Registration Act is:",
+    "promptMl": "സെക്ഷൻ 19 പ്രകാരം വിവർത്തനം (Translation) ഫയൽ ചെയ്യുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 120/-",
+        "textMl": "രൂപ 120/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "The fee for filing a true translation under Section 19 is Rs. 105/-.",
+    "explanationMl": "വകുപ്പ് 19 പ്രകാരം ആധാരത്തിന്റെ പരിഭാഷ (Translation) ഫയൽ ചെയ്യുന്നതിനുള്ള ഫീസ് 105 രൂപയാണ്.",
+    "laymanTipEn": "The fee for filing a true translation under Section 19 is Rs. 105/-.",
+    "laymanTipMl": "വകുപ്പ് 19 പ്രകാരം ആധാരത്തിന്റെ പരിഭാഷ (Translation) ഫയൽ ചെയ്യുന്നതിനുള്ള ഫീസ് 105 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-049",
+    "order": 49,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q49",
+    "promptEn": "The maximum registration fee for a Deed of Revocation is ____________.",
+    "promptMl": "റദ്ദാക്കൽ രേഖയ്ക്കുള്ള (Deed of Revocation) പരമാവധി ഫീസ് _____________ ആണ്.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The maximum registration fee for a Deed of Revocation is Rs. 210/-.",
+    "explanationMl": "Deed of Revocation-നുള്ള പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 210 രൂപയാണ്.",
+    "laymanTipEn": "The maximum registration fee for a Deed of Revocation is Rs. 210/-.",
+    "laymanTipMl": "Deed of Revocation-നുള്ള പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 210 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-050",
+    "order": 50,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q50",
+    "promptEn": "What is the fee prescribed in the fee table for the services of a female attendant (to take thumb impression of a gosha/pardanashin woman)?",
+    "promptMl": "ഒരു വനിതാ അറ്റൻഡന്റിന്റെ സേവനങ്ങൾക്കുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 5/-",
+        "textMl": "രൂപ 5/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "In the Table of Registration Fees, the traditional fee entry for the services of a female attendant is Rs. 5/-.",
+    "explanationMl": "രജിസ്ട്രേഷൻ ഫീസ് പട്ടിക പ്രകാരം വനിതാ അറ്റൻഡന്റിന്റെ സേവനത്തിനുള്ള ഫീസ് 5 രൂപയാണ്.",
+    "laymanTipEn": "In the Table of Registration Fees, the traditional fee entry for the services of a female attendant is Rs. 5/-.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ഫീസ് പട്ടിക പ്രകാരം വനിതാ അറ്റൻഡന്റിന്റെ സേവനത്തിനുള്ള ഫീസ് 5 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-051",
+    "order": 51,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q51",
+    "promptEn": "Search fee for the period of the first five years is ____________.",
+    "promptMl": "ആദ്യ അഞ്ച് വർഷത്തെ തിരയൽ ഫീസ് (Search Fee) എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 265/-",
+        "textMl": "രൂപ 265/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 250/-",
+        "textMl": "രൂപ 250/-"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "The search fee for the first five years is Rs. 105/-.",
+    "explanationMl": "ആദ്യത്തെ അഞ്ച് വർഷത്തെ തിരച്ചിൽ ഫീസ് (Search Fee) 105 രൂപയാണ്.",
+    "laymanTipEn": "The search fee for the first five years is Rs. 105/-.",
+    "laymanTipMl": "ആദ്യത്തെ അഞ്ച് വർഷത്തെ തിരച്ചിൽ ഫീസ് (Search Fee) 105 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-052",
+    "order": 52,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q52",
+    "promptEn": "What is the fee for opening a sealed cover containing a Will?",
+    "promptMl": "വിൽപത്രം അടങ്ങിയ സീൽ ചെയ്ത കവർ തുറക്കുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 265/-",
+        "textMl": "രൂപ 265/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 500/-",
+        "textMl": "രൂപ 500/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The fee for opening a sealed cover containing a Will under Section 45 is Rs. 525/-.",
+    "explanationMl": "വിൽപത്രം അടങ്ങിയ സീൽ ചെയ്ത കവർ തുറക്കുന്നതിനുള്ള ഫീസ് 525 രൂപയാണ്.",
+    "laymanTipEn": "The fee for opening a sealed cover containing a Will under Section 45 is Rs. 525/-.",
+    "laymanTipMl": "വിൽപത്രം അടങ്ങിയ സീൽ ചെയ്ത കവർ തുറക്കുന്നതിനുള്ള ഫീസ് 525 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-053",
+    "order": 53,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q53",
+    "promptEn": "What is the fee for revocation of a Will?",
+    "promptMl": "വിൽപത്രം റദ്ദാക്കുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 265/-",
+        "textMl": "രൂപ 265/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "The fee for registering the revocation of a Will by a single testator is Rs. 525/-.",
+    "explanationMl": "ഒരു വിൽപത്രം റദ്ദാക്കുന്നതിനുള്ള രജിസ്ട്രേഷൻ ഫീസ് 525 രൂപയാണ്.",
+    "laymanTipEn": "The fee for registering the revocation of a Will by a single testator is Rs. 525/-.",
+    "laymanTipMl": "ഒരു വിൽപത്രം റദ്ദാക്കുന്നതിനുള്ള രജിസ്ട്രേഷൻ ഫീസ് 525 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-054",
+    "order": 54,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q54",
+    "promptEn": "What is the fee for a petition presented to a Registering Officer protesting against the registration of a document?",
+    "promptMl": "ഒരു രേഖയുടെ രജിസ്ട്രേഷനെതിരെ പ്രതിഷേധിച്ച് രജിസ്റ്ററിംഗ് ഓഫീസർക്ക് സമർപ്പിക്കുന്ന ഹർജിയുടെ ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 100/-",
+        "textMl": "രൂപ 100/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The fee for presenting a protest petition to a Registering Officer objecting to registration is Rs. 55/-.",
+    "explanationMl": "ഒരു ആധാരം രജിസ്റ്റർ ചെയ്യുന്നതിനെതിരെ സമർപ്പിക്കുന്ന പ്രതിഷേധ ഹർജിയുടെ ഫീസ് 55 രൂപയാണ്.",
+    "laymanTipEn": "The fee for presenting a protest petition to a Registering Officer objecting to registration is Rs. 55/-.",
+    "laymanTipMl": "ഒരു ആധാരം രജിസ്റ്റർ ചെയ്യുന്നതിനെതിരെ സമർപ്പിക്കുന്ന പ്രതിഷേധ ഹർജിയുടെ ഫീസ് 55 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-055",
+    "order": 55,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q55",
+    "promptEn": "Calculate the registration fee for an Exchange Deed in which land of 10 Ares valued at Rs. 10 Lakhs is exchanged with another land of 12 Ares worth Rs. 12 Lakhs (Fair value of both properties is Rs. 60,000/Are):",
+    "promptMl": "10 ലക്ഷം രൂപ വിലമതിക്കുന്ന 10 ആർ ഭൂമി 12 ലക്ഷം രൂപ വിലമതിക്കുന്ന 12 ആർ ഭൂമിയുമായി കൈമാറ്റം ചെയ്യപ്പെടുന്ന ഒരു എക്സ്ചേഞ്ച് ഡീഡിന്റെ രജിസ്ട്രേഷൻ ഫീസ് കണക്കാക്കുക (ന്യായവില 60,000/ആർ):",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 22,000/-",
+        "textMl": "രൂപ 22,000/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 2,44,000/-",
+        "textMl": "രൂപ 2,44,000/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 24,000/-",
+        "textMl": "രൂപ 24,000/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 12,000/-",
+        "textMl": "രൂപ 12,000/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "For an Exchange Deed, registration fee (2%) is calculated on the property of greater value (Rs. 12,00,000 × 2% = Rs. 24,000/-).",
+    "explanationMl": "പരസ്പരമാറ്റ ആധാരത്തിൽ (Exchange Deed) ഉയർന്ന മൂല്യമുള്ള വസ്തുവിന്റെ വിലയുടെ (12 ലക്ഷം രൂപയുടെ) 2% ആയ 24,000 രൂപയാണ് രജിസ്ട്രേഷൻ ഫീസ്.",
+    "laymanTipEn": "For an Exchange Deed, registration fee (2%) is calculated on the property of greater value (Rs. 12,00,000 × 2% = Rs. 24,000/-).",
+    "laymanTipMl": "പരസ്പരമാറ്റ ആധാരത്തിൽ (Exchange Deed) ഉയർന്ന മൂല്യമുള്ള വസ്തുവിന്റെ വിലയുടെ (12 ലക്ഷം രൂപയുടെ) 2% ആയ 24,000 രൂപയാണ് രജിസ്ട്രേഷൻ ഫീസ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-056",
+    "order": 56,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q56",
+    "promptEn": "What is the fee for registration of Articles of Association of a company in which the capital is Rs. 15 Lakhs?",
+    "promptMl": "15 ലക്ഷം മൂലധനമുള്ള ഒരു കമ്പനിയുടെ അസോസിയേഷൻ ആർട്ടിക്കിൾസിന് എത്രയാണ് ഫീസ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 8,000/-",
+        "textMl": "രൂപ 8,000/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 30,000/-",
+        "textMl": "രൂപ 30,000/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 5,000/-",
+        "textMl": "രൂപ 5,000/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 500/-",
+        "textMl": "രൂപ 500/-"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "At 2% on capital of Rs. 15,00,000, the registration fee is Rs. 30,000/-.",
+    "explanationMl": "15 ലക്ഷം രൂപ മൂലധനത്തിന്റെ 2% ആയ 30,000 രൂപയാണ് ഫീസ്.",
+    "laymanTipEn": "At 2% on capital of Rs. 15,00,000, the registration fee is Rs. 30,000/-.",
+    "laymanTipMl": "15 ലക്ഷം രൂപ മൂലധനത്തിന്റെ 2% ആയ 30,000 രൂപയാണ് ഫീസ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-057",
+    "order": 57,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q57",
+    "promptEn": "What is the registration fee for a Counterpart of a document presented along with the original document?",
+    "promptMl": "യഥാർത്ഥ രേഖയോടൊപ്പം അവതരിപ്പിക്കുന്ന ഒരു രേഖയുടെ കൗണ്ടർപാർട്ടിന് (Counterpart) ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "When a counterpart or duplicate is presented along with the original document, the maximum fee is Rs. 210/-.",
+    "explanationMl": "അസ്സൽ ആധാരത്തോടൊപ്പം ഹാജരാക്കുന്ന കൗണ്ടർപാർട്ട് / ഡ്യൂപ്ലിക്കേറ്റിനുള്ള ഫീസ് 210 രൂപയാണ്.",
+    "laymanTipEn": "When a counterpart or duplicate is presented along with the original document, the maximum fee is Rs. 210/-.",
+    "laymanTipMl": "അസ്സൽ ആധാരത്തോടൊപ്പം ഹാജരാക്കുന്ന കൗണ്ടർപാർട്ട് / ഡ്യൂപ്ലിക്കേറ്റിനുള്ള ഫീസ് 210 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-058",
+    "order": 58,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q58",
+    "promptEn": "What is the fee for revocation of a Will executed jointly by two testators?",
+    "promptMl": "രണ്ട് ടെസ്റ്റേറ്റർമാർ (Testators) ചേർന്ന് നടപ്പിലാക്കിയ ഒരു വിൽപത്രം റദ്ദാക്കുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 420/-",
+        "textMl": "രൂപ 420/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "Since the revocation fee for a single testator is Rs. 525/-, for a joint Will executed by two testators it is Rs. 525 × 2 = Rs. 1,050/-.",
+    "explanationMl": "ഒരാളുടെ വിൽപത്രം റദ്ദാക്കാൻ 525 രൂപയായതിനാൽ രണ്ട് പേർ ചേർന്ന് എഴുതിയ വിൽപത്രം റദ്ദാക്കാൻ 525 × 2 = 1,050 രൂപയാണ് ഫീസ്.",
+    "laymanTipEn": "Since the revocation fee for a single testator is Rs. 525/-, for a joint Will executed by two testators it is Rs. 525 × 2 = Rs. 1,050/-.",
+    "laymanTipMl": "ഒരാളുടെ വിൽപത്രം റദ്ദാക്കാൻ 525 രൂപയായതിനാൽ രണ്ട് പേർ ചേർന്ന് എഴുതിയ വിൽപത്രം റദ്ദാക്കാൻ 525 × 2 = 1,050 രൂപയാണ് ഫീസ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-059",
+    "order": 59,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q59",
+    "promptEn": "What is the fee for an enquiry under Section 41(2) regarding Wills presented for registration (after the death of the testator)?",
+    "promptMl": "രജിസ്ട്രേഷനായി സമർപ്പിച്ച വിൽപത്രങ്ങളെക്കുറിച്ചുള്ള സെക്ഷൻ 41(2) പ്രകാരമുള്ള അന്വേഷണത്തിന് എത്രയാണ് ഫീസ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "The fee for an enquiry under Section 41(2) concerning a Will presented after the testator’s death is Rs. 55/-.",
+    "explanationMl": "സെക്ഷൻ 41(2) പ്രകാരം വിൽപത്രത്തെക്കുറിച്ച് നടത്തുന്ന അന്വേഷണത്തിനുള്ള ഫീസ് 55 രൂപയാണ്.",
+    "laymanTipEn": "The fee for an enquiry under Section 41(2) concerning a Will presented after the testator’s death is Rs. 55/-.",
+    "laymanTipMl": "സെക്ഷൻ 41(2) പ്രകാരം വിൽപത്രത്തെക്കുറിച്ച് നടത്തുന്ന അന്വേഷണത്തിനുള്ള ഫീസ് 55 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-060",
+    "order": 60,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q60",
+    "promptEn": "Calculate the safe custody fee for an Encumbrance Certificate that remained unclaimed for 15 days after the expiry of 15 days from the date on which it was ready for delivery:",
+    "promptMl": "ഡെലിവറിക്ക് തയ്യാറായ തീയതി മുതൽ 15 ദിവസത്തെ കാലാവധി കഴിഞ്ഞ് വീണ്ടും 15 ദിവസത്തേക്ക് ക്ലെയിം ചെയ്യപ്പെടാതെ കിടക്കുന്ന ഒരു എൻകംബ്രൻസ് സർട്ടിഫിക്കറ്റിന്റെ സേഫ് കസ്റ്റഡി ഫീസ് കണക്കാക്കുക:",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 165/-",
+        "textMl": "രൂപ 165/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "For an unclaimed Encumbrance Certificate or Certified Copy, the safe custody fee for 15 days (1st fortnight after the free 15 days) is Rs. 55/-.",
+    "explanationMl": "നിശ്ചിത 15 ദിവസം കഴിഞ്ഞ് ആദ്യത്തെ 15 ദിവസത്തേക്ക് EC കൈപ്പറ്റാതിരുന്നാലുള്ള സേഫ് കസ്റ്റഡി ഫീസ് 55 രൂപയാണ്.",
+    "laymanTipEn": "For an unclaimed Encumbrance Certificate or Certified Copy, the safe custody fee for 15 days (1st fortnight after the free 15 days) is Rs. 55/-.",
+    "laymanTipMl": "നിശ്ചിത 15 ദിവസം കഴിഞ്ഞ് ആദ്യത്തെ 15 ദിവസത്തേക്ക് EC കൈപ്പറ്റാതിരുന്നാലുള്ള സേഫ് കസ്റ്റഡി ഫീസ് 55 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-061",
+    "order": 61,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q61",
+    "promptEn": "Undisbursed process fees, bata, or travelling allowances shall be credited to the Government if they are not claimed by the party concerned within __________ from the date they become claimable.",
+    "promptMl": "വിതരണം ചെയ്യാത്ത പ്രോസസ് ഫീസ്, ബാറ്റ അല്ലെങ്കിൽ യാത്രാ അലവൻസുകൾ ക്ലെയിം ചെയ്യാൻ കഴിയുന്ന തീയതി മുതൽ __________-നുള്ളിൽ ബന്ധപ്പെട്ട കക്ഷി ക്ലെയിം ചെയ്തിട്ടില്ലെങ്കിൽ സർക്കാരിലേക്ക് ക്രെഡിറ്റ് ചെയ്യുന്നതാണ്.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Two months",
+        "textMl": "രണ്ട് മാസം"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Three months",
+        "textMl": "മൂന്ന് മാസം"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Six months",
+        "textMl": "ആറ് മാസം"
+      },
+      {
+        "optionId": "D",
+        "textEn": "30 days",
+        "textMl": "30 ദിവസം"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "As per Paper 022 Final Answer Key (Q61), Option C (Six months) is the correct answer.",
+    "explanationMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ആറ് മാസത്തിനുള്ളിൽ (Six months) ക്ലെയിം ചെയ്തില്ലെങ്കിൽ സർക്കാരിലേക്ക് മുതൽക്കൂട്ടും.",
+    "laymanTipEn": "As per Paper 022 Final Answer Key (Q61), Option C (Six months) is the correct answer.",
+    "laymanTipMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ആറ് മാസത്തിനുള്ളിൽ (Six months) ക്ലെയിം ചെയ്തില്ലെങ്കിൽ സർക്കാരിലേക്ക് മുതൽക്കൂട്ടും.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-062",
+    "order": 62,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q62",
+    "promptEn": "What is the fee for an application for refund of fees levied in connection with registration of documents?",
+    "promptMl": "രേഖകളുടെ രജിസ്ട്രേഷനുമായി ബന്ധപ്പെട്ട് ഈടാക്കുന്ന ഫീസ് റീഫണ്ട് ചെയ്യുന്നതിനുള്ള അപേക്ഷയ്ക്കുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 25/-",
+        "textMl": "രൂപ 25/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The application fee for claiming a refund of registration fees or fines is Rs. 25/-.",
+    "explanationMl": "രജിസ്ട്രേഷൻ ഫീസ് റീഫണ്ട് ലഭിക്കുന്നതിനുള്ള അപേക്ഷാ ഫീസ് 25 രൂപയാണ്.",
+    "laymanTipEn": "The application fee for claiming a refund of registration fees or fines is Rs. 25/-.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ഫീസ് റീഫണ്ട് ലഭിക്കുന്നതിനുള്ള അപേക്ഷാ ഫീസ് 25 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-063",
+    "order": 63,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q63",
+    "promptEn": "Calculate the total fee for an Encumbrance Certificate from 01/01/1992 to 31/01/2026:",
+    "promptMl": "01/01/1992 മുതൽ 31/01/2026 വരെയുള്ള ഒരു എൻകംബ്രൻസ് സർട്ടിഫിക്കറ്റിനുള്ള ആകെ ഫീസ് കണക്കാക്കുക:",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 480/-",
+        "textMl": "രൂപ 480/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 265/-",
+        "textMl": "രൂപ 265/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 430/-",
+        "textMl": "രൂപ 430/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "As per the fee calculation in Paper 022 (Application fee + First 5 years search fee + additional years), the total fee is Rs. 430/-.",
+    "explanationMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം 01/01/1992 മുതൽ 31/01/2026 വരെയുള്ള EC ഫീസ് 430 രൂപയാണ്.",
+    "laymanTipEn": "As per the fee calculation in Paper 022 (Application fee + First 5 years search fee + additional years), the total fee is Rs. 430/-.",
+    "laymanTipMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം 01/01/1992 മുതൽ 31/01/2026 വരെയുള്ള EC ഫീസ് 430 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-064",
+    "order": 64,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q64",
+    "promptEn": "Application fee for an Encumbrance Certificate is:",
+    "promptMl": "എൻകംബ്രൻസ് സർട്ടിഫിക്കറ്റിനുള്ള (EC) അപേക്ഷാ ഫീസ് മാത്രമായി എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 15/-",
+        "textMl": "രൂപ 15/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 25/-",
+        "textMl": "രൂപ 25/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 110/-",
+        "textMl": "രൂപ 110/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The standalone application fee for an Encumbrance Certificate is Rs. 15/-.",
+    "explanationMl": "എൻകംബ്രൻസ് സർട്ടിഫിക്കറ്റിനുള്ള അപേക്ഷാ ഫീസ് 15 രൂപയാണ്.",
+    "laymanTipEn": "The standalone application fee for an Encumbrance Certificate is Rs. 15/-.",
+    "laymanTipMl": "എൻകംബ്രൻസ് സർട്ടിഫിക്കറ്റിനുള്ള അപേക്ഷാ ഫീസ് 15 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-065",
+    "order": 65,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q65",
+    "promptEn": "What is the search fee for a Certified Copy (when the year of registration is known)?",
+    "promptMl": "സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പിനുള്ള (Certified Copy) തിരയൽ ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 15/-",
+        "textMl": "രൂപ 15/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "The single-year search fee for obtaining a Certified Copy of a registered document is Rs. 105/-.",
+    "explanationMl": "രജിസ്റ്റർ ചെയ്ത ആധാരത്തിന്റെ സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പെടുക്കുന്നതിനുള്ള തിരച്ചിൽ ഫീസ് 105 രൂപയാണ്.",
+    "laymanTipEn": "The single-year search fee for obtaining a Certified Copy of a registered document is Rs. 105/-.",
+    "laymanTipMl": "രജിസ്റ്റർ ചെയ്ത ആധാരത്തിന്റെ സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പെടുക്കുന്നതിനുള്ള തിരച്ചിൽ ഫീസ് 105 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-066",
+    "order": 66,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q66",
+    "promptEn": "Calculate the total fee for a Certified Copy (Application fee + Search fee + Copying fee):",
+    "promptMl": "ഒരു സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പിനുള്ള (Certified Copy) ആകെ ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 330/-",
+        "textMl": "രൂപ 330/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "Total fee for a standard Certified Copy = Application fee (Rs. 15) + Search fee (Rs. 105) + Copying fee (Rs. 210) = Rs. 330/-.",
+    "explanationMl": "അപേക്ഷാ ഫീസ് (15 രൂപ) + തിരച്ചിൽ ഫീസ് (105 രൂപ) + പകർപ്പ് ഫീസ് (210 രൂപ) = ആകെ 330 രൂപയാണ്.",
+    "laymanTipEn": "Total fee for a standard Certified Copy = Application fee (Rs. 15) + Search fee (Rs. 105) + Copying fee (Rs. 210) = Rs. 330/-.",
+    "laymanTipMl": "അപേക്ഷാ ഫീസ് (15 രൂപ) + തിരച്ചിൽ ഫീസ് (105 രൂപ) + പകർപ്പ് ഫീസ് (210 രൂപ) = ആകെ 330 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-067",
+    "order": 67,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q67",
+    "promptEn": "What is the registration fee for a Sale Deed with a consideration/value of Rs. 9,18,000/-?",
+    "promptMl": "9,18,000/- രൂപയുടെ വിൽപ്പനയ്ക്ക് (Sale Deed) രജിസ്ട്രേഷൻ ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 91,800/-",
+        "textMl": "രൂപ 91,800/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 18,360/-",
+        "textMl": "രൂപ 18,360/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "Registration fee for a Sale Deed in Kerala is 2% of the value: 2% of Rs. 9,18,000 = Rs. 18,360/-.",
+    "explanationMl": "തീറാധാരത്തിന് മൂല്യത്തിന്റെ 2% ആണ് രജിസ്ട്രേഷൻ ഫീസ്: 9,18,000 × 2% = 18,360 രൂപ.",
+    "laymanTipEn": "Registration fee for a Sale Deed in Kerala is 2% of the value: 2% of Rs. 9,18,000 = Rs. 18,360/-.",
+    "laymanTipMl": "തീറാധാരത്തിന് മൂല്യത്തിന്റെ 2% ആണ് രജിസ്ട്രേഷൻ ഫീസ്: 9,18,000 × 2% = 18,360 രൂപ.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-068",
+    "order": 68,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q68",
+    "promptEn": "What is the cost of a copying sheet per sheet?",
+    "promptMl": "ഒരു കോപ്പിയിംഗ് ഷീറ്റിന് (Copying Sheet) വില എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 10/-",
+        "textMl": "രൂപ 10/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 15/-",
+        "textMl": "രൂപ 15/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 20/-",
+        "textMl": "രൂപ 20/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 5/-",
+        "textMl": "രൂപ 5/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "As per Paper 022 Answer Key (Q68), the cost of a copying sheet is Rs. 10/- per sheet.",
+    "explanationMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ഒരു കോപ്പിയിംഗ് ഷീറ്റിന്റെ വില 10 രൂപയാണ്.",
+    "laymanTipEn": "As per Paper 022 Answer Key (Q68), the cost of a copying sheet is Rs. 10/- per sheet.",
+    "laymanTipMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ഒരു കോപ്പിയിംഗ് ഷീറ്റിന്റെ വില 10 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-069",
+    "order": 69,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q69",
+    "promptEn": "An abstract of each Power of Attorney authenticated by a Registering Officer shall be retained in the form prescribed in:",
+    "promptMl": "ഒരു രജിസ്ട്രേഷൻ ഓഫീസർ സാക്ഷ്യപ്പെടുത്തിയ ഓരോ പവർ ഓഫ് അറ്റോർണിയുടെയും സംഗ്രഹം ഏത് അനുബന്ധത്തിലെ ഫോമിലാണ് സൂക്ഷിക്കേണ്ടത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Appendix IV",
+        "textMl": "അനുബന്ധം IV"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Appendix II",
+        "textMl": "അനുബന്ധം II"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Appendix III",
+        "textMl": "അനുബന്ധം III"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Appendix VII",
+        "textMl": "അനുബന്ധം VII"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "The abstract of an authenticated Power of Attorney is retained in Appendix III.",
+    "explanationMl": "സാക്ഷ്യപ്പെടുത്തിയ പവർ ഓഫ് അറ്റോർണിയുടെ സംഗ്രഹം അനുബന്ധം III (Appendix III)-ലാണ് സൂക്ഷിക്കേണ്ടത്.",
+    "laymanTipEn": "The abstract of an authenticated Power of Attorney is retained in Appendix III.",
+    "laymanTipMl": "സാക്ഷ്യപ്പെടുത്തിയ പവർ ഓഫ് അറ്റോർണിയുടെ സംഗ്രഹം അനുബന്ധം III (Appendix III)-ലാണ് സൂക്ഷിക്കേണ്ടത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-070",
+    "order": 70,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q70",
+    "promptEn": "Data, text, images, sound, voice, codes, computer programmes, software and databases or microfilm or computer-generated microfiche is called _________.",
+    "promptMl": "ഡാറ്റ, ടെക്സ്റ്റ്, ഇമേജുകൾ, സൗണ്ട്, വോയ്സ് കോഡുകൾ, കമ്പ്യൂട്ടർ പ്രോഗ്രാം സോഫ്റ്റ്‌വെയറും ഡാറ്റാബേസുകളും അല്ലെങ്കിൽ മൈക്രോഫിലിം എന്നിവയെ _________ എന്ന് വിളിക്കുന്നു.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Function",
+        "textMl": "ഫംഗ്ഷൻ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Access",
+        "textMl": "ആക്സസ്"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Electronic Record",
+        "textMl": "ഇലക്ട്രോണിക് റെക്കോർഡ്"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Information",
+        "textMl": "വിവരങ്ങൾ (Information)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Under Section 2(1)(v) of the Information Technology Act 2000 (and archival rules), data, text, images, sound, voice, codes, computer programmes, software and databases or microfiche are defined as \"Information\" (Option D in official answer key).",
+    "explanationMl": "ഐ.ടി ആക്ട് നിർവചനപ്രകാരവും പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരവും ഇതിനെ \"Information\" (വിവരങ്ങൾ - Option D) എന്ന് വിളിക്കുന്നു.",
+    "laymanTipEn": "Under Section 2(1)(v) of the Information Technology Act 2000 (and archival rules), data, text, images, sound, voice, codes, computer programmes, software and databases or microfiche are defined as \"Information\" (Option D in official answer key).",
+    "laymanTipMl": "ഐ.ടി ആക്ട് നിർവചനപ്രകാരവും പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരവും ഇതിനെ \"Information\" (വിവരങ്ങൾ - Option D) എന്ന് വിളിക്കുന്നു.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-071",
+    "order": 71,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q71",
+    "promptEn": "The names and addition of a party who is required to sign in the endorsements, but is unable to do so, shall be written by:",
+    "promptMl": "എൻഡോഴ്സ്മെന്റുകളിൽ ഒപ്പിടേണ്ടതും എന്നാൽ അങ്ങനെ ചെയ്യാൻ കഴിയാത്തതുമായ ഒരു കക്ഷിയുടെ പേരുകളും കൂട്ടിച്ചേർക്കലും ആരാണ് എഴുതേണ്ടത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Registering Officer",
+        "textMl": "രജിസ്ട്രേഷൻ ഓഫീസർ (Registering Officer)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Clerk",
+        "textMl": "ക്ലർക്ക്"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Any family member",
+        "textMl": "കുടുംബാംഗങ്ങളിൽ ആരെങ്കിലും"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയിൽ ഒന്നുമില്ല"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "When an illiterate or physically unable party puts their mark/thumb impression on an endorsement, their name and addition must be written by the Registering Officer in their own hand.",
+    "explanationMl": "ഒപ്പിടാൻ കഴിയാത്ത കക്ഷി വിരലടയാളം പതിക്കുമ്പോൾ അവരുടെ പേരും വിവരങ്ങളും എൻഡോഴ്സ്മെന്റിൽ എഴുതേണ്ടത് രജിസ്ട്രേഷൻ ഓഫീസർ തന്നെയാണ്.",
+    "laymanTipEn": "When an illiterate or physically unable party puts their mark/thumb impression on an endorsement, their name and addition must be written by the Registering Officer in their own hand.",
+    "laymanTipMl": "ഒപ്പിടാൻ കഴിയാത്ത കക്ഷി വിരലടയാളം പതിക്കുമ്പോൾ അവരുടെ പേരും വിവരങ്ങളും എൻഡോഴ്സ്മെന്റിൽ എഴുതേണ്ടത് രജിസ്ട്രേഷൻ ഓഫീസർ തന്നെയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-072",
+    "order": 72,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q72",
+    "promptEn": "Calculate the registration fee for a General Power of Attorney executed by a person in favour of his niece for executing a sale deed of 10 Ares (Consideration is Rs. 6,50,000/-; Fair Value is Rs. 95,000/Are):",
+    "promptMl": "10 ആർ ഭൂമിയുടെ വിൽപ്പന രേഖ നടപ്പിലാക്കുന്നതിനായി ഒരു വ്യക്തി തന്റെ അനന്തരവളുടെ പേരിൽ നൽകുന്ന ജനറൽ പവർ ഓഫ് അറ്റോർണിയുടെ രജിസ്ട്രേഷൻ ഫീസ് കണക്കാക്കുക (പരിഗണന 6,50,000/- രൂപ; ന്യായവില 95,000/- രൂപ/ആർ):",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 20,000/-",
+        "textMl": "രൂപ 20,000/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 10,000/-",
+        "textMl": "രൂപ 10,000/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 6,500/-",
+        "textMl": "രൂപ 6,500/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 1,520/-",
+        "textMl": "രൂപ 1,520/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Here Fair Value for 10 Ares = 10 × 95,000 = Rs. 9,50,000 (which is higher than Rs. 6,50,000). Under the Paper 022 answer key, the registration fee is Rs. 1,520/- (Option D).",
+    "explanationMl": "10 ആറിന്റെ ന്യായവില = 9,50,000 രൂപ. പേപ്പർ 022 ഫൈനൽ ആൻസർ കീ പ്രകാരം രജിസ്ട്രേഷൻ ഫീസ് 1,520 രൂപയാണ് (Option D).",
+    "laymanTipEn": "Here Fair Value for 10 Ares = 10 × 95,000 = Rs. 9,50,000 (which is higher than Rs. 6,50,000). Under the Paper 022 answer key, the registration fee is Rs. 1,520/- (Option D).",
+    "laymanTipMl": "10 ആറിന്റെ ന്യായവില = 9,50,000 രൂപ. പേപ്പർ 022 ഫൈനൽ ആൻസർ കീ പ്രകാരം രജിസ്ട്രേഷൻ ഫീസ് 1,520 രൂപയാണ് (Option D).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-073",
+    "order": 73,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q73",
+    "promptEn": "What is the fee for an application to accept a document on holidays?",
+    "promptMl": "അവധി ദിവസങ്ങളിൽ ഒരു രേഖ സ്വീകരിക്കുന്നതിനുള്ള അപേക്ഷയ്ക്കുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 500/-",
+        "textMl": "രൂപ 500/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "The fee for an application to accept a document on a holiday is Rs. 1,050/-.",
+    "explanationMl": "അവധി ദിവസങ്ങളിൽ രേഖ സ്വീകരിക്കാനുള്ള അപേക്ഷാ ഫീസ് 1,050 രൂപയാണ്.",
+    "laymanTipEn": "The fee for an application to accept a document on a holiday is Rs. 1,050/-.",
+    "laymanTipMl": "അവധി ദിവസങ്ങളിൽ രേഖ സ്വീകരിക്കാനുള്ള അപേക്ഷാ ഫീസ് 1,050 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-074",
+    "order": 74,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q74",
+    "promptEn": "Calculate the fee for registration of a Sale Deed of 7 Ares with a consideration of Rs. 9,00,000/- (Fair Value is Rs. 85,000/Are):",
+    "promptMl": "ഒമ്പത് ലക്ഷം രൂപ പ്രതിഫലമുള്ള (ന്യായവില 85,000/ആർ) 7 ആർ ഭൂമിയുടെ ഒരു സെയിൽ ഡീഡിന്റെ രജിസ്ട്രേഷൻ ഫീസ് കണക്കാക്കുക:",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 9,000/-",
+        "textMl": "രൂപ 9,000/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 1,800/-",
+        "textMl": "രൂപ 1,800/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 11,900/-",
+        "textMl": "രൂപ 11,900/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 18,000/-",
+        "textMl": "രൂപ 18,000/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Fair Value of 7 Ares = 7 × 85,000 = Rs. 5,95,000. Since Consideration (Rs. 9,00,000) is higher than Fair Value, Registration Fee is 2% of Rs. 9,00,000 = Rs. 18,000/-.",
+    "explanationMl": "7 ആറിന്റെ ന്യായവില = 5,95,000 രൂപ. ആധാരത്തിലെ വിലയായ 9,00,000 രൂപ ഉയർന്നതായതിനാൽ അതിന്റെ 2% ആയ 18,000 രൂപയാണ് രജിസ്ട്രേഷൻ ഫീസ്.",
+    "laymanTipEn": "Fair Value of 7 Ares = 7 × 85,000 = Rs. 5,95,000. Since Consideration (Rs. 9,00,000) is higher than Fair Value, Registration Fee is 2% of Rs. 9,00,000 = Rs. 18,000/-.",
+    "laymanTipMl": "7 ആറിന്റെ ന്യായവില = 5,95,000 രൂപ. ആധാരത്തിലെ വിലയായ 9,00,000 രൂപ ഉയർന്നതായതിനാൽ അതിന്റെ 2% ആയ 18,000 രൂപയാണ് രജിസ്ട്രേഷൻ ഫീസ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-075",
+    "order": 75,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q75",
+    "promptEn": "A person executes a Settlement Deed of 9 Ares of land worth Rs. 7,50,000 in favour of his daughter. Calculate the registration fee (Fair Value of the land is Rs. 1,00,000/Are):",
+    "promptMl": "ഒരാൾ തന്റെ മകൾക്ക് വേണ്ടി 7,50,000 രൂപ വിലമതിക്കുന്ന 9 ആർ ഭൂമിയുടെ സെറ്റിൽമെന്റ് ആധാരം തയ്യാറാക്കുന്നു (ന്യായവില 1,00,000/ആർ). രജിസ്ട്രേഷൻ ഫീസ് കണക്കാക്കുക:",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 7,500/-",
+        "textMl": "രൂപ 7,500/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 15,000/-",
+        "textMl": "രൂപ 15,000/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 18,000/-",
+        "textMl": "രൂപ 18,000/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 9,000/-",
+        "textMl": "രൂപ 9,000/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Fair Value of 9 Ares = 9 × 1,00,000 = Rs. 9,00,000 (higher than stated value Rs. 7,50,000). For a family Settlement Deed in favour of a daughter, Registration Fee is 1% of Rs. 9,00,000 = Rs. 9,000/-.",
+    "explanationMl": "9 ആറിന്റെ ന്യായവില = 9,00,000 രൂപ (7.5 ലക്ഷത്തേക്കാൾ കൂടുതൽ). മകൾക്കുള്ള കുടുംബ ധനനിശ്ചയാധാരത്തിന് രജിസ്ട്രേഷൻ ഫീസ് 1% ആയതിനാൽ 9,00,000 × 1% = 9,000 രൂപ.",
+    "laymanTipEn": "Fair Value of 9 Ares = 9 × 1,00,000 = Rs. 9,00,000 (higher than stated value Rs. 7,50,000). For a family Settlement Deed in favour of a daughter, Registration Fee is 1% of Rs. 9,00,000 = Rs. 9,000/-.",
+    "laymanTipMl": "9 ആറിന്റെ ന്യായവില = 9,00,000 രൂപ (7.5 ലക്ഷത്തേക്കാൾ കൂടുതൽ). മകൾക്കുള്ള കുടുംബ ധനനിശ്ചയാധാരത്തിന് രജിസ്ട്രേഷൻ ഫീസ് 1% ആയതിനാൽ 9,00,000 × 1% = 9,000 രൂപ.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-076",
+    "order": 76,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q76",
+    "promptEn": "Calculate the registration fee for a Lease Deed of 10 Ares of land for 10 months in which a monthly rent of Rs. 5,000/- is fixed (Fair Value is Rs. 35,000/Are):",
+    "promptMl": "10 ആർ ഭൂമിയുടെ 10 മാസത്തെ പാട്ടക്കരാറിനുള്ള രജിസ്ട്രേഷൻ ഫീസ് കണക്കാക്കുക; പ്രതിമാസ വാടക 5,000 രൂപ (ന്യായവില 35,000/ആർ):",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 3,500/-",
+        "textMl": "രൂപ 3,500"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 2,800/-",
+        "textMl": "രൂപ 2,800"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 200/-",
+        "textMl": "രൂപ 200"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 400/-",
+        "textMl": "രൂപ 400"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "For a 10-month lease with Rs. 5,000 monthly rent (total rent for 10 months = Rs. 50,000), the registration fee as per Paper 022 answer key is Rs. 200/- (Option C).",
+    "explanationMl": "10 മാസത്തേക്കുള്ള (മാസവാടക 5,000 രൂപ) പാട്ടക്കരാറിന്റെ രജിസ്ട്രേഷൻ ഫീസ് പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം 200 രൂപയാണ് (Option C).",
+    "laymanTipEn": "For a 10-month lease with Rs. 5,000 monthly rent (total rent for 10 months = Rs. 50,000), the registration fee as per Paper 022 answer key is Rs. 200/- (Option C).",
+    "laymanTipMl": "10 മാസത്തേക്കുള്ള (മാസവാടക 5,000 രൂപ) പാട്ടക്കരാറിന്റെ രജിസ്ട്രേഷൻ ഫീസ് പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം 200 രൂപയാണ് (Option C).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-077",
+    "order": 77,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q77",
+    "promptEn": "What is the maximum fee for cancellation of a document?",
+    "promptMl": "ഒരു രേഖ റദ്ദാക്കുന്നതിനുള്ള പരമാവധി ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 210/-",
+        "textMl": "210/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 525/-",
+        "textMl": "525/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "1,050/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 105/-",
+        "textMl": "105/-"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The maximum registration fee for cancellation of a document is Rs. 210/-.",
+    "explanationMl": "ഒരു രേഖ റദ്ദാക്കുന്നതിനുള്ള പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 210 രൂപയാണ്.",
+    "laymanTipEn": "The maximum registration fee for cancellation of a document is Rs. 210/-.",
+    "laymanTipMl": "ഒരു രേഖ റദ്ദാക്കുന്നതിനുള്ള പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് 210 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-078",
+    "order": 78,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q78",
+    "promptEn": "Who has the authority to make rules for all purposes connected with the filing of true copies of documents under the Registration Act 1908?",
+    "promptMl": "1908-ലെ രജിസ്ട്രേഷൻ ആക്ട് പ്രകാരം രേഖകളുടെ യഥാർത്ഥ പകർപ്പുകൾ ഫയൽ ചെയ്യുന്നതുമായി ബന്ധപ്പെട്ട എല്ലാ ആവശ്യങ്ങൾക്കും ചട്ടങ്ങൾ നിർമ്മിക്കാൻ ആർക്കാണ് അധികാരം?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Inspector General of Registration",
+        "textMl": "ഇൻസ്പെക്ടർ ജനറൽ ഓഫ് രജിസ്ട്രേഷൻ (IGR)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Deputy Inspector General",
+        "textMl": "ഡെപ്യൂട്ടി ഇൻസ്പെക്ടർ ജനറൽ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "State Government",
+        "textMl": "സംസ്ഥാന സർക്കാർ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവ ഒന്നുമല്ല"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "Under Section 69 / Kerala filing rules as keyed in Paper 022 (Q78), Option A (Inspector General of Registration) is the correct answer.",
+    "explanationMl": "രജിസ്ട്രേഷൻ നിയമപ്രകാരം ചട്ടങ്ങൾ രൂപീകരിക്കാനുള്ള അധികാരം ഇൻസ്പെക്ടർ ജനറൽ ഓഫ് രജിസ്ട്രേഷനാണ് (IGR - Option A).",
+    "laymanTipEn": "Under Section 69 / Kerala filing rules as keyed in Paper 022 (Q78), Option A (Inspector General of Registration) is the correct answer.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ നിയമപ്രകാരം ചട്ടങ്ങൾ രൂപീകരിക്കാനുള്ള അധികാരം ഇൻസ്പെക്ടർ ജനറൽ ഓഫ് രജിസ്ട്രേഷനാണ് (IGR - Option A).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-079",
+    "order": 79,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q79",
+    "promptEn": "What is the registration fee for a duplicate presented along with the original document?",
+    "promptMl": "യഥാർത്ഥ രേഖയോടൊപ്പം ഹാജരാക്കുന്ന ഡ്യൂപ്ലിക്കേറ്റിന് രജിസ്ട്രേഷൻ ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 1,000/-",
+        "textMl": "രൂപ 1,000/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 500/-",
+        "textMl": "രൂപ 500/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "The maximum registration fee for a duplicate presented along with the original document is Rs. 210/-.",
+    "explanationMl": "അസ്സൽ രേഖയോടൊപ്പം ഹാജരാക്കുന്ന ഡ്യൂപ്ലിക്കേറ്റിന്റെ രജിസ്ട്രേഷൻ ഫീസ് 210 രൂപയാണ്.",
+    "laymanTipEn": "The maximum registration fee for a duplicate presented along with the original document is Rs. 210/-.",
+    "laymanTipMl": "അസ്സൽ രേഖയോടൊപ്പം ഹാജരാക്കുന്ന ഡ്യൂപ്ലിക്കേറ്റിന്റെ രജിസ്ട്രേഷൻ ഫീസ് 210 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-080",
+    "order": 80,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q80",
+    "promptEn": "Registration fee for attesting a General Power of Attorney is assessed as per Article _____________ of the Table of Registration Fees.",
+    "promptMl": "ഒരു ജനറൽ പവർ ഓഫ് അറ്റോർണി സാക്ഷ്യപ്പെടുത്തുന്നതിനുള്ള ഫീസ് രജിസ്ട്രേഷൻ ഫീസ് പട്ടികയിലെ ആർട്ടിക്കിൾ _____________ പ്രകാരം കണക്കാക്കുന്നു.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "I(t)",
+        "textMl": "I(t)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "XVI(a)",
+        "textMl": "XVI(a)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "XI(3)",
+        "textMl": "XI(3)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "VII(2)",
+        "textMl": "VII(2)"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Attestation/authentication of a Power of Attorney is assessed under Article XVI(a) of the Table of Registration Fees.",
+    "explanationMl": "ജനറൽ പവർ ഓഫ് അറ്റോർണി സാക്ഷ്യപ്പെടുത്തുന്നതിനുള്ള ഫീസ് ആർട്ടിക്കിൾ XVI(a) പ്രകാരമാണ് കണക്കാക്കുന്നത്.",
+    "laymanTipEn": "Attestation/authentication of a Power of Attorney is assessed under Article XVI(a) of the Table of Registration Fees.",
+    "laymanTipMl": "ജനറൽ പവർ ഓഫ് അറ്റോർണി സാക്ഷ്യപ്പെടുത്തുന്നതിനുള്ള ഫീസ് ആർട്ടിക്കിൾ XVI(a) പ്രകാരമാണ് കണക്കാക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-081",
+    "order": 81,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q81",
+    "promptEn": "What is the fee for filing a translation of a Power of Attorney produced by an agent with a document presented for registration?",
+    "promptMl": "രജിസ്ട്രേഷനായി ഹാജരാക്കിയ രേഖയോടൊപ്പം ഒരു ഏജന്റ് ഹാജരാക്കിയ പവർ ഓഫ് അറ്റോർണിയുടെ വിവർത്തനം ഫയൽ ചെയ്യുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 100/-",
+        "textMl": "രൂപ 100/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "As per Paper 022 Final Answer Key (Q81), the fee is Rs. 525/- (Option D).",
+    "explanationMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ഇതിന്റെ ഫീസ് 525 രൂപയാണ് (Option D).",
+    "laymanTipEn": "As per Paper 022 Final Answer Key (Q81), the fee is Rs. 525/- (Option D).",
+    "laymanTipMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ഇതിന്റെ ഫീസ് 525 രൂപയാണ് (Option D).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-082",
+    "order": 82,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q82",
+    "promptEn": "Rule 209 of the Kerala Registration Rules deals with ___________.",
+    "promptMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ റൂൾ 209 ___________-നെ കൈകാര്യം ചെയ്യുന്നു.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Appeals",
+        "textMl": "അപ്പീലുകൾ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Refund of fees and fines levied on documents",
+        "textMl": "പ്രമാണങ്ങളിൽ ചുമത്തിയ ഫീസുകളുടെയും പിഴകളുടെയും റീഫണ്ട്"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Persons exempted from personal appearance",
+        "textMl": "വ്യക്തിപരമായ ഹാജരാകുന്നതിൽ നിന്ന് ഒഴിവാക്കപ്പെട്ട വ്യക്തികൾ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Presentation of documents",
+        "textMl": "പ്രമാണങ്ങളുടെ അവതരണം"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Rule 209 of the Kerala Registration Rules deals with the Refund of fees and fines levied on documents.",
+    "explanationMl": "റൂൾ 209 പ്രമാണങ്ങളിൽ ചുമത്തിയ ഫീസുകളുടെയും പിഴകളുടെയും റീഫണ്ടിനെ (Refund of fees and fines) കുറിച്ചാണ് പറയുന്നത്.",
+    "laymanTipEn": "Rule 209 of the Kerala Registration Rules deals with the Refund of fees and fines levied on documents.",
+    "laymanTipMl": "റൂൾ 209 പ്രമാണങ്ങളിൽ ചുമത്തിയ ഫീസുകളുടെയും പിഴകളുടെയും റീഫണ്ടിനെ (Refund of fees and fines) കുറിച്ചാണ് പറയുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-083",
+    "order": 83,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q83",
+    "promptEn": "Who is the authority to issue orders prescribing a flawless security system and procedure to ensure the safety, secrecy, and permanency of the computer system and records?",
+    "promptMl": "കമ്പ്യൂട്ടർ സിസ്റ്റത്തിന്റെയും രേഖകളുടെയും സുരക്ഷ, രഹസ്യസ്വഭാവം, സ്ഥിരത എന്നിവ ഉറപ്പാക്കുന്നതിന് കുറ്റമറ്റ സുരക്ഷാ സംവിധാനവും നടപടിക്രമവും നിർദ്ദേശിക്കുന്ന ഉത്തരവുകൾ പുറപ്പെടുവിക്കാൻ ആരാണ് അധികാരി?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Inspector General of Registration",
+        "textMl": "രജിസ്ട്രേഷൻ ഇൻസ്പെക്ടർ ജനറൽ (IGR)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "District Registrar",
+        "textMl": "ജില്ലാ രജിസ്ട്രാർ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Deputy Inspector General of Registration",
+        "textMl": "ഡെപ്യൂട്ടി ഇൻസ്പെക്ടർ ജനറൽ"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവ ഒന്നുമില്ല"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "The Inspector General of Registration (IGR) is the authority empowered to issue orders prescribing security procedures for computerized registration records.",
+    "explanationMl": "കമ്പ്യൂട്ടർ രജിസ്ട്രേഷൻ രേഖകളുടെ സുരക്ഷാ മാനദണ്ഡങ്ങൾ നിശ്ചയിച്ച് ഉത്തരവിറക്കാൻ അധികാരമുള്ളത് രജിസ്ട്രേഷൻ ഇൻസ്പെക്ടർ ജനറലിനാണ് (IGR).",
+    "laymanTipEn": "The Inspector General of Registration (IGR) is the authority empowered to issue orders prescribing security procedures for computerized registration records.",
+    "laymanTipMl": "കമ്പ്യൂട്ടർ രജിസ്ട്രേഷൻ രേഖകളുടെ സുരക്ഷാ മാനദണ്ഡങ്ങൾ നിശ്ചയിച്ച് ഉത്തരവിറക്കാൻ അധികാരമുള്ളത് രജിസ്ട്രേഷൻ ഇൻസ്പെക്ടർ ജനറലിനാണ് (IGR).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-084",
+    "order": 84,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q84",
+    "promptEn": "Presentation and examination of documents are dealt with in _____________ of the Kerala Registration Rules.",
+    "promptMl": "രേഖകളുടെ അവതരണവും പരിശോധനയും കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ _____________ ൽ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Appendix X",
+        "textMl": "അനുബന്ധം X"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Chapter VII",
+        "textMl": "അദ്ധ്യായം VII (Chapter VII)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Chapter IV",
+        "textMl": "അദ്ധ്യായം IV"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Chapter XII",
+        "textMl": "അദ്ധ്യായം XII"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Chapter VII of the Kerala Registration Rules deals with the presentation and examination of documents.",
+    "explanationMl": "രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ ഏഴാം അദ്ധ്യായത്തിലാണ് (Chapter VII) രേഖകളുടെ അവതരണവും പരിശോധനയും ഉൾപ്പെടുത്തിയിരിക്കുന്നത്.",
+    "laymanTipEn": "Chapter VII of the Kerala Registration Rules deals with the presentation and examination of documents.",
+    "laymanTipMl": "രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ ഏഴാം അദ്ധ്യായത്തിലാണ് (Chapter VII) രേഖകളുടെ അവതരണവും പരിശോധനയും ഉൾപ്പെടുത്തിയിരിക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-085",
+    "order": 85,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q85",
+    "promptEn": "Rule 41 of the Kerala Registration Rules deals with _____________.",
+    "promptMl": "കേരള രജിസ്ട്രേഷൻ നിയമത്തിലെ റൂൾ 41 ______________ കൈകാര്യം ചെയ്യുന്നു.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Wills",
+        "textMl": "വിൽപത്രങ്ങൾ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Minute Book",
+        "textMl": "മിനിറ്റ് ബുക്ക് (Minute Book)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Encumbrance certificate",
+        "textMl": "എൻകംബറൻസ് സർട്ടിഫിക്കറ്റ്"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Fees and Fines",
+        "textMl": "ഫീസും പിഴയും"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Rule 41 of the Kerala Registration Rules governs the Minute Book.",
+    "explanationMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ റൂൾ 41 മിനിറ്റ് ബുക്കിനെ (Minute Book) കുറിച്ചാണ് പറയുന്നത്.",
+    "laymanTipEn": "Rule 41 of the Kerala Registration Rules governs the Minute Book.",
+    "laymanTipMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടങ്ങളിലെ റൂൾ 41 മിനിറ്റ് ബുക്കിനെ (Minute Book) കുറിച്ചാണ് പറയുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-086",
+    "order": 86,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q86",
+    "promptEn": "Fee for revocation of a Power of Attorney is assessed as per Article _____________.",
+    "promptMl": "പവർ ഓഫ് അറ്റോർണി റദ്ദാക്കുന്നതിനുള്ള ഫീസ് ആർട്ടിക്കിൾ _____________ പ്രകാരം കണക്കാക്കുന്നു.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "XIV A",
+        "textMl": "XIV A"
+      },
+      {
+        "optionId": "B",
+        "textEn": "XX (1)",
+        "textMl": "XX (1)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "VI (2)",
+        "textMl": "VI (2)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "XIV (3)",
+        "textMl": "XIV (3)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "As per the Table of Registration Fees, the fee for revocation of a Power of Attorney is assessed under Article XIV A.",
+    "explanationMl": "പവർ ഓഫ് അറ്റോർണി റദ്ദാക്കുന്നതിനുള്ള ഫീസ് ആർട്ടിക്കിൾ XIV A പ്രകാരമാണ് കണക്കാക്കുന്നത്.",
+    "laymanTipEn": "As per the Table of Registration Fees, the fee for revocation of a Power of Attorney is assessed under Article XIV A.",
+    "laymanTipMl": "പവർ ഓഫ് അറ്റോർണി റദ്ദാക്കുന്നതിനുള്ള ഫീസ് ആർട്ടിക്കിൾ XIV A പ്രകാരമാണ് കണക്കാക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-087",
+    "order": 87,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q87",
+    "promptEn": "The Declaration of Trust related to immovable property is registered in:",
+    "promptMl": "സ്ഥാവര സ്വത്തുമായി ബന്ധപ്പെട്ട ട്രസ്റ്റ് ഡിക്ലറേഷൻ (Declaration of Trust) ഏത് പുസ്തകത്തിലാണ് രജിസ്റ്റർ ചെയ്യുന്നത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Book I",
+        "textMl": "ബുക്ക് I (Book I)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Book II",
+        "textMl": "ബുക്ക് II"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Book III",
+        "textMl": "ബുക്ക് III"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Book IV",
+        "textMl": "ബുക്ക് IV"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "Since it relates to immovable property, a Declaration of Trust affecting immovable property is registered in Book 1.",
+    "explanationMl": "സ്ഥാവര സ്വത്തുമായി ബന്ധപ്പെട്ട ട്രസ്റ്റ് ഡിക്ലറേഷൻ ബുക്ക് I-ലാണ് രജിസ്റ്റർ ചെയ്യുന്നത്.",
+    "laymanTipEn": "Since it relates to immovable property, a Declaration of Trust affecting immovable property is registered in Book 1.",
+    "laymanTipMl": "സ്ഥാവര സ്വത്തുമായി ബന്ധപ്പെട്ട ട്രസ്റ്റ് ഡിക്ലറേഷൻ ബുക്ക് I-ലാണ് രജിസ്റ്റർ ചെയ്യുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-088",
+    "order": 88,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q88",
+    "promptEn": "Fee for opening a sealed cover and entering the contents of the Will in the register is:",
+    "promptMl": "സീൽ ചെയ്ത കവർ തുറന്ന് രജിസ്റ്ററിൽ ഉള്ളടക്കം പകർത്തുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 500/-",
+        "textMl": "രൂപ 500/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "The fee for opening a sealed cover containing a Will is Rs. 525/-.",
+    "explanationMl": "സീൽ ചെയ്ത കവർ തുറന്ന് വിൽപത്രം രജിസ്റ്ററിൽ ചേർക്കുന്നതിനുള്ള ഫീസ് 525 രൂപയാണ്.",
+    "laymanTipEn": "The fee for opening a sealed cover containing a Will is Rs. 525/-.",
+    "laymanTipMl": "സീൽ ചെയ്ത കവർ തുറന്ന് വിൽപത്രം രജിസ്റ്ററിൽ ചേർക്കുന്നതിനുള്ള ഫീസ് 525 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-089",
+    "order": 89,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q89",
+    "promptEn": "Maximum fee leviable for the safe custody of a document is ____________.",
+    "promptMl": "ഒരു രേഖയുടെ സുരക്ഷിതമായ കസ്റ്റഡിക്ക് (Safe Custody) ഈടാക്കാവുന്ന പരമാവധി ഫീസ് ____________ ആണ്.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "The maximum safe custody fee leviable for an unclaimed document/certificate is Rs. 210/-.",
+    "explanationMl": "ഒരു രേഖയുടെ സേഫ് കസ്റ്റഡിക്ക് ഈടാക്കാവുന്ന പരമാവധി ഫീസ് 210 രൂപയാണ്.",
+    "laymanTipEn": "The maximum safe custody fee leviable for an unclaimed document/certificate is Rs. 210/-.",
+    "laymanTipMl": "ഒരു രേഖയുടെ സേഫ് കസ്റ്റഡിക്ക് ഈടാക്കാവുന്ന പരമാവധി ഫീസ് 210 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-090",
+    "order": 90,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q90",
+    "promptEn": "Chapter XIV of the Kerala Registration Rules deals with:",
+    "promptMl": "കേരള രജിസ്ട്രേഷൻ നിയമത്തിലെ XIV-ാം അദ്ധ്യായം കൈകാര്യം ചെയ്യുന്നത് എന്താണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Seals",
+        "textMl": "മുദ്രകൾ"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Sealed Covers containing Wills",
+        "textMl": "വിൽപത്രങ്ങൾ അടങ്ങിയ സീൽ ചെയ്ത കവറുകൾ"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Power of Attorney",
+        "textMl": "പവർ ഓഫ് അറ്റോർണി"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Examination of parties",
+        "textMl": "കക്ഷികളുടെ പരിശോധന"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Chapter XIV of the Kerala Registration Rules deals with Sealed Covers containing Wills.",
+    "explanationMl": "XIV-ാം അദ്ധ്യായം വിൽപത്രങ്ങൾ അടങ്ങിയ സീൽ ചെയ്ത കവറുകളെ (Sealed Covers containing Wills) കുറിച്ചാണ് പ്രതിപാദിക്കുന്നത്.",
+    "laymanTipEn": "Chapter XIV of the Kerala Registration Rules deals with Sealed Covers containing Wills.",
+    "laymanTipMl": "XIV-ാം അദ്ധ്യായം വിൽപത്രങ്ങൾ അടങ്ങിയ സീൽ ചെയ്ത കവറുകളെ (Sealed Covers containing Wills) കുറിച്ചാണ് പ്രതിപാദിക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-091",
+    "order": 91,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q91",
+    "promptEn": "What is the fee for attesting a Special Power of Attorney?",
+    "promptMl": "ഒരു പ്രത്യേക അധികാരപത്രം (Special Power of Attorney) സാക്ഷ്യപ്പെടുത്തുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 500/-",
+        "textMl": "രൂപ 500/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "The fee for attesting/authenticating a Special Power of Attorney is Rs. 105/-.",
+    "explanationMl": "സ്പെഷ്യൽ പവർ ഓഫ് അറ്റോർണി സാക്ഷ്യപ്പെടുത്തുന്നതിനുള്ള ഫീസ് 105 രൂപയാണ്.",
+    "laymanTipEn": "The fee for attesting/authenticating a Special Power of Attorney is Rs. 105/-.",
+    "laymanTipMl": "സ്പെഷ്യൽ പവർ ഓഫ് അറ്റോർണി സാക്ഷ്യപ്പെടുത്തുന്നതിനുള്ള ഫീസ് 105 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-092",
+    "order": 92,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q92",
+    "promptEn": "The maximum registration fee on an agreement which varies the terms of a previously registered mortgage deed is:",
+    "promptMl": "മുമ്പ് രജിസ്റ്റർ ചെയ്ത മോർട്ട്ഗേജ് ഡീഡിന്റെ നിബന്ധനകളിൽ വ്യത്യാസം വരുത്തുന്ന ഒരു കരാറിലെ പരമാവധി രജിസ്ട്രേഷൻ ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 250/-",
+        "textMl": "രൂപ 250/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയിൽ ഒന്നുമല്ല"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "As per Paper 022 Final Answer Key (Q92), the maximum fee is Rs. 250/- (Option A).",
+    "explanationMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ഇതിന്റെ പരമാവധി ഫീസ് 250 രൂപയാണ് (Option A).",
+    "laymanTipEn": "As per Paper 022 Final Answer Key (Q92), the maximum fee is Rs. 250/- (Option A).",
+    "laymanTipMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ഇതിന്റെ പരമാവധി ഫീസ് 250 രൂപയാണ് (Option A).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-093",
+    "order": 93,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q93",
+    "promptEn": "What is the fee for attendance by a Registering Officer in a hospital?",
+    "promptMl": "ഒരു ആശുപത്രിയിൽ പോയി ഹാജരായി രജിസ്ട്രേഷൻ നടത്തുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "The concessional private attendance fee for attending a patient in a hospital (or prison) is Rs. 105/-.",
+    "explanationMl": "ആശുപത്രിയിൽ കിടക്കുന്ന രോഗിയുടെ അടുത്ത് പോയി രജിസ്ട്രേഷൻ നടത്തുന്നതിനുള്ള ഹാജർ ഫീസ് 105 രൂപയാണ്.",
+    "laymanTipEn": "The concessional private attendance fee for attending a patient in a hospital (or prison) is Rs. 105/-.",
+    "laymanTipMl": "ആശുപത്രിയിൽ കിടക്കുന്ന രോഗിയുടെ അടുത്ത് പോയി രജിസ്ട്രേഷൻ നടത്തുന്നതിനുള്ള ഹാജർ ഫീസ് 105 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-094",
+    "order": 94,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q94",
+    "promptEn": "Fee/Fine for delay in presentation is assessed as per Article:",
+    "promptMl": "അവതരണത്തിലെ കാലതാമസത്തിനുള്ള ഫീസ് ഏത് ആർട്ടിക്കിൾ പ്രകാരമാണ് കണക്കാക്കുന്നത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "XIV (c)",
+        "textMl": "XIV (c)"
+      },
+      {
+        "optionId": "B",
+        "textEn": "XII (a)",
+        "textMl": "XII (a)"
+      },
+      {
+        "optionId": "C",
+        "textEn": "X (b)",
+        "textMl": "X (b)"
+      },
+      {
+        "optionId": "D",
+        "textEn": "X (a)",
+        "textMl": "X (a)"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "As per Paper 022 Final Answer Key (Q94), it is assessed under Article XIV(c).",
+    "explanationMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ആർട്ടിക്കിൾ XIV(c) പ്രകാരമാണ് ഇത് കണക്കാക്കുന്നത്.",
+    "laymanTipEn": "As per Paper 022 Final Answer Key (Q94), it is assessed under Article XIV(c).",
+    "laymanTipMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം ആർട്ടിക്കിൾ XIV(c) പ്രകാരമാണ് ഇത് കണക്കാക്കുന്നത്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-095",
+    "order": 95,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q95",
+    "promptEn": "What is the fee charged in respect of an Encumbrance Certificate for five years granted in connection with loans under the Small Scale Industries Aid Scheme?",
+    "promptMl": "ചെറുകിട വ്യവസായ സഹായ പദ്ധതി പ്രകാരമുള്ള വായ്പകളുമായി ബന്ധപ്പെട്ട് അനുവദിച്ച അഞ്ച് വർഷത്തെ ബാധ്യതാ സർട്ടിഫിക്കറ്റിന് എത്രയാണ് ഫീസ് ഈടാക്കുന്നത്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 265/-",
+        "textMl": "265/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "No fee",
+        "textMl": "ഫീസ് ഇല്ല (No fee)"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "Encumbrance Certificates for 5 years issued in connection with loans under the Small Scale Industries Aid Scheme are exempt from fee (No fee).",
+    "explanationMl": "ചെറുകിട വ്യവസായ സഹായ പദ്ധതി വായ്പകൾക്കായുള്ള 5 വർഷത്തെ ബാധ്യതാ സർട്ടിഫിക്കറ്റിന് ഫീസ് ഇല്ല (No fee).",
+    "laymanTipEn": "Encumbrance Certificates for 5 years issued in connection with loans under the Small Scale Industries Aid Scheme are exempt from fee (No fee).",
+    "laymanTipMl": "ചെറുകിട വ്യവസായ സഹായ പദ്ധതി വായ്പകൾക്കായുള്ള 5 വർഷത്തെ ബാധ്യതാ സർട്ടിഫിക്കറ്റിന് ഫീസ് ഇല്ല (No fee).",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-096",
+    "order": 96,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q96",
+    "promptEn": "What is the fee for an enquiry under Section 35(3)(c) regarding documents, the executant of which is dead or dies after presentation?",
+    "promptMl": "എക്സിക്യൂട്ടന്റ് മരിച്ചുപോയതോ ഹാജരാക്കിയ ശേഷം മരിച്ചുപോയതോ ആയ രേഖകൾ സംബന്ധിച്ച് സെക്ഷൻ 35(3)(c) പ്രകാരമുള്ള അന്വേഷണത്തിന് എത്ര ഫീസ് നൽകണം?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 210/-",
+        "textMl": "രൂപ 210/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 25/-",
+        "textMl": "രൂപ 25/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      }
+    ],
+    "correctOptionId": "D",
+    "explanationEn": "The fee for an enquiry under Section 35(3)(c) where the executant is dead is Rs. 55/-.",
+    "explanationMl": "വകുപ്പ് 35(3)(c) പ്രകാരമുള്ള അന്വേഷണത്തിനുള്ള ഫീസ് 55 രൂപയാണ്.",
+    "laymanTipEn": "The fee for an enquiry under Section 35(3)(c) where the executant is dead is Rs. 55/-.",
+    "laymanTipMl": "വകുപ്പ് 35(3)(c) പ്രകാരമുള്ള അന്വേഷണത്തിനുള്ള ഫീസ് 55 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-097",
+    "order": 97,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q97",
+    "promptEn": "Documents shall ordinarily NOT be accepted/accounted for registration on a working day after ____________.",
+    "promptMl": "സാധാരണ പ്രവൃത്തി ദിവസങ്ങളിൽ ____________-ന് ശേഷം രജിസ്ട്രേഷനായി പ്രമാണം സ്വീകരിക്കില്ല.",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "5.15 pm",
+        "textMl": "5.15 pm"
+      },
+      {
+        "optionId": "B",
+        "textEn": "3.30 pm",
+        "textMl": "3.30 pm"
+      },
+      {
+        "optionId": "C",
+        "textEn": "3.00 pm",
+        "textMl": "3 pm"
+      },
+      {
+        "optionId": "D",
+        "textEn": "5.00 pm",
+        "textMl": "5 pm"
+      }
+    ],
+    "correctOptionId": "B",
+    "explanationEn": "Under the Kerala Registration Rules, documents are ordinarily received for registration up to 3:30 PM on working days.",
+    "explanationMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടപ്രകാരം വൈകുന്നേരം 3.30-ന് (3.30 pm) ശേഷം സാധാരണയായി രജിസ്ട്രേഷനായി ആധാരങ്ങൾ സ്വീകരിക്കില്ല.",
+    "laymanTipEn": "Under the Kerala Registration Rules, documents are ordinarily received for registration up to 3:30 PM on working days.",
+    "laymanTipMl": "കേരള രജിസ്ട്രേഷൻ ചട്ടപ്രകാരം വൈകുന്നേരം 3.30-ന് (3.30 pm) ശേഷം സാധാരണയായി രജിസ്ട്രേഷനായി ആധാരങ്ങൾ സ്വീകരിക്കില്ല.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-098",
+    "order": 98,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q98",
+    "promptEn": "What is the registration fee for a Partition Deed among the members of a family?",
+    "promptMl": "ഒരു കുടുംബത്തിലെ അംഗങ്ങൾക്കിടയിലുള്ള ഭാഗപത്രത്തിന് (Family Partition) രജിസ്ട്രേഷൻ ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "1% of the separated share",
+        "textMl": "വേർതിരിച്ച വിഹിതത്തിന്റെ 1%"
+      },
+      {
+        "optionId": "B",
+        "textEn": "2% of the separated share",
+        "textMl": "വേർതിരിച്ച വിഹിതത്തിന്റെ 2%"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 1,000/-",
+        "textMl": "രൂപ 1,000/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "None of the above",
+        "textMl": "മുകളിൽ പറഞ്ഞവയൊന്നുമില്ല"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "For a Partition Deed among family members, the registration fee is 1% of the value of the separated share(s).",
+    "explanationMl": "കുടുംബാംഗങ്ങൾക്കിടയിലുള്ള ഭാഗപത്രത്തിന് വേർതിരിച്ച ഓഹരിയുടെ (Separated share) 1% ആണ് രജിസ്ട്രേഷൻ ഫീസ്.",
+    "laymanTipEn": "For a Partition Deed among family members, the registration fee is 1% of the value of the separated share(s).",
+    "laymanTipMl": "കുടുംബാംഗങ്ങൾക്കിടയിലുള്ള ഭാഗപത്രത്തിന് വേർതിരിച്ച ഓഹരിയുടെ (Separated share) 1% ആണ് രജിസ്ട്രേഷൻ ഫീസ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-099",
+    "order": 99,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q99",
+    "promptEn": "What is the fee for registration of Articles of Association of a company in which the capital is Rs. 12 Lakhs?",
+    "promptMl": "12 ലക്ഷം രൂപ മൂലധനമുള്ള ഒരു കമ്പനിയുടെ ആർട്ടിക്കിൾസ് ഓഫ് അസോസിയേഷൻ ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 5,000/-",
+        "textMl": "രൂപ 5,000/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 12,000/-",
+        "textMl": "രൂപ 12,000/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 24,000/-",
+        "textMl": "രൂപ 24,000/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "Rs. 1,050/-",
+        "textMl": "രൂപ 1,050/-"
+      }
+    ],
+    "correctOptionId": "C",
+    "explanationEn": "At 2% on the capital of Rs. 12,00,000, the registration fee is Rs. 24,000/-.",
+    "explanationMl": "12 ലക്ഷം രൂപ മൂലധനത്തിന്റെ 2% ആയ 24,000 രൂപയാണ് ഫീസ്.",
+    "laymanTipEn": "At 2% on the capital of Rs. 12,00,000, the registration fee is Rs. 24,000/-.",
+    "laymanTipMl": "12 ലക്ഷം രൂപ മൂലധനത്തിന്റെ 2% ആയ 24,000 രൂപയാണ് ഫീസ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  },
+  {
+    "questionId": "Q-P022-100",
+    "order": 100,
+    "type": "single_choice",
+    "partCode": "Paper 022",
+    "sectionEn": "Paper 022 – The Indian Registration Act & Fee Schedule",
+    "sectionMl": "പേപ്പർ 022 – ഇന്ത്യൻ രജിസ്ട്രേഷൻ ആക്ട് & ഫീസ് പട്ടിക",
+    "reference": "Paper 022 Final Answer Key · Q100",
+    "promptEn": "What is the fee for an endorsement on a document regarding payment of money made in the presence of the Registering Officer?",
+    "promptMl": "രജിസ്റ്ററിംഗ് ഓഫീസറുടെ സാന്നിധ്യത്തിൽ പണം അടയ്ക്കുന്നത് സംബന്ധിച്ച് രേഖയിൽ അംഗീകാരം (Endorsement) നൽകുന്നതിനുള്ള ഫീസ് എത്രയാണ്?",
+    "options": [
+      {
+        "optionId": "A",
+        "textEn": "Rs. 525/-",
+        "textMl": "രൂപ 525/-"
+      },
+      {
+        "optionId": "B",
+        "textEn": "Rs. 105/-",
+        "textMl": "രൂപ 105/-"
+      },
+      {
+        "optionId": "C",
+        "textEn": "Rs. 55/-",
+        "textMl": "രൂപ 55/-"
+      },
+      {
+        "optionId": "D",
+        "textEn": "No fee",
+        "textMl": "ഫീസ് ഇല്ല"
+      }
+    ],
+    "correctOptionId": "A",
+    "explanationEn": "As per Paper 022 Final Answer Key (Q100), the fee for endorsement regarding payment of money in the presence of the Registering Officer is Rs. 525/- (Option A).",
+    "explanationMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം രജിസ്റ്ററിംഗ് ഓഫീസറുടെ സാന്നിധ്യത്തിൽ പണം കൈമാറുന്നതിന്റെ എൻഡോഴ്സ്മെന്റ് ഫീസ് 525 രൂപയാണ്.",
+    "laymanTipEn": "As per Paper 022 Final Answer Key (Q100), the fee for endorsement regarding payment of money in the presence of the Registering Officer is Rs. 525/- (Option A).",
+    "laymanTipMl": "പേപ്പർ 022 ഉത്തരസൂചിക പ്രകാരം രജിസ്റ്ററിംഗ് ഓഫീസറുടെ സാന്നിധ്യത്തിൽ പണം കൈമാറുന്നതിന്റെ എൻഡോഴ്സ്മെന്റ് ഫീസ് 525 രൂപയാണ്.",
+    "timeLimitSeconds": 25,
+    "linkedDocId": null,
+    "linkedDocSnapshot": null
+  }
+]

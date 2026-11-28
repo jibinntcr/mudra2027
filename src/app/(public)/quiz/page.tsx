@@ -193,6 +193,19 @@ function QuizLobbyInner() {
               </span>
             </div>
 
+            {/* Exclusive Layman-Friendly Model Exam Page Banner */}
+            <div className="pt-2">
+              <Link
+                href="/quiz/model-exam"
+                className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-orange-400 px-5 py-3 text-xs sm:text-sm font-black text-[#0b192c] shadow-xl hover:scale-[1.01] transition active:scale-95"
+              >
+                <Sparkles className="h-4 w-4 shrink-0" />
+                <span>
+                  NEW: 100 Model Questions Layman Concept Quiz (Parts A–H + Paper 022) →
+                </span>
+              </Link>
+            </div>
+
             {catalog?.currentUser && (
               <div className="pt-2 flex flex-wrap items-center gap-3">
                 <Link
