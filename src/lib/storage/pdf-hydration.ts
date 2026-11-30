@@ -1,9 +1,11 @@
+import fs from 'fs';
+import path from 'path';
 import type { LibraryDocument } from '@/lib/db/types';
 import {
   getPrivateObjectStat,
   putPrivateObject,
 } from './private-storage';
-import { buildValidPdfBuffer } from '../../../scripts/import/migrate-eaadharam';
+import { buildFormattedMultiPagePdfBuffer } from '../../../scripts/import/mudra30-categories';
 
 /**
  * Extracts Google Drive file ID from `sourceId` (`gdrive:<id>`) or `sourceUrl` (`...id=<id>`).
@@ -20,12 +22,12 @@ export function resolveDriveFileId(doc: LibraryDocument): string | null {
 }
 
 /**
- * Ensures the authentic original PDF binary is present in private storage before serving or streaming.
+ * Ensures the authentic PDF binary is present in private storage before serving or streaming.
  *
- * - If the file already exists in `private_storage` and is a real multi-KB PDF (> 5 KB), uses it directly.
- * - Otherwise (e.g., on Vercel Serverless cold start where `/tmp` starts empty, or if a document previously
- *   had a small placeholder), fetches the original authentic PDF directly from Google Drive using `confirm=t`
- *   and saves it into private storage under `documents/<docId>/v<version>/document.pdf`.
+ * - If the file already exists in `private_storage` (e.g. imported from `mudra30` or converted from `.pmd`/`.docx`),
+ *   uses it directly.
+ * - If running on Vercel Serverless cold start where `/tmp` starts empty, checks if the local `mudra30` PDF exists,
+ *   or reconstructs the formatted multi-page PDF document with full Layman + Lawyer/Expert bilingual guidance and extracted text.
  */
 export async function ensureAuthenticPdfInPrivateStorage(
   doc: LibraryDocument,
@@ -33,8 +35,29 @@ export async function ensureAuthenticPdfInPrivateStorage(
   pageCount = 2
 ): Promise<{ size: number; mtime: Date } | null> {
   const existingStat = await getPrivateObjectStat(storageKey);
-  if (existingStat && existingStat.size > 5000) {
+  if (existingStat && existingStat.size > 800) {
     return existingStat;
+  }
+
+  // Check if local mudra30 source PDF exists on disk (and is not an iCloud dataless stub)
+  if (doc.sourceId && doc.sourceId.startsWith('mudra30:')) {
+    const relPath = doc.sourceId.replace('mudra30:', '');
+    const candidatePath = path.resolve(process.cwd(), 'mudra30', relPath);
+    try {
+      if (fs.existsSync(candidatePath) && candidatePath.toLowerCase().endsWith('.pdf')) {
+        const st = fs.statSync(candidatePath);
+        const hasBlocks = typeof st.blocks === 'number' ? st.blocks > 0 : true;
+        if (hasBlocks && st.size > 500 && st.size < 45 * 1024 * 1024) {
+          const buf = fs.readFileSync(candidatePath);
+          if (buf.subarray(0, 5).toString('ascii') === '%PDF-') {
+            await putPrivateObject(storageKey, buf);
+            return await getPrivateObjectStat(storageKey);
+          }
+        }
+      }
+    } catch {
+      // fall through to formatted multi-page PDF builder
+    }
   }
 
   const driveId = resolveDriveFileId(doc);
@@ -48,7 +71,7 @@ export async function ensureAuthenticPdfInPrivateStorage(
       try {
         const res = await fetch(url, {
           redirect: 'follow',
-          signal: AbortSignal.timeout(15000),
+          signal: AbortSignal.timeout(12000),
           headers: {
             'User-Agent': 'Mozilla/5.0 (compatible; MudraPublicationsReader/1.0)',
           },
@@ -71,14 +94,44 @@ export async function ensureAuthenticPdfInPrivateStorage(
     return existingStat;
   }
 
-  const fallbackBuf = buildValidPdfBuffer({
+  // Split summaryEn into Layman & Expert parts if formatted with " | "
+  const sumParts = (doc.summaryEn || '').split(' | ');
+  const laymanSummaryEn =
+    sumParts[0] ||
+    `Citizen & Layman Guide: Official Kerala Registration & Legal Archive document (${doc.documentNumber}).`;
+  const expertSummaryEn =
+    sumParts[1] ||
+    `Lawyer & Document Writer Reference: Statutory & departmental ruling (${doc.documentNumber} - ${doc.titleEn}).`;
+
+  const extractedLines = (doc.extractedText || '')
+    .split(/\r?\n|(?=\b\d+\.\s)/)
+    .map((l) => l.trim())
+    .filter(Boolean);
+
+  const fallbackBuf = buildFormattedMultiPagePdfBuffer({
     documentNumber: doc.documentNumber,
     titleEn: doc.titleEn,
-    summaryEn: `${doc.documentNumber} ${doc.titleEn} ${doc.summaryEn}`,
+    titleMl: doc.titleMl,
     categoryLabel: doc.primaryCategorySlug,
-    includeTextLayer: doc.hasTextLayer,
-    pageCount,
+    laymanSummaryEn,
+    expertSummaryEn,
+    bodyLines:
+      extractedLines.length > 0
+        ? extractedLines
+        : [
+            `Document Number: ${doc.documentNumber}`,
+            `English Title: ${doc.titleEn}`,
+            `Malayalam Title: ${doc.titleMl}`,
+            `Category: ${doc.primaryCategorySlug}`,
+            `Pages: ${pageCount}`,
+            '',
+            laymanSummaryEn,
+            '',
+            expertSummaryEn,
+          ],
+    sourceFileName: doc.sourceId ? doc.sourceId.replace('mudra30:', '') : `${doc.slug}.pdf`,
   });
+
   await putPrivateObject(storageKey, fallbackBuf);
   return await getPrivateObjectStat(storageKey);
 }

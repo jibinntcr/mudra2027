@@ -55,7 +55,7 @@ export default async function LibraryHomePage({
               </div>
               <div>
                 <span className="block text-[11px] font-bold uppercase tracking-wider text-amber-300">
-                  Eaadharam-Inspired Kerala Registration Archive
+                  Mudra30 Master Archive • For Common Citizens, Lawyers &amp; Document Writers
                 </span>
                 <h1 className="font-serif text-xl sm:text-3xl font-bold text-white leading-tight">
                   Mudra Digital Library (മുദ്ര ഡിജിറ്റൽ ലൈബ്രറി)
@@ -64,11 +64,15 @@ export default async function LibraryHomePage({
             </div>
 
             <p className="text-xs sm:text-sm text-parchment-200 leading-relaxed">
-              Search in Malayalam or English by order number (e.g.,{' '}
-              <code className="text-amber-300 font-mono">IGR/5897/2024-RR2</code> or{' '}
-              <code className="text-amber-300 font-mono">IGR 5897 2024 RR2</code>), Malayalam subject
-              (<code className="text-amber-300">പണയ ബാദ്ധ്യത</code>,{' '}
-              <code className="text-amber-300">ന്യായവില</code>), or keywords.
+              Search 270+ authentic documents in Malayalam or English by Case/Order ID (e.g.,{' '}
+              <code className="text-amber-300 font-mono">WP(C) 21299/2012</code>,{' '}
+              <code className="text-amber-300 font-mono">D.DIS.39566/63/LR/A3</code>,{' '}
+              <code className="text-amber-300 font-mono">KCFR-2012-FORM-VIII</code>), Malayalam
+              subject (<code className="text-amber-300">ധനനിശ്ചയാധാരം</code>,{' '}
+              <code className="text-amber-300">പിഴതിരുത്തൽ</code>,{' '}
+              <code className="text-amber-300">ഭാഗപത്രം</code>), or keywords. Every document
+              includes a <strong>Layman Citizen Guide</strong> +{' '}
+              <strong>Lawyer &amp; Scribe Reference</strong>.
             </p>
           </div>
         </div>

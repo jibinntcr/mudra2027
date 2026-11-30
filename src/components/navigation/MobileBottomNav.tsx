@@ -26,18 +26,17 @@ interface MobileBottomNavProps {
 }
 
 const QUICK_CATEGORIES = [
-  { slug: 'lrc-orders', nameEn: 'LRC Orders (All)', nameMl: 'എൽ.ആർ.സി ഉത്തരവുകൾ' },
-  { slug: 'lrc-orders-sale', nameEn: 'LRC Orders → Sale', nameMl: 'തീറാധാരം (Sale)' },
-  { slug: 'lrc-orders-settlement', nameEn: 'LRC Orders → Settlement', nameMl: 'ധനനിശ്ചയാധാരം' },
-  { slug: 'lrc-orders-release', nameEn: 'LRC Orders → Release', nameMl: 'ഒഴിമുറി' },
-  { slug: 'lrc-orders-partition', nameEn: 'LRC Orders → Partition', nameMl: 'ഭാഗപത്രം' },
-  { slug: 'lrc-orders-gift', nameEn: 'LRC Orders → Gift', nameMl: 'ഇഷ്ടദാനം' },
-  { slug: 'lrc-orders-rectification', nameEn: 'LRC Orders → Rectification', nameMl: 'പിഴതിരുത്തൽ' },
-  { slug: 'registration-stamp-duty', nameEn: 'Registration → SD & Reg. Fee', nameMl: 'മുദ്രവില & ഫീസ്' },
-  { slug: 'registration-fair-value', nameEn: 'Registration → Fair Value', nameMl: 'ന്യായവില' },
-  { slug: 'registration-court-orders', nameEn: 'Registration → Court Orders', nameMl: 'കോടതി ഉത്തരവുകൾ' },
-  { slug: 'service-gos-circulars', nameEn: 'Service → GOs & Circulars', nameMl: 'സർക്കാർ ഉത്തരവുകൾ' },
-  { slug: 'acts-statutory-rules', nameEn: 'Acts & Statutory Rules', nameMl: 'നിയമങ്ങളും ചട്ടങ്ങളും' },
+  { slug: 'mudra-publications-books', nameEn: 'Mudra Publications & Books', nameMl: 'മുദ്ര പുസ്തകങ്ങളും പ്രമാണവും' },
+  { slug: 'deed-templates-board-of-revenue', nameEn: 'Deed Templates & BoR Rulings', nameMl: 'ആധാര മാതൃകകളും LRC വിധികളും' },
+  { slug: 'deeds-conveyance-sale', nameEn: 'Deeds → Sale & Conveyance', nameMl: 'തീറാധാരം & കൈമാറ്റം' },
+  { slug: 'deeds-family-settlement-partition', nameEn: 'Deeds → Settlement, Partition & Gift', nameMl: 'ധനനിശ്ചയം, ഭാഗപത്രം & ഒഴിമുറി' },
+  { slug: 'deeds-mortgage-lease-rectification', nameEn: 'Deeds → Mortgage, Lease & Rectification', nameMl: 'പണയം, പാട്ടം & പിഴതിരുത്തൽ' },
+  { slug: 'high-court-judgments-case-law', nameEn: 'High Court Judgments (93 Rulings)', nameMl: 'ഹൈക്കോടതി വിധിന്യായങ്ങൾ' },
+  { slug: 'acts-rules-orders-circulars', nameEn: 'Acts, Rules, Orders & Circulars', nameMl: 'നിയമങ്ങളും സർക്കാർ ഉത്തരവുകളും' },
+  { slug: 'chitty-act-rules-forms', nameEn: 'Chitty Act & KCFR 2012 Forms', nameMl: 'ചിട്ടി നിയമവും KCFR 2012 ഫോമുകളും' },
+  { slug: 'departmental-tests-study-material', nameEn: 'Departmental Tests & KSR Notes', nameMl: 'വകുപ്പുതല പരീക്ഷകളും KSR നോട്ടുകളും' },
+  { slug: 'pagemaker-pmd-converted-editions', nameEn: 'PageMaker (.pmd) Converted PDFs', nameMl: 'പേജ്‌മേക്കർ (.pmd) PDF പതിപ്പുകൾ' },
+  { slug: 'aadharam-ezhuthu-exam', nameEn: 'Aadharam Ezhuthu Exam Quiz', nameMl: 'ആധാരമെഴുത്ത് ലൈസൻസ് പരീക്ഷ' },
 ];
 
 export function MobileBottomNav({

@@ -39,11 +39,11 @@ export default async function ProtectedLayout({
                   <span>Library Home</span>
                 </Link>
                 <Link
-                  href="/library/categories/lrc-orders-sale"
+                  href="/library/categories/deed-templates-board-of-revenue"
                   className="inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-parchment-200 hover:bg-white/10 hover:text-white transition"
                 >
                   <FolderTree className="h-3.5 w-3.5 text-amber-400" />
-                  <span>LRC Orders → Sale</span>
+                  <span>Deed Templates &amp; BoR</span>
                 </Link>
                 <Link
                   href="/library/search"

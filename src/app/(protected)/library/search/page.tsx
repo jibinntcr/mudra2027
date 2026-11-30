@@ -132,31 +132,49 @@ export default async function LibrarySearchPage({
         {/* Quick Search Chips for Verification */}
         <div className="mt-3 flex flex-wrap items-center gap-2 text-[11px] text-mudra-600">
           <span className="inline-flex items-center gap-1 font-medium">
-            <Filter className="h-3 w-3" /> Quick queries:
+            <Filter className="h-3 w-3" /> Quick queries (Order No., Case ID, or Keyword):
           </span>
           <Link
-            href="/library/search?q=IGR%2F5897%2F2024-RR2"
+            href="/library/search?q=WP(C)+21299/2012"
             className="rounded bg-parchment-100 px-2 py-0.5 hover:bg-mudra-100 font-mono"
           >
-            IGR/5897/2024-RR2
+            WP(C) 21299/2012
           </Link>
           <Link
-            href="/library/search?q=IGR+5897+2024+RR2"
+            href="/library/search?q=WPC+21299+2012"
             className="rounded bg-parchment-100 px-2 py-0.5 hover:bg-mudra-100 font-mono"
           >
-            IGR 5897 2024 RR2
+            WPC 21299 2012
           </Link>
           <Link
-            href="/library/search?q=%E0%B4%AA%E0%B4%A3%E0%B4%AF+%E0%B4%AC%E0%B4%BE%E0%B4%A6%E0%B5%8D%E0%B4%A7%E0%B5%8D%E0%B4%AF%E0%B4%A4"
-            className="rounded bg-parchment-100 px-2 py-0.5 hover:bg-mudra-100"
+            href="/library/search?q=D.DIS.39566/63/LR/A3"
+            className="rounded bg-parchment-100 px-2 py-0.5 hover:bg-mudra-100 font-mono"
           >
-            പണയ ബാദ്ധ്യത
+            D.DIS.39566/63/LR/A3
           </Link>
           <Link
-            href="/library/search?q=%E0%B4%A8%E0%B5%8D%E0%B4%AF%E0%B4%BE%E0%B4%AF%E0%B4%B5%E0%B4%BF%E0%B4%B2"
+            href="/library/search?q=KCFR-2012-FORM-VIII"
+            className="rounded bg-parchment-100 px-2 py-0.5 hover:bg-mudra-100 font-mono"
+          >
+            KCFR-2012-FORM-VIII
+          </Link>
+          <Link
+            href="/library/search?q=%E0%B4%A7%E0%B4%A8%E0%B4%A8%E0%B4%BF%E0%B4%B6%E0%B5%8D%E0%B4%9A%E0%B4%AF%E0%B4%BE%E0%B4%A7%E0%B4%BE%E0%B4%B0%E0%B4%82"
             className="rounded bg-parchment-100 px-2 py-0.5 hover:bg-mudra-100"
           >
-            ന്യായവില (Scanned PDF)
+            ധനനിശ്ചയാധാരം
+          </Link>
+          <Link
+            href="/library/search?q=%E0%B4%AA%E0%B4%BF%E0%B4%B4%E0%B4%A4%E0%B4%BF%E0%B4%B0%E0%B5%81%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%BD"
+            className="rounded bg-parchment-100 px-2 py-0.5 hover:bg-mudra-100"
+          >
+            പിഴതിരുത്തൽ (Rectification)
+          </Link>
+          <Link
+            href="/library/search?q=PageMaker"
+            className="rounded bg-amber-100 border border-amber-300 px-2 py-0.5 hover:bg-amber-200 font-bold text-mudra-950"
+          >
+            .PMD Converted PDFs
           </Link>
         </div>
       </div>

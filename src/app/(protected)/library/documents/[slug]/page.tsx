@@ -3,13 +3,8 @@ import { notFound } from 'next/navigation';
 import { requireServerUser } from '@/features/auth/session';
 import { getDocumentBySlugOrId } from '@/features/documents/service';
 import MudraPdfReader from '@/features/reader/MudraPdfReader';
-import {
-  ChevronRight,
-  Calendar,
-  Download,
-  Hash,
-  Layers,
-} from 'lucide-react';
+import { DocumentHeaderAndDualGuide } from '@/features/documents/DocumentHeaderAndDualGuide';
+import { ChevronRight } from 'lucide-react';
 
 export const dynamic = 'force-dynamic';
 
@@ -59,62 +54,19 @@ export default async function DocumentDetailPage({
         <span className="font-mono font-bold text-mudra-950">{document.documentNumber}</span>
       </nav>
 
-      {/* Clean Document Header Card */}
-      <div className="rounded-2xl border border-mudra-200 bg-white p-5 sm:p-6 shadow-xs mb-6">
-        <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-5">
-          <div className="space-y-2.5 flex-1">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1 rounded-lg bg-[#0b192c] px-3 py-1 font-mono text-xs font-bold text-amber-300">
-                <Hash className="h-3.5 w-3.5" />
-                {document.documentNumber}
-              </span>
-              {document.documentDateText && (
-                <span className="inline-flex items-center gap-1 text-xs font-medium text-mudra-700">
-                  <Calendar className="h-3.5 w-3.5" />
-                  Dated {document.documentDateText}
-                </span>
-              )}
-            </div>
-
-            <h1 className="font-serif text-lg sm:text-2xl font-bold text-mudra-950 leading-snug">
-              {document.titleMl || document.titleEn}
-            </h1>
-
-            {document.summaryMl && document.summaryMl !== document.titleMl && (
-              <p className="text-xs sm:text-sm text-mudra-800 leading-relaxed pt-1">
-                {document.summaryMl}
-              </p>
-            )}
-
-            {/* Assigned Categories */}
-            <div className="pt-2 flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1 text-xs font-semibold text-mudra-700">
-                <Layers className="h-3.5 w-3.5" /> Categories:
-              </span>
-              {categories.map((cat) => (
-                <Link
-                  key={cat.slug}
-                  href={`/library/categories/${cat.slug}`}
-                  className="rounded-lg bg-parchment-100 border border-mudra-200 px-2.5 py-1 text-xs font-medium text-mudra-900 hover:bg-mudra-100"
-                >
-                  {cat.pathLabel}
-                </Link>
-              ))}
-            </div>
-          </div>
-
-          {/* Right Download Action */}
-          <div className="flex flex-row lg:flex-col items-center lg:items-end justify-between gap-2 shrink-0 border-t lg:border-t-0 pt-3 lg:pt-0 border-mudra-100">
-            <a
-              href={`/api/documents/${encodeURIComponent(document.docId)}/download`}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#0b192c] px-5 py-3 text-xs font-bold text-amber-300 hover:bg-mudra-900 transition shadow"
-            >
-              <Download className="h-4 w-4" />
-              <span>Download Original PDF</span>
-            </a>
-          </div>
-        </div>
-      </div>
+      {/* Bilingual Document Header & Dual Audience (Layman + Lawyer/Expert) Guide */}
+      <DocumentHeaderAndDualGuide
+        docId={document.docId}
+        documentNumber={document.documentNumber}
+        documentDateText={document.documentDateText}
+        titleEn={document.titleEn}
+        titleMl={document.titleMl}
+        summaryEn={document.summaryEn}
+        summaryMl={document.summaryMl}
+        categories={categories.map((c) => ({ slug: c.slug, pathLabel: c.pathLabel }))}
+        sourceId={document.sourceId}
+        pageCount={currentFile?.pageCount || 1}
+      />
 
       {/* Main Reader + Related Sidebar */}
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
