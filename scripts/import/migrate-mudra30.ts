@@ -23,7 +23,9 @@ import type {
   LibraryDocument,
 } from '../../src/lib/db/types';
 
-const MUDRA30_ROOT = path.resolve('/Users/jibinn/Desktop/Mudra Publications/mudra30');
+const MUDRA30_ROOT = fs.existsSync('/tmp/mudra_runtime/mudra30')
+  ? path.resolve('/tmp/mudra_runtime/mudra30')
+  : path.resolve('/Users/jibinn/Desktop/Mudra Publications/mudra30');
 const SF_DATALESS = 0x40000000;
 
 /**
@@ -643,6 +645,7 @@ export async function runMudra30Migration(): Promise<ImportLogDocument> {
       if (entry.isDirectory()) {
         walkDir(fullPath);
       } else if (entry.isFile()) {
+        if (entry.name.toLowerCase().endsWith('.converted.pdf')) continue;
         const ext = path.extname(entry.name).toLowerCase();
         // Include all PDFs, PageMaker (.pmd), Word (.docx/.doc), and Excel (.xlsx) documents
         if (['.pdf', '.pmd', '.docx', '.doc', '.xlsx'].includes(ext)) {
@@ -723,6 +726,9 @@ export async function runMudra30Migration(): Promise<ImportLogDocument> {
       let hasTextLayer = true;
       let extractedText = '';
 
+      const preConvertedPdfPath = `${item.fullPath}.converted.pdf`;
+      const hasPreConverted = fs.existsSync(preConvertedPdfPath);
+
       if (item.ext === '.pdf' && isLocal && size > 500 && size < 45 * 1024 * 1024) {
         // Real local PDF file — copy directly and inspect with pdf-parse
         pdfBuffer = fs.readFileSync(item.fullPath);
@@ -735,6 +741,29 @@ export async function runMudra30Migration(): Promise<ImportLogDocument> {
         } catch {
           pageCount = 1;
           hasTextLayer = false;
+        }
+      } else if (hasPreConverted) {
+        if (item.ext === '.pmd') pmdConvertedCount++;
+        if (item.ext === '.docx' || item.ext === '.doc' || item.ext === '.xlsx') docxConvertedCount++;
+        pdfBuffer = fs.readFileSync(preConvertedPdfPath);
+        try {
+          const parsed = await pdfParse(pdfBuffer);
+          const cleaned = (parsed.text || '').replace(/\s+/g, ' ').trim();
+          pageCount = Math.max(1, parsed.numpages || 1);
+          hasTextLayer = cleaned.length >= 20;
+          extractedText = [
+            finalDocNo,
+            meta.titleEn,
+            meta.titleMl,
+            meta.summaryEn,
+            meta.summaryMl,
+            cleaned,
+          ]
+            .join(' ')
+            .slice(0, 25000);
+        } catch {
+          pageCount = 1;
+          hasTextLayer = true;
         }
       } else {
         // Either:
@@ -946,6 +975,24 @@ export async function runMudra30Migration(): Promise<ImportLogDocument> {
     reportMarkdown,
     'utf-8'
   );
+
+  // Also synchronize src/lib/db/seed-snapshot.json with the newly imported categories & documents
+  try {
+    const snapshotPath = path.resolve(process.cwd(), 'src/lib/db/seed-snapshot.json');
+    if (fs.existsSync(snapshotPath)) {
+      const existingSnap = JSON.parse(fs.readFileSync(snapshotPath, 'utf-8'));
+      const allCats = await categories.find({}).toArray();
+      const allDocs = await documents.find({}).toArray();
+      const allLogs = await importLogs.find({}).toArray();
+      existingSnap.categories = allCats;
+      existingSnap.documents = allDocs;
+      existingSnap.importLogs = allLogs;
+      fs.writeFileSync(snapshotPath, JSON.stringify(existingSnap, null, 2), 'utf-8');
+      console.log(`✓ Updated serverless snapshot src/lib/db/seed-snapshot.json (${allDocs.length} documents, ${allCats.length} categories).`);
+    }
+  } catch (snapErr) {
+    console.warn('Warning: Failed to update seed-snapshot.json:', (snapErr as Error).message);
+  }
 
   console.log(
     `\n✓ Mudra30 Import Complete: ${documentsInserted} documents imported (${pmdConvertedCount} .pmd converted to PDF, ${docxConvertedCount} .docx/.doc converted to PDF, ${duplicatesSkipped} duplicate .pmd skipped).`

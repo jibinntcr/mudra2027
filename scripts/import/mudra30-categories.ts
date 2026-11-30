@@ -286,9 +286,8 @@ export const MUDRA30_CATEGORIES: Mudra30CategorySpec[] = [
 ];
 
 /**
- * Generates a rich, multi-page, crystal-clear searchable PDF document from extracted text paragraphs
- * (used for converting `.pmd`, `.docx`, `.doc`, and `.xlsx` files into proper PDF documents, and as a
- * high-readability text-layer PDF representation).
+ * Generates a clean, unbranded multi-page PDF document from document body text lines
+ * (zero artificial headers, banners, or Mudra branding).
  */
 export function buildFormattedMultiPagePdfBuffer(options: {
   documentNumber: string;
@@ -313,7 +312,6 @@ export function buildFormattedMultiPagePdfBuffer(options: {
       .replace(/\(/g, '\\(')
       .replace(/\)/g, '\\)');
 
-  // Wrap lines at ~88 characters
   const wrapLine = (text: string, maxCols = 88): string[] => {
     const cleaned = cleanAscii(text);
     if (!cleaned) return [];
@@ -333,23 +331,19 @@ export function buildFormattedMultiPagePdfBuffer(options: {
   };
 
   const allWrappedLines: string[] = [];
-  allWrappedLines.push('=== LAYMAN & CITIZEN GUIDE (COMMON MAN SUMMARY) ===');
-  allWrappedLines.push(...wrapLine(options.laymanSummaryEn, 86));
-  allWrappedLines.push('');
-  allWrappedLines.push('=== LAWYER, SCRIBE & EXPERT LEGAL REFERENCE ===');
-  allWrappedLines.push(...wrapLine(options.expertSummaryEn, 86));
-  allWrappedLines.push('');
-  allWrappedLines.push(`=== FULL DOCUMENT TEXT (${cleanAscii(options.sourceFileName)}) ===`);
-
   for (const rawLine of options.bodyLines) {
-    const w = wrapLine(rawLine, 86);
+    const w = wrapLine(rawLine, 88);
     if (w.length > 0) {
       allWrappedLines.push(...w);
     }
   }
 
-  const linesPerPage = 34;
-  const totalPages = Math.min(25, Math.max(1, Math.ceil(allWrappedLines.length / linesPerPage)));
+  if (allWrappedLines.length === 0) {
+    allWrappedLines.push(...wrapLine(options.titleEn, 88));
+  }
+
+  const linesPerPage = 44;
+  const totalPages = Math.min(40, Math.max(1, Math.ceil(allWrappedLines.length / linesPerPage)));
 
   const objects: string[] = [];
   const addObj = (body: string) => {
@@ -357,7 +351,6 @@ export function buildFormattedMultiPagePdfBuffer(options: {
     return objects.length;
   };
 
-  // Obj 1: Catalog, Obj 2: Pages, Obj 3: Helvetica, Obj 4: Helvetica-Bold
   addObj('<< /Type /Catalog /Pages 2 0 R >>');
   addObj('PLACEHOLDER_PAGES');
   addObj('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
@@ -368,27 +361,16 @@ export function buildFormattedMultiPagePdfBuffer(options: {
   for (let p = 1; p <= totalPages; p++) {
     const pageSlice = allWrappedLines.slice((p - 1) * linesPerPage, p * linesPerPage);
     const streamLines: string[] = [
-      'q',
-      '0.99 0.98 0.96 rg 28 28 539 786 re f',
-      '0.04 0.10 0.17 rg 28 744 539 70 re f',
-      '0.80 0.41 0.21 RG 1.5 w 28 28 539 786 re S',
-      'Q',
       'BT',
-      `/F2 13 Tf 1 1 1 rg 44 788 Td (MUDRA PUBLICATIONS - KERALA REGISTRATION & LEGAL LIBRARY) Tj`,
-      `/F1 9.5 Tf 0.96 0.78 0.25 rg 0 -18 Td (${escPdf(options.categoryLabel.slice(0, 68))}  |  Page ${p} of ${totalPages}) Tj`,
-      `/F2 11.5 Tf 0.04 0.10 0.17 rg 0 -42 Td (Order / Ref ID: ${escPdf(options.documentNumber)}   |   Source: ${escPdf(options.sourceFileName)}) Tj`,
-      `/F2 10.5 Tf 0.45 0.20 0.10 rg 0 -18 Td (${escPdf(options.titleEn.slice(0, 88))}) Tj`,
-      '0.12 0.15 0.20 rg',
-      '0 -10 Td',
+      '/F1 10.5 Tf 0.08 0.08 0.08 rg 46 792 Td',
     ];
 
-    for (const ln of pageSlice) {
-      const isHeader = ln.startsWith('===');
-      if (isHeader) {
-        streamLines.push(`/F2 9.5 Tf 0.55 0.25 0.10 rg 0 -16 Td (${escPdf(ln)}) Tj`);
-        streamLines.push('/F1 9.5 Tf 0.12 0.15 0.20 rg');
+    for (let idx = 0; idx < pageSlice.length; idx++) {
+      const ln = pageSlice[idx];
+      if (idx === 0) {
+        streamLines.push(`(${escPdf(ln)}) Tj`);
       } else {
-        streamLines.push(`/F1 9.5 Tf 0 -15 Td (${escPdf(ln)}) Tj`);
+        streamLines.push(`0 -16 Td (${escPdf(ln)}) Tj`);
       }
     }
 

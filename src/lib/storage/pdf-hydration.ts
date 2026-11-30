@@ -39,24 +39,36 @@ export async function ensureAuthenticPdfInPrivateStorage(
     return existingStat;
   }
 
-  // Check if local mudra30 source PDF exists on disk (and is not an iCloud dataless stub)
+  // Check if bundled or local mudra30 source PDF (or pre-converted .converted.pdf) exists on disk
   if (doc.sourceId && doc.sourceId.startsWith('mudra30:')) {
     const relPath = doc.sourceId.replace('mudra30:', '');
-    const candidatePath = path.resolve(process.cwd(), 'mudra30', relPath);
-    try {
-      if (fs.existsSync(candidatePath) && candidatePath.toLowerCase().endsWith('.pdf')) {
-        const st = fs.statSync(candidatePath);
-        const hasBlocks = typeof st.blocks === 'number' ? st.blocks > 0 : true;
-        if (hasBlocks && st.size > 500 && st.size < 45 * 1024 * 1024) {
-          const buf = fs.readFileSync(candidatePath);
-          if (buf.subarray(0, 5).toString('ascii') === '%PDF-') {
-            await putPrivateObject(storageKey, buf);
-            return await getPrivateObjectStat(storageKey);
+    const candidateDirs = [
+      path.resolve(process.cwd(), 'public', 'mudra30_pdfs'),
+      path.resolve(process.cwd(), 'mudra30'),
+      '/tmp/mudra_runtime/mudra30',
+    ];
+    for (const dir of candidateDirs) {
+      const candidates = [
+        path.join(dir, relPath),
+        path.join(dir, `${relPath}.converted.pdf`),
+      ];
+      for (const candidatePath of candidates) {
+        try {
+          if (fs.existsSync(candidatePath) && candidatePath.toLowerCase().endsWith('.pdf')) {
+            const st = fs.statSync(candidatePath);
+            const hasBlocks = typeof st.blocks === 'number' ? st.blocks > 0 : true;
+            if (hasBlocks && st.size > 500 && st.size < 45 * 1024 * 1024) {
+              const buf = fs.readFileSync(candidatePath);
+              if (buf.subarray(0, 5).toString('ascii') === '%PDF-') {
+                await putPrivateObject(storageKey, buf);
+                return await getPrivateObjectStat(storageKey);
+              }
+            }
           }
+        } catch {
+          // try next candidate
         }
       }
-    } catch {
-      // fall through to formatted multi-page PDF builder
     }
   }
 
