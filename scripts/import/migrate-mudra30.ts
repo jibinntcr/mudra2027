@@ -161,7 +161,7 @@ function buildBilingualMetadataForFile(
 
   // Check for WP(C) / WA / OP(C) in filename
   const wpcMatch = base.match(
-    /(W\.?P\.?\(?C\)?\.?\s*No\.?\s*\d+\s*of\s*\d{4}|W\.?A\.?\s*No\.?\s*\d+\s*of\s*\d{4}|O\.?P\.?\(?C\)?\.?\s*No\.?\s*\d+\s*of\s*\d{4})/i
+    /(W[._\s]*P[._\s]*\(?C\)?[._\s]*(?:No)?[._\s-]*(\d+)[._\s/-]*(?:of\b)?[._\s/-]*(\d{4})|W[._\s]*A[._\s]*(?:No)?[._\s-]*(\d+)[._\s/-]*(?:of\b)?[._\s/-]*(\d{4})|O[._\s]*P[._\s]*\(?C\)?[._\s]*(?:No)?[._\s-]*(\d+)[._\s/-]*(?:of\b)?[._\s/-]*(\d{4}))/i
   );
 
   // Check for GO / Circular / Order No in filename
@@ -173,13 +173,13 @@ function buildBilingualMetadataForFile(
   const formMatch = base.match(/\b(Form\s+[IVXLC]+(?:\s*A)?|APPNDX\s+I\s+FORM\s+1|Annexure\s+to\s+Form\s+1)\b/i);
 
   if (wpcMatch) {
-    docNo = wpcMatch[1]
-      .replace(/W\.?P\.?\(?C\)?\.?\s*No\.?\s*/i, 'WP(C) ')
-      .replace(/W\.?A\.?\s*No\.?\s*/i, 'WA ')
-      .replace(/O\.?P\.?\(?C\)?\.?\s*No\.?\s*/i, 'OP(C) ')
-      .replace(/\s+of\s+/i, '/')
-      .replace(/\s+/g, ' ')
-      .trim();
+    if (wpcMatch[2] && wpcMatch[3]) {
+      docNo = `WP(C) ${wpcMatch[2]}/${wpcMatch[3]}`;
+    } else if (wpcMatch[4] && wpcMatch[5]) {
+      docNo = `WA ${wpcMatch[4]}/${wpcMatch[5]}`;
+    } else if (wpcMatch[6] && wpcMatch[7]) {
+      docNo = `OP(C) ${wpcMatch[6]}/${wpcMatch[7]}`;
+    }
   } else if (ddisMatch) {
     docNo = ddisMatch[1].replace(/\s+/g, '').toUpperCase();
   } else if (goMatch) {
