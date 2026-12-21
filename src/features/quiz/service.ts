@@ -511,7 +511,7 @@ export async function ensureDefaultPublishedQuiz(): Promise<void> {
     }
   }
 
-  // 3b. Ensure the 19 Mudra PSC Departmental Topic & Paper Timed Quizzes (from the 45 Mudra Quiz PDFs) exist
+  // 3b. Ensure the 14 Bilingual (Malayalam & English) Pure Topic-Classified Timed Quizzes exist
   const curatedTopicList = mudraCuratedTopicQuizzes as unknown as Array<{
     quizId: string;
     slug: string;
@@ -559,22 +559,16 @@ export async function ensureDefaultPublishedQuiz(): Promise<void> {
     }
   }
 
-  // 4. Ensure Demo Live Rooms exist:
-  // - MUD207 & LIVE01 -> LRC & IGR Orders Quiz
-  // - AAD100 -> Aadharam Ezhuthu 100 MCQs Live Exam Room
-  // - MOD100 -> 100 Model Questions (Layman Concept Quiz) Live Room
-  // - REG022 -> Paper 022 (Indian Registration Act 100 MCQs) Live Room
-  // - PSC022, PSC040, PSC051, PSC064, PSC301, TOP030 -> Official PSC Paper & High-Yield Live Rooms
+  // 4. Ensure Topic-Named Demo Live Rooms exist:
   const demoRoomMappings: Array<{ roomCode: string; roomId: string; quizId: string }> = [
+    { roomCode: 'REGACT', roomId: 'ROOM-REGACT-DEMO', quizId: 'QUIZ-TOPIC-REGISTRATION-ACT-PRINCIP' },
+    { roomCode: 'STAMPS', roomId: 'ROOM-STAMPS-DEMO', quizId: 'QUIZ-TOPIC-KERALA-STAMP-ACT-PRINCIP' },
+    { roomCode: 'DEEDS1', roomId: 'ROOM-DEEDS1-DEMO', quizId: 'QUIZ-TOPIC-DEEDS-AND-STAMP-DUTY-SCH' },
+    { roomCode: 'CHITTY', roomId: 'ROOM-CHITTY-DEMO', quizId: 'QUIZ-TOPIC-CHITTY-AND-KURI-LAWS' },
+    { roomCode: 'WILLS1', roomId: 'ROOM-WILLS1-DEMO', quizId: 'QUIZ-TOPIC-WILLS-POA-AND-ADOPTION' },
+    { roomCode: 'TOP030', roomId: 'ROOM-TOP030-DEMO', quizId: 'QUIZ-TOPIC-ALL-HIGH-YIELD' },
     { roomCode: 'AAD100', roomId: 'ROOM-AAD100-DEMO', quizId: 'QUIZ-AE-100' },
     { roomCode: 'MOD100', roomId: 'ROOM-MOD100-DEMO', quizId: 'QUIZ-MODEL-100' },
-    { roomCode: 'REG022', roomId: 'ROOM-REG022-DEMO', quizId: 'QUIZ-PAPER-022' },
-    { roomCode: 'TOP030', roomId: 'ROOM-TOP030-DEMO', quizId: 'QUIZ-MUDRA-HIGH-YIELD' },
-    { roomCode: 'PSC022', roomId: 'ROOM-PSC022-DEMO', quizId: 'QUIZ-PSC-PAPER-022' },
-    { roomCode: 'PSC040', roomId: 'ROOM-PSC040-DEMO', quizId: 'QUIZ-PSC-PAPER-040' },
-    { roomCode: 'PSC051', roomId: 'ROOM-PSC051-DEMO', quizId: 'QUIZ-PSC-PAPER-051' },
-    { roomCode: 'PSC064', roomId: 'ROOM-PSC064-DEMO', quizId: 'QUIZ-PSC-PAPER-064' },
-    { roomCode: 'PSC301', roomId: 'ROOM-PSC301-DEMO', quizId: 'QUIZ-PSC-PAPER-301' },
   ];
 
   for (const mapping of demoRoomMappings) {

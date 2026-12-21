@@ -201,7 +201,9 @@ function QuizLobbyInner() {
               >
                 <Flame className="h-4 w-4 shrink-0 fill-current text-orange-700" />
                 <span>
-                  NEW: Gamified PSC Timed Arena (2,526 MCQs • 13 Topics • 29 Exam PDFs) →
+                  {preferredLanguage === 'ml'
+                    ? 'വിഷയാധിഷ്ഠിത ടൈംഡ് ക്വിസ് അരീന (13 വിഷയങ്ങൾ • 2,526 ചോദ്യങ്ങൾ • മലയാളം & EN) →'
+                    : 'Gamified Topic-Wise Timed Quiz Arena (13 Topics • 2,526 MCQs • മലയാളം & EN) →'}
                 </span>
               </Link>
 
@@ -389,48 +391,43 @@ function QuizLobbyInner() {
             </p>
           </div>
 
-          {/* Category Filter Pills */}
+          {/* Topic Category Filter Pills */}
           <div className="flex flex-wrap items-center gap-2">
             {[
               {
                 slug: 'all',
-                labelEn: 'All Quizzes (28)',
-                labelMl: 'എല്ലാ ക്വിസുകളും (28)',
+                labelEn: 'All Topics (23)',
+                labelMl: 'എല്ലാ വിഷയങ്ങളും (23)',
               },
               {
-                slug: 'mudra-psc-topic-quizzes',
-                labelEn: 'PSC Topic Timed Quizzes (14)',
-                labelMl: 'പി.എസ്.സി വിഷയാധിഷ്ഠിത ക്വിസ് (14)',
+                slug: 'topic-registration-act-manual',
+                labelEn: 'Registration Act, Books & Fees',
+                labelMl: 'രജിസ്ട്രേഷൻ നിയമം, ബുക്കുകൾ & ഫീസ്',
               },
               {
-                slug: 'mudra-paper-022',
-                labelEn: 'Paper 022: Registration Act',
-                labelMl: 'പേപ്പർ 022: രജിസ്ട്രേഷൻ ആക്ട്',
+                slug: 'topic-kerala-stamp-valuation',
+                labelEn: 'Kerala Stamp Act & Fair Value',
+                labelMl: 'മുദ്രപത്ര നിയമം & ന്യായവില',
               },
               {
-                slug: 'mudra-paper-040',
-                labelEn: 'Paper 040: Regn Manual',
-                labelMl: 'പേപ്പർ 040: രജിസ്ട്രേഷൻ മാനുവൽ',
+                slug: 'topic-deeds-wills-poa',
+                labelEn: 'Deeds, Conveyance, Wills & POA',
+                labelMl: 'ആധാരങ്ങൾ, വിൽപത്രം & മുക്ത്യാർ',
               },
               {
-                slug: 'mudra-paper-051',
-                labelEn: 'Paper 051: Stamp Act',
-                labelMl: 'പേപ്പർ 051: സ്റ്റാമ്പ് ആക്ട്',
+                slug: 'topic-chitty-marriage-societies',
+                labelEn: 'Chitty, Marriage & Societies Laws',
+                labelMl: 'ചിട്ടി, വിവാഹം & സൊസൈറ്റി നിയമങ്ങൾ',
               },
               {
-                slug: 'mudra-paper-064',
-                labelEn: 'Paper 064: Chitty, Marriage & Misc',
-                labelMl: 'പേപ്പർ 064: ചിട്ടി & വിവാഹ നിയമം',
-              },
-              {
-                slug: 'mudra-paper-301',
-                labelEn: 'Paper 301: Stamp & Limitation',
-                labelMl: 'പേപ്പർ 301: ലിമിറ്റേഷൻ ആക്ട്',
+                slug: 'topic-scribes-limitation',
+                labelEn: 'Document Writers & Limitation Act',
+                labelMl: 'ആധാരമെഴുത്ത് & ലിമിറ്റേഷൻ ആക്ട്',
               },
               {
                 slug: 'aadharam-ezhuthu-exam',
-                labelEn: 'Aadharam Ezhuthu Exam',
-                labelMl: 'ആധാരമെഴുത്ത് പരീക്ഷ',
+                labelEn: 'Aadharam Ezhuthu Model Exams',
+                labelMl: 'ആധാരമെഴുത്ത് മാതൃകാ പരീക്ഷകൾ',
               },
               {
                 slug: 'lrc-igr-orders',

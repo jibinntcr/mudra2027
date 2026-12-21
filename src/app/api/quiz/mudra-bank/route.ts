@@ -157,8 +157,14 @@ export async function GET(req: NextRequest) {
     pool = pool.filter(
       (q) =>
         q.promptEn.toLowerCase().includes(search) ||
+        (q.promptMl || '').toLowerCase().includes(search) ||
         q.sectionEn.toLowerCase().includes(search) ||
-        q.options.some((o) => o.textEn.toLowerCase().includes(search))
+        (q.sectionMl || '').toLowerCase().includes(search) ||
+        q.options.some(
+          (o) =>
+            o.textEn.toLowerCase().includes(search) ||
+            (o.textMl || '').toLowerCase().includes(search)
+        )
     );
   }
 

@@ -33,7 +33,7 @@ const OPTION_STYLES = [
 
 export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string }) {
   const [attemptToken, setAttemptToken] = useState<string>('');
-  const [lang, setLang] = useState<'en' | 'ml'>('en');
+  const [lang, setLang] = useState<'both' | 'ml' | 'en'>('both');
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [data, setData] = useState<any>(null);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -70,8 +70,8 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
     if (res.ok) {
       const json = await res.json();
       setData(json);
-      if (json.attempt?.preferredLanguage) {
-        setLang(json.attempt.preferredLanguage);
+      if (json.attempt?.preferredLanguage && !window.localStorage.getItem('mudra_selfpaced_lang')) {
+        setLang('both');
       }
       if (json.currentQuestion) {
         const limit = json.currentQuestion.timeLimitSeconds || 20;
@@ -106,8 +106,12 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data?.currentQuestion?.questionIndex, stepFeedback, frozenThisQ, data?.attempt?.status]);
 
-  async function handleSwitchLang(nextLang: 'en' | 'ml') {
+  async function handleSwitchLang(nextLang: 'both' | 'ml' | 'en') {
     setLang(nextLang);
+    if (typeof window !== 'undefined') {
+      window.localStorage.setItem('mudra_selfpaced_lang', nextLang);
+    }
+    const serverLang = nextLang === 'en' ? 'en' : 'ml';
     const token =
       attemptToken ||
       (typeof window !== 'undefined'
@@ -119,7 +123,7 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
       body: JSON.stringify({
         attemptToken: token,
         action: 'switch_language',
-        preferredLanguage: nextLang,
+        preferredLanguage: serverLang,
       }),
     });
   }
@@ -221,12 +225,12 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
             <div className="flex items-center rounded-xl bg-white/10 p-1 text-xs">
               <button
                 type="button"
-                onClick={() => handleSwitchLang('en')}
+                onClick={() => handleSwitchLang('both')}
                 className={`rounded-lg px-2.5 py-1 font-bold ${
-                  lang === 'en' ? 'bg-amber-400 text-[#0b192c]' : 'text-parchment-200'
+                  lang === 'both' ? 'bg-amber-400 text-[#0b192c]' : 'text-parchment-200'
                 }`}
               >
-                EN
+                മലയാളം + EN
               </button>
               <button
                 type="button"
@@ -236,6 +240,15 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
                 }`}
               >
                 മലയാളം
+              </button>
+              <button
+                type="button"
+                onClick={() => handleSwitchLang('en')}
+                className={`rounded-lg px-2.5 py-1 font-bold ${
+                  lang === 'en' ? 'bg-amber-400 text-[#0b192c]' : 'text-parchment-200'
+                }`}
+              >
+                EN
               </button>
             </div>
 
@@ -340,15 +353,30 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
               <span className="rounded-lg bg-amber-100 border border-amber-300 px-3 py-1 text-xs font-black text-mudra-950">
                 {lang === 'ml'
                   ? currentQuestion.sectionMl || currentQuestion.sectionEn
-                  : currentQuestion.sectionEn || currentQuestion.sectionMl}
+                  : lang === 'en'
+                  ? currentQuestion.sectionEn || currentQuestion.sectionMl
+                  : `${currentQuestion.sectionMl || ''} • ${currentQuestion.sectionEn || ''}`}
               </span>
             </div>
           )}
-          <h2 className="font-serif text-lg sm:text-xl font-bold text-mudra-950 leading-snug">
-            {lang === 'ml'
-              ? currentQuestion.promptMl || currentQuestion.promptEn
-              : currentQuestion.promptEn || currentQuestion.promptMl}
-          </h2>
+          <div className="space-y-2">
+            {(lang === 'both' || lang === 'ml') && (
+              <h2 className="font-serif text-lg sm:text-xl font-bold text-mudra-950 leading-relaxed">
+                {currentQuestion.promptMl || currentQuestion.promptEn}
+              </h2>
+            )}
+            {(lang === 'both' || lang === 'en') && (
+              <p
+                className={
+                  lang === 'en'
+                    ? 'font-serif text-lg sm:text-xl font-bold text-mudra-950 leading-snug'
+                    : 'text-sm sm:text-base font-semibold text-mudra-700 leading-snug'
+                }
+              >
+                {currentQuestion.promptEn || currentQuestion.promptMl}
+              </p>
+            )}
+          </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
             {currentQuestion.options.map(
@@ -384,11 +412,26 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
                         {opt.optionId}
                       </span>
                     </div>
-                    <p className="text-sm sm:text-base font-bold leading-snug">
-                      {lang === 'ml'
-                        ? opt.textMl || opt.textEn
-                        : opt.textEn || opt.textMl}
-                    </p>
+                    <div className="space-y-1">
+                      {(lang === 'both' || lang === 'ml') && (
+                        <p className="text-sm sm:text-base font-bold leading-snug">
+                          {opt.textMl || opt.textEn}
+                        </p>
+                      )}
+                      {(lang === 'en' ||
+                        (lang === 'both' &&
+                          (opt.textMl || '').trim() !== (opt.textEn || '').trim())) && (
+                        <p
+                          className={
+                            lang === 'en'
+                              ? 'text-sm sm:text-base font-bold leading-snug'
+                              : 'text-xs font-medium opacity-90 leading-snug'
+                          }
+                        >
+                          {opt.textEn || opt.textMl}
+                        </p>
+                      )}
+                    </div>
                   </button>
                 );
               }
@@ -427,12 +470,18 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
               </div>
 
               {(stepFeedback.explanationEn || stepFeedback.explanationMl) && (
-                <p className="text-mudra-800 leading-relaxed">
-                  <strong>Explanation:</strong>{' '}
-                  {lang === 'ml'
-                    ? stepFeedback.explanationMl || stepFeedback.explanationEn
-                    : stepFeedback.explanationEn || stepFeedback.explanationMl}
-                </p>
+                <div className="space-y-1 text-mudra-800 leading-relaxed">
+                  {(lang === 'both' || lang === 'ml') && stepFeedback.explanationMl && (
+                    <p>
+                      <strong>വിശദീകരണം:</strong> {stepFeedback.explanationMl}
+                    </p>
+                  )}
+                  {(lang === 'both' || lang === 'en') && stepFeedback.explanationEn && (
+                    <p>
+                      <strong>Explanation:</strong> {stepFeedback.explanationEn}
+                    </p>
+                  )}
+                </div>
               )}
 
               {stepFeedback.linkedDocSnapshot && (
