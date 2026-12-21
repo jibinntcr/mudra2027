@@ -25,10 +25,10 @@ import {
 } from '@/features/quiz/sound';
 
 const OPTION_STYLES = [
-  'border-rose-400 bg-gradient-to-br from-rose-600 to-red-700 hover:from-rose-500 hover:to-red-600 text-white shadow-md',
-  'border-blue-400 bg-gradient-to-br from-blue-600 to-indigo-700 hover:from-blue-500 hover:to-indigo-600 text-white shadow-md',
-  'border-amber-300 bg-gradient-to-br from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-white shadow-md',
-  'border-emerald-400 bg-gradient-to-br from-emerald-600 to-teal-700 hover:from-emerald-500 hover:to-teal-600 text-white shadow-md',
+  'tile-3d-rose text-white',
+  'tile-3d-blue text-white',
+  'tile-3d-amber text-white',
+  'tile-3d-emerald text-white',
 ];
 
 export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string }) {
@@ -222,21 +222,22 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
               </span>
             )}
 
-            <div className="flex items-center rounded-xl bg-white/10 p-1 text-xs">
+            <div className="flex items-center rounded-full seg-3d-dark p-1 text-[11px] sm:text-xs">
               <button
                 type="button"
                 onClick={() => handleSwitchLang('both')}
-                className={`rounded-lg px-2.5 py-1 font-bold ${
-                  lang === 'both' ? 'bg-amber-400 text-[#0b192c]' : 'text-parchment-200'
+                className={`rounded-full px-2 sm:px-2.5 py-1 font-black ${
+                  lang === 'both' ? 'btn-3d-amber !shadow-[0_2px_0_0_#b46900]' : 'text-parchment-200'
                 }`}
               >
-                മലയാളം + EN
+                <span className="sm:hidden">മ+EN</span>
+                <span className="hidden sm:inline">മലയാളം + EN</span>
               </button>
               <button
                 type="button"
                 onClick={() => handleSwitchLang('ml')}
-                className={`rounded-lg px-2.5 py-1 font-bold ${
-                  lang === 'ml' ? 'bg-amber-400 text-[#0b192c]' : 'text-parchment-200'
+                className={`rounded-full px-2 sm:px-2.5 py-1 font-black ${
+                  lang === 'ml' ? 'btn-3d-amber !shadow-[0_2px_0_0_#b46900]' : 'text-parchment-200'
                 }`}
               >
                 മലയാളം
@@ -244,8 +245,8 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
               <button
                 type="button"
                 onClick={() => handleSwitchLang('en')}
-                className={`rounded-lg px-2.5 py-1 font-bold ${
-                  lang === 'en' ? 'bg-amber-400 text-[#0b192c]' : 'text-parchment-200'
+                className={`rounded-full px-2 sm:px-2.5 py-1 font-black ${
+                  lang === 'en' ? 'btn-3d-amber !shadow-[0_2px_0_0_#b46900]' : 'text-parchment-200'
                 }`}
               >
                 EN
@@ -391,11 +392,11 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
                 let style = OPTION_STYLES[idx % OPTION_STYLES.length];
                 if (stepFeedback) {
                   if (isCorrect) {
-                    style = 'border-emerald-600 bg-emerald-100 text-emerald-950 ring-2 ring-emerald-500';
+                    style = 'tile-3d-correct text-white';
                   } else if (isSelected && !isCorrect) {
-                    style = 'border-red-500 bg-red-100 text-red-950';
+                    style = 'tile-3d-wrong text-white';
                   } else {
-                    style = 'border-mudra-200 bg-gray-50 text-gray-500 opacity-75';
+                    style = 'border border-mudra-200 bg-gray-100 text-gray-400 opacity-65';
                   }
                 }
 
@@ -440,18 +441,18 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
 
           {stepFeedback && (
             <div className="rounded-2xl border border-mudra-200 bg-parchment-50 p-4 text-xs space-y-3">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="flex items-center gap-2 font-bold text-sm">
                   {stepFeedback.isCorrect ? (
                     <>
-                      <CheckCircle2 className="h-5 w-5 text-emerald-600" />
+                      <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0" />
                       <span className="text-emerald-900">
                         Correct! +{stepFeedback.totalPointsEarned} Points
                       </span>
                     </>
                   ) : (
                     <>
-                      <XCircle className="h-5 w-5 text-red-600" />
+                      <XCircle className="h-5 w-5 text-red-600 shrink-0" />
                       <span className="text-red-900">
                         Incorrect (Correct Answer: Option {stepFeedback.correctOptionId})
                       </span>
@@ -462,10 +463,10 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
                 <button
                   type="button"
                   onClick={handleNextQuestion}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#0b192c] px-4 py-2 text-xs font-bold text-amber-300 hover:bg-mudra-900"
+                  className="btn-3d-dark w-full sm:w-auto inline-flex items-center justify-center gap-1.5 rounded-2xl px-5 py-3 text-xs font-black"
                 >
                   <span>Next Question</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
+                  <ArrowRight className="h-4 w-4" />
                 </button>
               </div>
 

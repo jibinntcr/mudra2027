@@ -6,10 +6,11 @@
   html {
     -webkit-tap-highlight-color: transparent;
     scroll-behavior: smooth;
+    overflow-x: hidden;
   }
 
   body {
-    @apply bg-parchment-50 text-mudra-950 antialiased;
+    @apply bg-parchment-50 text-mudra-950 antialiased overflow-x-hidden;
     font-family: var(--font-inter), var(--font-malayalam), system-ui, -apple-system, sans-serif;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
     overscroll-behavior-y: none;
@@ -20,11 +21,170 @@
   }
 }
 
-/* Hide scrollbars on horizontal mobile chip bars while keeping smooth scroll */
+/* Hide scrollbars on horizontal mobile chip bars while keeping smooth touch momentum scroll */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ============================================================================
+   MUDRA 3D TACTILE MOBILE & ARCADE CONTROL SYSTEM
+   ============================================================================ */
+
+/* Floating 3D Capsule Bottom Dock (iOS / Modern Social Pill Dock Style) */
+.dock-3d-capsule {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(247, 248, 251, 0.97) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow:
+    0 18px 38px -8px rgba(11, 25, 44, 0.24),
+    0 6px 16px -2px rgba(11, 25, 44, 0.12),
+    0 3px 0 0 rgba(203, 213, 225, 0.85),
+    inset 0 2px 1px rgba(255, 255, 255, 1);
+}
+
+/* Active 3D Soft Sculpted Pill inside the Floating Capsule Dock */
+.dock-3d-active-pill {
+  background: linear-gradient(180deg, #eff1f5 0%, #e4e7ee 100%);
+  box-shadow:
+    inset 0 2px 4px rgba(11, 25, 44, 0.11),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.9),
+    0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Tactile 3D Push Buttons (Physical Raised Bevel + Crisp Press Depression) */
+.btn-3d-amber {
+  background: linear-gradient(180deg, #ffd43b 0%, #f59f00 100%);
+  color: #0b192c;
+  border: 1px solid #ffe066;
+  box-shadow:
+    0 4px 0 0 #b46900,
+    0 8px 18px -4px rgba(245, 159, 0, 0.45),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.65);
+  transition: transform 0.1s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.1s ease;
+}
+.btn-3d-amber:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    0 1px 0 0 #b46900,
+    0 3px 8px -2px rgba(245, 159, 0, 0.35),
+    inset 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+.btn-3d-dark {
+  background: linear-gradient(180deg, #162d4e 0%, #0b192c 100%);
+  color: #fcd34d;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    0 4px 0 0 #040a12,
+    0 8px 18px -4px rgba(11, 25, 44, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transition: transform 0.1s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.1s ease;
+}
+.btn-3d-dark:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    0 1px 0 0 #040a12,
+    0 3px 8px -2px rgba(11, 25, 44, 0.3),
+    inset 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.btn-3d-white {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f5f8 100%);
+  color: #0b192c;
+  border: 1px solid #e2e8f0;
+  box-shadow:
+    0 4px 0 0 #cbd5e1,
+    0 6px 14px -4px rgba(11, 25, 44, 0.1),
+    inset 0 1.5px 0 #ffffff;
+  transition: transform 0.1s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.1s ease;
+}
+.btn-3d-white:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    0 1px 0 0 #cbd5e1,
+    0 2px 6px -2px rgba(11, 25, 44, 0.08);
+}
+
+/* 3D Arcade Quiz Option Push-Tiles */
+.tile-3d-rose {
+  background: linear-gradient(180deg, #f43f5e 0%, #be123c 100%);
+  border: 1px solid #fda4af;
+  box-shadow: 0 5px 0 0 #881337, 0 10px 20px -6px rgba(190, 18, 60, 0.4), inset 0 1.5px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.tile-3d-rose:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 0 #881337, inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.tile-3d-blue {
+  background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%);
+  border: 1px solid #93c5fd;
+  box-shadow: 0 5px 0 0 #1e3a8a, 0 10px 20px -6px rgba(29, 78, 216, 0.4), inset 0 1.5px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.tile-3d-blue:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 0 #1e3a8a, inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.tile-3d-amber {
+  background: linear-gradient(180deg, #f59e0b 0%, #c2410c 100%);
+  border: 1px solid #fcd34d;
+  box-shadow: 0 5px 0 0 #7c2d12, 0 10px 20px -6px rgba(194, 65, 12, 0.4), inset 0 1.5px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.tile-3d-amber:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 0 #7c2d12, inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.tile-3d-emerald {
+  background: linear-gradient(180deg, #10b981 0%, #047857 100%);
+  border: 1px solid #6ee7b7;
+  box-shadow: 0 5px 0 0 #064e3b, 0 10px 20px -6px rgba(4, 120, 87, 0.4), inset 0 1.5px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.tile-3d-emerald:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 0 #064e3b, inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.tile-3d-correct {
+  background: linear-gradient(180deg, #22c55e 0%, #15803d 100%);
+  border: 2px solid #bbf7d0;
+  box-shadow: 0 5px 0 0 #14532d, 0 0 0 4px rgba(34, 197, 94, 0.32), inset 0 1.5px 0 rgba(255, 255, 255, 0.45);
+}
+
+.tile-3d-wrong {
+  background: linear-gradient(180deg, #ef4444 0%, #991b1b 100%);
+  border: 2px solid #fecaca;
+  box-shadow: 0 4px 0 0 #450a0a, inset 0 1.5px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* 3D Sculpted Card Surface */
+.card-3d {
+  background: #ffffff;
+  border: 1px solid #e5dec9;
+  box-shadow:
+    0 4px 0 0 #dfd6bc,
+    0 10px 24px -8px rgba(11, 25, 44, 0.09);
+}
+
+/* 3D Recessed Segmented Switch Track */
+.seg-3d-dark {
+  background: rgba(5, 11, 20, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.45);
+}
+.seg-3d-light {
+  background: #ece7d8;
+  border: 1px solid #ddd4bd;
+  box-shadow: inset 0 2px 4px rgba(11, 25, 44, 0.08);
 }

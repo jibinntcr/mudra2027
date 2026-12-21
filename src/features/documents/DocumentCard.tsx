@@ -71,7 +71,7 @@ export function DocumentCard({
 
   return (
     <div
-      className="group flex flex-col sm:flex-row gap-4 rounded-2xl border border-mudra-200/90 bg-white p-4 sm:p-5 shadow-2xs hover:border-mudra-400 hover:shadow-md transition"
+      className="card-3d group flex flex-col sm:flex-row gap-4 rounded-3xl p-4 sm:p-5 transition"
       data-testid="document-card"
     >
       {/* Authenticated Thumbnail Preview */}
@@ -113,21 +113,21 @@ export function DocumentCard({
             </div>
 
             {/* Instant Malayalam / English Toggle per Document Card */}
-            <div className="inline-flex items-center rounded-xl bg-parchment-100 p-0.5 border border-mudra-200 text-[10px]">
+            <div className="inline-flex items-center rounded-full seg-3d-light p-0.5 text-[10px]">
               <button
                 type="button"
                 onClick={() => setCardLang('both')}
-                className={`rounded-lg px-2 py-0.5 font-bold transition ${
-                  cardLang === 'both' ? 'bg-[#0b192c] text-amber-300' : 'text-mudra-700'
+                className={`rounded-full px-2 py-0.5 font-black transition ${
+                  cardLang === 'both' ? 'bg-[#0b192c] text-amber-300 shadow-2xs' : 'text-mudra-700'
                 }`}
               >
-                മലയാളം + EN
+                മ+EN
               </button>
               <button
                 type="button"
                 onClick={() => setCardLang('ml')}
-                className={`rounded-lg px-2 py-0.5 font-bold transition ${
-                  cardLang === 'ml' ? 'bg-[#0b192c] text-amber-300' : 'text-mudra-700'
+                className={`rounded-full px-2 py-0.5 font-black transition ${
+                  cardLang === 'ml' ? 'bg-[#0b192c] text-amber-300 shadow-2xs' : 'text-mudra-700'
                 }`}
               >
                 മലയാളം
@@ -135,11 +135,11 @@ export function DocumentCard({
               <button
                 type="button"
                 onClick={() => setCardLang('en')}
-                className={`rounded-lg px-2 py-0.5 font-bold transition ${
-                  cardLang === 'en' ? 'bg-[#0b192c] text-amber-300' : 'text-mudra-700'
+                className={`rounded-full px-2 py-0.5 font-black transition ${
+                  cardLang === 'en' ? 'bg-[#0b192c] text-amber-300 shadow-2xs' : 'text-mudra-700'
                 }`}
               >
-                English
+                EN
               </button>
             </div>
           </div>
@@ -220,7 +220,7 @@ export function DocumentCard({
 
           <Link
             href={`/library/documents/${doc.slug}`}
-            className="inline-flex items-center gap-1 rounded-xl bg-[#0b192c] px-3.5 py-1.5 text-xs font-bold text-amber-300 hover:bg-mudra-900 active:scale-95"
+            className="btn-3d-dark w-full sm:w-auto inline-flex items-center justify-center gap-1.5 rounded-2xl px-4 py-2.5 sm:py-1.5 text-xs font-black"
           >
             <span>Open PDF &amp; Legal Guide</span>
             <ArrowUpRight className="h-3.5 w-3.5" />

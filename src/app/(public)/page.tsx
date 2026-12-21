@@ -35,11 +35,11 @@ export default async function HomePage() {
                 catalogues, and read verified archival PDFs on desktop or mobile.
               </p>
 
-              <div className="mt-7 flex flex-wrap items-center gap-3.5">
+              <div className="mt-6 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
                 {user ? (
                   <Link
                     href="/library"
-                    className="inline-flex items-center gap-2 rounded-2xl bg-amber-500 px-6 py-3.5 text-sm font-bold text-mudra-950 shadow-lg hover:bg-amber-400 transition active:scale-95"
+                    className="btn-3d-amber inline-flex items-center justify-center gap-2 rounded-2xl px-6 py-3.5 text-sm font-black"
                   >
                     <BookOpen className="h-4 w-4" />
                     <span>Enter Protected Library</span>
@@ -48,7 +48,7 @@ export default async function HomePage() {
                 ) : (
                   <Link
                     href="/login"
-                    className="inline-flex items-center gap-2 rounded-2xl bg-amber-500 px-6 py-3.5 text-sm font-bold text-mudra-950 shadow-lg hover:bg-amber-400 transition active:scale-95"
+                    className="btn-3d-amber inline-flex items-center justify-center gap-2 rounded-2xl px-6 py-3.5 text-sm font-black"
                   >
                     <Lock className="h-4 w-4" />
                     <span>Sign In to Access Library</span>
@@ -56,10 +56,10 @@ export default async function HomePage() {
                   </Link>
                 )}
                 <Link
-                  href="/about"
-                  className="inline-flex items-center gap-2 rounded-2xl border border-parchment-300/30 bg-white/10 px-5 py-3.5 text-sm font-semibold text-parchment-100 hover:bg-white/15 transition active:scale-95"
+                  href="/quiz/departmental-arena"
+                  className="btn-3d-white inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3.5 text-sm font-black"
                 >
-                  <span>About Mudra</span>
+                  <span>Play 3D Topic Timed Quiz →</span>
                 </Link>
               </div>
             </div>

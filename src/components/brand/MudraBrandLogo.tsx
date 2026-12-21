@@ -50,12 +50,12 @@ export function MudraBrandLogo({
       {showText && (
         <div className="min-w-0">
           <span
-            className={`block font-serif text-base sm:text-lg font-bold tracking-tight leading-tight truncate ${titleColor}`}
+            className={`block font-serif text-sm sm:text-lg font-bold tracking-tight leading-tight truncate ${titleColor}`}
           >
             Mudra Publications
           </span>
           {subtitle && (
-            <span className={`block text-[11px] sm:text-xs truncate mt-0.5 ${subColor}`}>
+            <span className={`hidden sm:block text-[11px] sm:text-xs truncate mt-0.5 ${subColor}`}>
               {subtitle}
             </span>
           )}

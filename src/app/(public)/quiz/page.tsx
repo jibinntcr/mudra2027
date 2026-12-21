@@ -155,64 +155,64 @@ function QuizLobbyInner() {
   }
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:py-12 sm:px-6 lg:px-8 space-y-8">
+    <div className="mx-auto max-w-6xl px-3 sm:px-6 lg:px-8 py-4 sm:py-10 space-y-6 sm:space-y-8">
       {/* Top Arena Hero + Room Code Join Card */}
-      <div className="rounded-3xl bg-gradient-to-br from-[#0b192c] via-[#132743] to-mudra-950 p-6 sm:p-10 text-white shadow-2xl border border-amber-400/20">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div className="lg:col-span-7 space-y-4">
-            <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-amber-500/15 px-3.5 py-1 text-xs font-bold text-amber-300">
+      <div className="rounded-[28px] bg-gradient-to-br from-[#0b192c] via-[#132743] to-mudra-950 p-4 sm:p-10 text-white shadow-2xl border border-amber-400/20">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-8 items-center">
+          <div className="lg:col-span-7 space-y-3.5">
+            <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-amber-500/15 px-3 py-1 text-[11px] sm:text-xs font-bold text-amber-300">
               <Sparkles className="h-3.5 w-3.5" />
-              <span>Mudra Classroom Live &amp; Self-Paced Quiz Arena</span>
+              <span>Mudra Live &amp; Self-Paced 3D Quiz Arena</span>
             </div>
 
-            <h1 className="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">
-              Mudra Registration &amp; Revenue Quiz Challenge
+            <h1 className="font-serif text-2xl sm:text-4xl font-bold text-white leading-tight">
+              Mudra Registration &amp; Revenue Quiz
             </h1>
-            <p className="text-base sm:text-lg font-medium text-amber-300">
-              മുദ്ര ക്വിസ് മത്സരം — രജിസ്ട്രേഷൻ &amp; സ്റ്റാമ്പ് ആക്ട് വിജ്ഞാന പരീക്ഷണം
+            <p className="text-sm sm:text-lg font-medium text-amber-300">
+              മുദ്ര ക്വിസ് മത്സരം — രജിസ്ട്രേഷൻ &amp; സ്റ്റാമ്പ് ആക്ട്
             </p>
-            <p className="text-xs sm:text-sm text-parchment-200 leading-relaxed max-w-xl">
+            <p className="hidden sm:block text-xs sm:text-sm text-parchment-200 leading-relaxed max-w-xl">
               Join a live classroom game with a 6-character Room Code or practice independently in
               Self-Paced mode. Switch freely between Malayalam and English at any point without
               losing progress.
             </p>
 
             {/* Default Scoring Rules Pill Bar */}
-            <div className="pt-2 flex flex-wrap gap-2 text-xs">
-              <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 border border-white/15 px-3 py-1.5 text-parchment-100">
+            <div className="pt-1 flex flex-wrap gap-1.5 sm:gap-2 text-[11px] sm:text-xs">
+              <span className="inline-flex items-center gap-1 rounded-xl bg-white/10 border border-white/15 px-2.5 py-1 text-parchment-100">
                 <Trophy className="h-3.5 w-3.5 text-amber-400" />
-                <strong>1,000 pts</strong> Base Correct
+                <strong>1,000</strong> Base
               </span>
-              <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 border border-white/15 px-3 py-1.5 text-parchment-100">
+              <span className="inline-flex items-center gap-1 rounded-xl bg-white/10 border border-white/15 px-2.5 py-1 text-parchment-100">
                 <Clock className="h-3.5 w-3.5 text-emerald-400" />
-                Up to <strong>+500 pts</strong> Speed Bonus
+                <strong>+500</strong> Speed
               </span>
-              <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 border border-white/15 px-3 py-1.5 text-parchment-100">
+              <span className="inline-flex items-center gap-1 rounded-xl bg-white/10 border border-white/15 px-2.5 py-1 text-parchment-100">
                 <Flame className="h-3.5 w-3.5 text-orange-400" />
-                <strong>+100 pts</strong> 3+ Streak Bonus
+                <strong>+100</strong> Streak
               </span>
             </div>
 
-            {/* Featured Gamified Departmental Timed Arena + 100 Model Exam Banners */}
-            <div className="pt-2 flex flex-wrap gap-2.5">
+            {/* Featured Gamified Departmental Timed Arena + 100 Model Exam 3D Buttons */}
+            <div className="pt-1.5 flex flex-col sm:flex-row flex-wrap gap-2.5">
               <Link
                 href="/quiz/departmental-arena"
-                className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-orange-400 px-5 py-3 text-xs sm:text-sm font-black text-[#0b192c] shadow-xl hover:scale-[1.01] transition active:scale-95"
+                className="btn-3d-amber inline-flex items-center justify-center gap-2 rounded-2xl px-4 sm:px-5 py-3 text-xs sm:text-sm font-black"
               >
-                <Flame className="h-4 w-4 shrink-0 fill-current text-orange-700" />
+                <Flame className="h-4 w-4 shrink-0 fill-current text-orange-800" />
                 <span>
                   {preferredLanguage === 'ml'
-                    ? 'വിഷയാധിഷ്ഠിത ടൈംഡ് ക്വിസ് അരീന (13 വിഷയങ്ങൾ • 2,526 ചോദ്യങ്ങൾ • മലയാളം & EN) →'
-                    : 'Gamified Topic-Wise Timed Quiz Arena (13 Topics • 2,526 MCQs • മലയാളം & EN) →'}
+                    ? 'വിഷയാധിഷ്ഠിത 3D ടൈംഡ് ക്വിസ് (13 വിഷയങ്ങൾ) →'
+                    : 'Topic-Wise 3D Timed Quiz (13 Topics • 2,526 Qs) →'}
                 </span>
               </Link>
 
               <Link
                 href="/quiz/model-exam"
-                className="inline-flex items-center gap-2 rounded-2xl bg-white/10 border border-amber-400/50 px-4 py-3 text-xs sm:text-sm font-bold text-amber-300 hover:bg-white/20 transition"
+                className="btn-3d-white inline-flex items-center justify-center gap-2 rounded-2xl px-4 py-3 text-xs sm:text-sm font-black"
               >
-                <Sparkles className="h-4 w-4 shrink-0" />
-                <span>100 Model Questions Layman Quiz →</span>
+                <Sparkles className="h-4 w-4 shrink-0 text-amber-600" />
+                <span>100 Model Layman Quiz →</span>
               </Link>
             </div>
 
@@ -337,7 +337,7 @@ function QuizLobbyInner() {
                 <button
                   type="submit"
                   disabled={joiningRoom}
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-[#0b192c] px-5 py-3.5 text-sm font-black text-amber-300 hover:bg-mudra-900 shadow-lg transition active:scale-[0.99] disabled:opacity-50"
+                  className="btn-3d-dark w-full inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3.5 text-sm font-black disabled:opacity-50"
                 >
                   {joiningRoom ? (
                     <>
@@ -354,21 +354,21 @@ function QuizLobbyInner() {
                 </button>
               </form>
 
-              {/* Active Open Rooms Quick Tap */}
+              {/* Active Open Rooms Quick Tap (Horizontal Swipeable on Mobile) */}
               {catalog?.activeRooms?.length > 0 && (
                 <div className="mt-4 pt-3 border-t border-mudra-100">
                   <p className="text-[11px] font-bold uppercase text-mudra-600 mb-2">
-                    Active Live Rooms Open Right Now:
+                    Tap a Topic Live Room Code:
                   </p>
-                  <div className="flex flex-wrap gap-1.5">
+                  <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
                     {catalog.activeRooms.map((r: { roomCode: string; status: string }) => (
                       <button
                         key={r.roomCode}
                         type="button"
                         onClick={() => setRoomCode(r.roomCode)}
-                        className="rounded-lg bg-amber-100 border border-amber-300 px-2.5 py-1 font-mono text-xs font-bold text-mudra-950 hover:bg-amber-200"
+                        className="btn-3d-white shrink-0 rounded-xl px-3 py-1.5 font-mono text-xs font-black text-mudra-950"
                       >
-                        {r.roomCode} ({r.status})
+                        {r.roomCode}
                       </button>
                     ))}
                   </div>
@@ -380,19 +380,19 @@ function QuizLobbyInner() {
       </div>
 
       {/* Published Quizzes Available for Self-Paced Play */}
-      <div>
-        <div className="flex flex-wrap items-center justify-between gap-4 mb-5">
+      <div className="space-y-4">
+        <div className="space-y-3">
           <div>
-            <h2 className="font-serif text-2xl font-bold text-mudra-950">
-              Self-Paced Published Quizzes (സ്വയം പരിശീലന ക്വിസുകൾ)
+            <h2 className="font-serif text-xl sm:text-2xl font-bold text-mudra-950">
+              Topic-Wise Timed Quizzes (വിഷയാധിഷ്ഠിത ക്വിസുകൾ)
             </h2>
             <p className="text-xs text-mudra-700">
-              Practice independently at your own pace with instant explanations, statutory references, and linked Mudra reference PDFs.
+              Swipe across topics below and tap any card to start a timed Malayalam &amp; English quiz.
             </p>
           </div>
 
-          {/* Topic Category Filter Pills */}
-          <div className="flex flex-wrap items-center gap-2">
+          {/* Horizontal Swipeable 3D Topic Filter Pills on Mobile */}
+          <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1.5 -mx-1 px-1">
             {[
               {
                 slug: 'all',
@@ -441,10 +441,8 @@ function QuizLobbyInner() {
                   key={cat.slug}
                   type="button"
                   onClick={() => setSelectedCategory(cat.slug)}
-                  className={`rounded-2xl px-4 py-2 text-xs font-black transition ${
-                    active
-                      ? 'bg-[#0b192c] text-amber-300 shadow-md border border-amber-400/50'
-                      : 'bg-white text-mudra-800 border border-mudra-200 hover:border-mudra-400'
+                  className={`shrink-0 rounded-full px-4 py-2 text-xs font-black transition ${
+                    active ? 'btn-3d-dark' : 'btn-3d-white'
                   }`}
                 >
                   {preferredLanguage === 'ml' ? cat.labelMl : cat.labelEn}
@@ -485,7 +483,7 @@ function QuizLobbyInner() {
               }) => (
                 <div
                   key={q.quizId}
-                  className="flex flex-col justify-between rounded-3xl border border-mudra-200 bg-white p-6 shadow-xs hover:border-mudra-400 transition"
+                  className="card-3d flex flex-col justify-between rounded-3xl p-4 sm:p-6"
                 >
                   <div>
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
@@ -541,7 +539,7 @@ function QuizLobbyInner() {
                       type="button"
                       disabled={startingQuizId === q.quizId}
                       onClick={() => handleStartSelfPaced(q.quizId)}
-                      className="inline-flex items-center gap-2 rounded-2xl bg-amber-400 px-5 py-2.5 text-xs font-black text-[#0b192c] hover:bg-amber-300 shadow transition active:scale-95"
+                      className="btn-3d-amber inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-2.5 text-xs font-black"
                     >
                       {startingQuizId === q.quizId ? (
                         <>
@@ -551,7 +549,7 @@ function QuizLobbyInner() {
                       ) : (
                         <>
                           <Play className="h-4 w-4 fill-current" />
-                          <span>Start Self-Paced Quiz</span>
+                          <span>Play Timed Quiz</span>
                         </>
                       )}
                     </button>

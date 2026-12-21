@@ -16,10 +16,10 @@ export default async function ProtectedLayout({
   const user = await requireServerUser({ allowPendingPasswordChange: true });
 
   return (
-    <div className="min-h-dvh flex flex-col bg-parchment-50 pb-20 md:pb-0">
+    <div className="min-h-dvh flex flex-col bg-parchment-50 pb-24 md:pb-0">
       {/* Authenticated Mudra Top Navigation with Official Emblem */}
       <header className="bg-[#0b192c] text-parchment-100 border-b border-mudra-800 sticky top-0 z-30 shadow-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2.5 px-3.5 py-2.5 sm:px-6 sm:py-3 lg:px-8">
           <div className="flex items-center gap-6 min-w-0">
             <Link href="/library" className="focus:outline-none">
               <MudraBrandLogo
@@ -91,7 +91,14 @@ export default async function ProtectedLayout({
             )}
           </div>
 
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className="flex items-center gap-2 shrink-0">
+            <Link
+              href="/quiz/departmental-arena"
+              className="md:hidden btn-3d-amber inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-[11px] font-black"
+            >
+              <Trophy className="h-3 w-3" />
+              <span>Topic Quiz</span>
+            </Link>
             <div className="hidden sm:flex items-center gap-2 rounded-xl bg-white/5 border border-white/10 px-3 py-1.5 text-xs">
               <UserCheck className="h-3.5 w-3.5 text-emerald-400" />
               <span className="font-medium text-parchment-100">{user.displayName}</span>

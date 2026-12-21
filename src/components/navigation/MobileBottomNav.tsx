@@ -6,15 +6,17 @@ import { usePathname } from 'next/navigation';
 import {
   Home,
   Search,
-  FolderTree,
+  Play,
+  Send,
   Shield,
   LogIn,
-  Info,
   X,
   ChevronRight,
   LogOut,
   BookOpen,
   Trophy,
+  Sparkles,
+  Zap,
 } from 'lucide-react';
 import { MudraBrandLogo } from '@/components/brand/MudraBrandLogo';
 
@@ -36,9 +38,12 @@ const QUICK_CATEGORIES = [
   { slug: 'chitty-act-rules-forms', nameEn: 'Chitty Act & KCFR 2012 Forms', nameMl: 'ചിട്ടി നിയമവും KCFR 2012 ഫോമുകളും' },
   { slug: 'departmental-tests-study-material', nameEn: 'Departmental Tests & KSR Notes', nameMl: 'വകുപ്പുതല പരീക്ഷകളും KSR നോട്ടുകളും' },
   { slug: 'pagemaker-pmd-converted-editions', nameEn: 'PageMaker (.pmd) Converted PDFs', nameMl: 'പേജ്‌മേക്കർ (.pmd) PDF പതിപ്പുകൾ' },
-  { slug: 'aadharam-ezhuthu-exam', nameEn: 'Aadharam Ezhuthu Exam Quiz', nameMl: 'ആധാരമെഴുത്ത് ലൈസൻസ് പരീക്ഷ' },
 ];
 
+/**
+ * Floating 3D Capsule Mobile Bottom Navigation Dock
+ * Modeled directly on the floating 3D rounded pill bar with sculpted active pill & live avatar badge.
+ */
 export function MobileBottomNav({
   mode,
   userRole,
@@ -47,82 +52,53 @@ export function MobileBottomNav({
 }: MobileBottomNavProps) {
   const pathname = usePathname();
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const isQuiz = pathname.startsWith('/quiz');
 
-  if (mode === 'public') {
-    return (
-      <nav
-        aria-label="Mobile App Navigation"
-        className="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-mudra-200/80 bg-white/95 backdrop-blur-lg shadow-[0_-4px_20px_rgba(0,0,0,0.08)] pb-[env(safe-area-inset-bottom)]"
-      >
-        <div className="grid grid-cols-4 h-16">
-          <Link
-            href="/"
-            className={`flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition active:scale-95 ${
-              pathname === '/' ? 'text-mudra-800' : 'text-mudra-500'
-            }`}
-          >
-            <Home className="h-5 w-5" />
-            <span>Home</span>
-          </Link>
-          <Link
-            href="/quiz"
-            className={`flex flex-col items-center justify-center gap-1 text-[11px] font-bold transition active:scale-95 ${
-              isQuiz ? 'text-amber-600' : 'text-mudra-700'
-            }`}
-          >
-            <Trophy className="h-5 w-5" />
-            <span>Quiz</span>
-          </Link>
-          <Link
-            href="/about"
-            className={`flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition active:scale-95 ${
-              pathname === '/about' ? 'text-mudra-800' : 'text-mudra-500'
-            }`}
-          >
-            <Info className="h-5 w-5" />
-            <span>About</span>
-          </Link>
-          <Link
-            href="/login"
-            className={`flex flex-col items-center justify-center gap-1 text-[11px] font-bold transition active:scale-95 ${
-              pathname === '/login'
-                ? 'text-amber-600'
-                : 'text-mudra-900'
-            }`}
-          >
-            <div className="flex h-7 w-12 items-center justify-center rounded-full bg-mudra-900 text-amber-300">
-              <LogIn className="h-4 w-4" />
-            </div>
-            <span>Sign In</span>
-          </Link>
-        </div>
-      </nav>
-    );
-  }
+  const isSignedIn = mode === 'protected' || mode === 'admin';
+  const homeHref = isSignedIn ? '/library' : '/';
+  const searchHref = isSignedIn ? '/library/search' : '/quiz/model-exam';
 
-  const isLibraryHome = pathname === '/library';
-  const isSearch = pathname.startsWith('/library/search');
-  const isCategories = pathname.startsWith('/library/categories');
-  const isAdmin = pathname.startsWith('/admin');
+  const isHomeActive =
+    pathname === '/' ||
+    pathname === '/library' ||
+    pathname.startsWith('/library/categories') ||
+    pathname.startsWith('/library/documents');
+  const isArenaActive = pathname.startsWith('/quiz/departmental-arena');
+  const isLiveQuizActive =
+    pathname === '/quiz' ||
+    pathname.startsWith('/quiz/room') ||
+    pathname.startsWith('/quiz/self-paced') ||
+    pathname.startsWith('/quiz/history');
+  const isSearchActive =
+    pathname.startsWith('/library/search') || pathname.startsWith('/quiz/model-exam');
 
   return (
     <>
+      {/* 3D Bottom Sheet Drawer (Categories, Quick Modes & Profile) */}
       {drawerOpen && (
-        <div className="md:hidden fixed inset-0 z-50 flex flex-col justify-end bg-black/60 backdrop-blur-xs">
-          <div className="max-h-[82vh] w-full rounded-t-3xl bg-white shadow-2xl flex flex-col overflow-hidden animate-in slide-in-from-bottom duration-200">
-            <div className="bg-[#0b192c] text-white px-5 pt-3 pb-4">
-              <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-white/25" />
-              <div className="flex items-center justify-between">
+        <div
+          className="md:hidden fixed inset-0 z-50 flex flex-col justify-end bg-black/55 backdrop-blur-xs"
+          onClick={() => setDrawerOpen(false)}
+        >
+          <div
+            className="max-h-[84vh] w-full rounded-t-[32px] bg-white shadow-2xl flex flex-col overflow-hidden animate-in slide-in-from-bottom duration-200 border-t border-white"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="bg-gradient-to-r from-[#07111f] via-[#0f223d] to-[#0b192c] text-white px-5 pt-3 pb-4">
+              <div className="mx-auto mb-3 h-1.5 w-12 rounded-full bg-white/30" />
+              <div className="flex items-center justify-between gap-3">
                 <MudraBrandLogo
                   size="sm"
                   theme="dark"
-                  subtitle={userDisplayName ? `${userDisplayName} (${userLoginId})` : 'Quick Categories'}
+                  subtitle={
+                    userDisplayName
+                      ? `${userDisplayName} (${userLoginId})`
+                      : 'Mudra Quick Hub • മുദ്ര ക്വിക്ക് മെനു'
+                  }
                 />
                 <button
                   type="button"
                   onClick={() => setDrawerOpen(false)}
-                  className="rounded-full bg-white/10 p-2 text-white hover:bg-white/20"
+                  className="rounded-full bg-white/15 p-2 text-white active:scale-90 transition"
                   aria-label="Close Menu"
                 >
                   <X className="h-5 w-5" />
@@ -130,105 +106,241 @@ export function MobileBottomNav({
               </div>
             </div>
 
-            <div className="flex-1 overflow-y-auto p-4 space-y-1.5">
-              <p className="px-2 pb-1 text-[11px] font-bold uppercase tracking-wider text-mudra-600">
-                Browse Eaadharam Categories
-              </p>
-              {QUICK_CATEGORIES.map((cat) => (
+            <div className="flex-1 overflow-y-auto p-4 space-y-4">
+              {/* 3D Quick Action Tiles */}
+              <div className="grid grid-cols-2 gap-2.5">
                 <Link
-                  key={cat.slug}
-                  href={`/library/categories/${cat.slug}`}
+                  href="/quiz/departmental-arena"
                   onClick={() => setDrawerOpen(false)}
-                  className="flex items-center justify-between rounded-xl border border-mudra-100 bg-parchment-50/80 px-3.5 py-3 text-xs font-semibold text-mudra-950 active:bg-mudra-100"
+                  className="btn-3d-amber rounded-2xl p-3.5 flex flex-col gap-1"
                 >
-                  <div>
-                    <div className="text-sm font-bold text-mudra-950">{cat.nameEn}</div>
-                    <div className="text-xs text-mudra-700">{cat.nameMl}</div>
+                  <div className="flex items-center gap-1.5 text-xs font-black">
+                    <Zap className="h-4 w-4 fill-current" />
+                    <span>Topic Timed Quiz</span>
                   </div>
-                  <ChevronRight className="h-4 w-4 text-mudra-500" />
+                  <span className="text-[11px] font-semibold opacity-85">
+                    13 Topics • മലയാളം &amp; EN
+                  </span>
                 </Link>
-              ))}
+
+                <Link
+                  href="/quiz/model-exam"
+                  onClick={() => setDrawerOpen(false)}
+                  className="btn-3d-dark rounded-2xl p-3.5 flex flex-col gap-1"
+                >
+                  <div className="flex items-center gap-1.5 text-xs font-black">
+                    <Sparkles className="h-4 w-4" />
+                    <span>100 Model Exam</span>
+                  </div>
+                  <span className="text-[11px] text-parchment-200">
+                    Layman Concept Guide
+                  </span>
+                </Link>
+
+                <Link
+                  href="/quiz"
+                  onClick={() => setDrawerOpen(false)}
+                  className="btn-3d-white rounded-2xl p-3.5 flex flex-col gap-1"
+                >
+                  <div className="flex items-center gap-1.5 text-xs font-black text-mudra-950">
+                    <Trophy className="h-4 w-4 text-amber-600" />
+                    <span>Live Multiplayer</span>
+                  </div>
+                  <span className="text-[11px] text-mudra-600">
+                    Join Room (REGACT / CHITTY)
+                  </span>
+                </Link>
+
+                <Link
+                  href={isSignedIn ? '/library' : '/login'}
+                  onClick={() => setDrawerOpen(false)}
+                  className="btn-3d-white rounded-2xl p-3.5 flex flex-col gap-1"
+                >
+                  <div className="flex items-center gap-1.5 text-xs font-black text-mudra-950">
+                    <BookOpen className="h-4 w-4 text-emerald-700" />
+                    <span>{isSignedIn ? 'Digital Library' : 'Sign In (1-Tap)'}</span>
+                  </div>
+                  <span className="text-[11px] text-mudra-600">
+                    272 Legal &amp; Deed PDFs
+                  </span>
+                </Link>
+              </div>
+
+              {/* Library Categories List */}
+              <div className="space-y-1.5">
+                <p className="px-1 text-[11px] font-black uppercase tracking-wider text-mudra-600">
+                  {isSignedIn ? 'Browse Library Collections' : 'Library Collections (Sign In)'}
+                </p>
+                {QUICK_CATEGORIES.map((cat) => (
+                  <Link
+                    key={cat.slug}
+                    href={
+                      isSignedIn
+                        ? `/library/categories/${cat.slug}`
+                        : `/login?returnTo=${encodeURIComponent(`/library/categories/${cat.slug}`)}`
+                    }
+                    onClick={() => setDrawerOpen(false)}
+                    className="flex items-center justify-between rounded-2xl border border-mudra-100 bg-parchment-50/80 px-3.5 py-2.5 text-xs font-semibold text-mudra-950 active:bg-mudra-100"
+                  >
+                    <div className="min-w-0 pr-2">
+                      <div className="text-xs font-bold text-mudra-950 truncate">{cat.nameEn}</div>
+                      <div className="text-[11px] text-mudra-700 truncate">{cat.nameMl}</div>
+                    </div>
+                    <ChevronRight className="h-4 w-4 text-mudra-400 shrink-0" />
+                  </Link>
+                ))}
+              </div>
             </div>
 
-            <div className="border-t border-mudra-100 bg-parchment-50 px-5 py-3.5 flex items-center justify-between">
-              <span className="text-xs font-medium text-mudra-700">
-                Role: <strong className="uppercase">{userRole || 'reader'}</strong>
-              </span>
-              <button
-                type="button"
-                onClick={async () => {
-                  await fetch('/api/auth/logout', { method: 'POST' });
-                  window.location.href = '/login';
-                }}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 px-4 py-2 text-xs font-bold text-white shadow-xs active:scale-95"
-              >
-                <LogOut className="h-3.5 w-3.5" />
-                <span>Sign Out</span>
-              </button>
+            {/* Bottom Account Bar */}
+            <div className="border-t border-mudra-100 bg-parchment-50 px-5 py-3.5 pb-[calc(0.875rem+env(safe-area-inset-bottom))] flex items-center justify-between gap-2">
+              {isSignedIn ? (
+                <>
+                  <div className="flex items-center gap-2">
+                    <span className="text-xs font-medium text-mudra-700">
+                      Role: <strong className="uppercase">{userRole || 'reader'}</strong>
+                    </span>
+                    {userRole === 'admin' && (
+                      <Link
+                        href="/admin"
+                        onClick={() => setDrawerOpen(false)}
+                        className="inline-flex items-center gap-1 rounded-xl bg-[#0b192c] px-3 py-1.5 text-[11px] font-bold text-amber-300"
+                      >
+                        <Shield className="h-3 w-3" />
+                        <span>Admin</span>
+                      </Link>
+                    )}
+                  </div>
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      await fetch('/api/auth/logout', { method: 'POST' });
+                      window.location.href = '/login';
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 px-4 py-2 text-xs font-bold text-white shadow-xs active:scale-95"
+                  >
+                    <LogOut className="h-3.5 w-3.5" />
+                    <span>Sign Out</span>
+                  </button>
+                </>
+              ) : (
+                <Link
+                  href="/login"
+                  onClick={() => setDrawerOpen(false)}
+                  className="btn-3d-dark w-full rounded-2xl py-3 text-center text-xs font-black inline-flex items-center justify-center gap-2"
+                >
+                  <LogIn className="h-4 w-4" />
+                  <span>One-Tap Subscriber Sign In</span>
+                </Link>
+              )}
             </div>
           </div>
         </div>
       )}
 
-      <nav
-        aria-label="Mobile Library Bottom Tab Bar"
-        className="md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-mudra-800/80 bg-[#0b192c]/95 text-parchment-200 backdrop-blur-lg shadow-[0_-6px_24px_rgba(0,0,0,0.25)] pb-[env(safe-area-inset-bottom)]"
-      >
-        <div className={`grid ${userRole === 'admin' ? 'grid-cols-5' : 'grid-cols-4'} h-16`}>
+      {/* FLOATING 3D CAPSULE PILL DOCK (Matches Reference Screenshot) */}
+      <div className="md:hidden fixed bottom-0 inset-x-0 z-40 pointer-events-none px-3.5 pb-[max(0.65rem,env(safe-area-inset-bottom))]">
+        <nav
+          aria-label="Mobile 3D Navigation Dock"
+          className="pointer-events-auto mx-auto max-w-[400px] h-[62px] rounded-full dock-3d-capsule px-2 flex items-center justify-between"
+        >
+          {/* Slot 1: Home / Library */}
           <Link
-            href="/library"
-            className={`flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition active:scale-95 ${
-              isLibraryHome ? 'text-amber-400' : 'text-parchment-300'
+            href={homeHref}
+            aria-label={isSignedIn ? 'Library Home' : 'Home'}
+            className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
+              isHomeActive
+                ? 'dock-3d-active-pill rounded-full px-5 text-[#0b192c]'
+                : 'w-12 rounded-full text-slate-800 hover:bg-slate-100/70'
             }`}
           >
-            <BookOpen className="h-5 w-5" />
-            <span>Library</span>
+            <Home
+              className="h-[22px] w-[22px]"
+              strokeWidth={isHomeActive ? 2.6 : 2}
+              fill={isHomeActive ? 'currentColor' : 'none'}
+            />
           </Link>
 
+          {/* Slot 2: Timed Topic Quiz Arena (Rounded Play Box Icon like Screenshot Slot 2) */}
+          <Link
+            href="/quiz/departmental-arena"
+            aria-label="Topic Timed Quiz Arena"
+            className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
+              isArenaActive
+                ? 'dock-3d-active-pill rounded-full px-5 text-[#0b192c]'
+                : 'w-12 rounded-full text-slate-800 hover:bg-slate-100/70'
+            }`}
+          >
+            <span
+              className={`flex h-[24px] w-[24px] items-center justify-center rounded-[7px] border-2 ${
+                isArenaActive
+                  ? 'border-[#0b192c] bg-[#0b192c] text-amber-300'
+                  : 'border-slate-900 text-slate-900'
+              }`}
+            >
+              <Play className="h-3 w-3 fill-current ml-0.5" />
+            </span>
+          </Link>
+
+          {/* Slot 3: Live Multiplayer & Quiz Lobby (Paper-Plane / Challenge Icon like Screenshot Slot 3) */}
+          <Link
+            href="/quiz"
+            aria-label="Live Quiz Rooms"
+            className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
+              isLiveQuizActive
+                ? 'dock-3d-active-pill rounded-full px-5 text-[#0b192c]'
+                : 'w-12 rounded-full text-slate-800 hover:bg-slate-100/70'
+            }`}
+          >
+            <Send
+              className="h-[21px] w-[21px] -rotate-12"
+              strokeWidth={isLiveQuizActive ? 2.5 : 2}
+            />
+          </Link>
+
+          {/* Slot 4: Search / 100 Model Lookup (Magnifying Glass like Screenshot Slot 4) */}
+          <Link
+            href={searchHref}
+            aria-label={isSignedIn ? 'Search Library' : '100 Model Exam Lookup'}
+            className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
+              isSearchActive
+                ? 'dock-3d-active-pill rounded-full px-5 text-[#0b192c]'
+                : 'w-12 rounded-full text-slate-800 hover:bg-slate-100/70'
+            }`}
+          >
+            <Search
+              className="h-[22px] w-[22px]"
+              strokeWidth={isSearchActive ? 2.6 : 2.1}
+            />
+          </Link>
+
+          {/* Slot 5: Mudra Emblem Avatar with Live Dot (Matches Screenshot Slot 5) */}
           <button
             type="button"
             onClick={() => setDrawerOpen(true)}
-            className={`flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition active:scale-95 ${
-              isCategories || drawerOpen ? 'text-amber-400' : 'text-parchment-300'
+            aria-label="Open Mudra Quick Menu & Categories"
+            className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
+              drawerOpen
+                ? 'dock-3d-active-pill rounded-full px-3.5'
+                : 'w-12 rounded-full'
             }`}
           >
-            <FolderTree className="h-5 w-5" />
-            <span>Categories</span>
+            <div className="relative h-9 w-9 rounded-full bg-[#0b192c] p-0.5 ring-2 ring-slate-200 shadow-md overflow-visible">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/mudrapublications_logo.jpeg"
+                alt="Mudra Menu"
+                className="h-full w-full rounded-full object-cover"
+              />
+              <span
+                className={`absolute -bottom-0.5 -right-0.5 h-3 w-3 rounded-full ring-2 ring-white ${
+                  isSignedIn ? 'bg-emerald-500' : 'bg-[#ff4d4f]'
+                }`}
+              />
+            </div>
           </button>
-
-          <Link
-            href="/library/search"
-            className={`flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition active:scale-95 ${
-              isSearch ? 'text-amber-400' : 'text-parchment-300'
-            }`}
-          >
-            <Search className="h-5 w-5" />
-            <span>Search</span>
-          </Link>
-
-          <Link
-            href="/quiz"
-            className={`flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition active:scale-95 ${
-              isQuiz ? 'text-amber-400' : 'text-parchment-300'
-            }`}
-          >
-            <Trophy className="h-5 w-5" />
-            <span>Quiz</span>
-          </Link>
-
-          {userRole === 'admin' && (
-            <Link
-              href="/admin?tab=quizzes"
-              className={`flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition active:scale-95 ${
-                isAdmin ? 'text-amber-400' : 'text-parchment-300'
-              }`}
-            >
-              <Shield className="h-5 w-5" />
-              <span>Admin</span>
-            </Link>
-          )}
-        </div>
-      </nav>
+        </nav>
+      </div>
     </>
   );
 }

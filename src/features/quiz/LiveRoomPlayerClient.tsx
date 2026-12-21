@@ -32,22 +32,22 @@ import {
 
 const GAMIFIED_OPTION_TILES = [
   {
-    bg: 'from-rose-600 to-red-700 hover:from-rose-500 hover:to-red-600 border-rose-400/60 text-white shadow-rose-950/40',
+    bg: 'tile-3d-rose text-white',
     badge: 'bg-black/25 text-rose-100 border border-white/20',
     shape: '▲',
   },
   {
-    bg: 'from-blue-600 to-indigo-700 hover:from-blue-500 hover:to-indigo-600 border-blue-400/60 text-white shadow-indigo-950/40',
+    bg: 'tile-3d-blue text-white',
     badge: 'bg-black/25 text-blue-100 border border-white/20',
     shape: '◆',
   },
   {
-    bg: 'from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 border-amber-300/70 text-white shadow-orange-950/40',
+    bg: 'tile-3d-amber text-white',
     badge: 'bg-black/25 text-amber-100 border border-white/20',
     shape: '●',
   },
   {
-    bg: 'from-emerald-600 to-teal-700 hover:from-emerald-500 hover:to-teal-600 border-emerald-400/60 text-white shadow-emerald-950/40',
+    bg: 'tile-3d-emerald text-white',
     badge: 'bg-black/25 text-emerald-100 border border-white/20',
     shape: '■',
   },

@@ -25,7 +25,6 @@ import {
   Users,
   Loader2,
   Target,
-  Languages,
 } from 'lucide-react';
 import {
   isQuizSoundMuted,
@@ -80,6 +79,8 @@ interface GameModeConfig {
   key: GameModeKey;
   titleEn: string;
   titleMl: string;
+  shortTitleEn: string;
+  shortTitleMl: string;
   subtitleEn: string;
   subtitleMl: string;
   questionCount: number;
@@ -87,61 +88,69 @@ interface GameModeConfig {
   lives: number | null;
   speedMultiplier: number;
   badge: string;
-  accent: string;
+  tileClass: string;
 }
 
 const GAME_MODES: GameModeConfig[] = [
   {
     key: 'blitz',
     titleEn: 'Blitz Sprint',
-    titleMl: 'ബ്ലിറ്റ്സ് സ്പ്രിന്റ് (വേഗപ്പോരാട്ടം)',
-    subtitleEn: '10 Qs • 15s Timer • 2x Speed Bonus',
-    subtitleMl: '10 ചോദ്യങ്ങൾ • 15 സെക്കൻഡ് • 2x സ്പീഡ് ബോണസ്',
+    titleMl: 'ബ്ലിറ്റ്സ് സ്പ്രിന്റ്',
+    shortTitleEn: 'Blitz 15s',
+    shortTitleMl: 'ബ്ലിറ്റ്സ് 15s',
+    subtitleEn: '10 Qs • 15s • 2x Speed',
+    subtitleMl: '10 Qs • 15 സെ. • 2x സ്പീഡ്',
     questionCount: 10,
     secondsPerQ: 15,
     lives: null,
     speedMultiplier: 2,
-    badge: '⚡ 15s BLITZ',
-    accent: 'from-amber-500 to-orange-600 border-amber-300',
+    badge: '⚡ 15s',
+    tileClass: 'tile-3d-amber text-white',
   },
   {
     key: 'championship',
-    titleEn: 'Topic Championship',
-    titleMl: 'ടോപ്പിക് ചാമ്പ്യൻഷിപ്പ്',
-    subtitleEn: '20 Qs • 25s Timer • Classic Ranked',
-    subtitleMl: '20 ചോദ്യങ്ങൾ • 25 സെക്കൻഡ് • റാങ്ക്ഡ് മത്സരം',
+    titleEn: 'Topic Classic',
+    titleMl: 'ടോപ്പിക് ക്ലാസിക്',
+    shortTitleEn: 'Classic 20',
+    shortTitleMl: 'ക്ലാസിക് 20',
+    subtitleEn: '20 Qs • 25s • Ranked',
+    subtitleMl: '20 Qs • 25 സെ. • റാങ്ക്ഡ്',
     questionCount: 20,
     secondsPerQ: 25,
     lives: null,
     speedMultiplier: 1,
-    badge: '🏆 20 MCQs',
-    accent: 'from-emerald-600 to-teal-700 border-emerald-300',
+    badge: '🏆 20 Qs',
+    tileClass: 'tile-3d-emerald text-white',
   },
   {
     key: 'survival',
-    titleEn: '3-Heart Survival',
-    titleMl: 'സർവൈവൽ മോഡ് (3 ലൈഫ്)',
-    subtitleEn: 'Up to 40 Qs • 20s Timer • 3 Lives ❤️❤️❤️',
-    subtitleMl: '40 ചോദ്യങ്ങൾ വരെ • 20 സെക്കൻഡ് • 3 ലൈഫ് ❤️❤️❤️',
+    titleEn: '3-Life Survival',
+    titleMl: '3-ലൈഫ് സർവൈവൽ',
+    shortTitleEn: 'Survival ❤️',
+    shortTitleMl: 'സർവൈവൽ ❤️',
+    subtitleEn: '40 Qs • 20s • 3 Hearts',
+    subtitleMl: '40 Qs • 20 സെ. • 3 ലൈഫ്',
     questionCount: 40,
     secondsPerQ: 20,
     lives: 3,
     speedMultiplier: 1.5,
-    badge: '❤️ 3 LIVES',
-    accent: 'from-rose-600 to-pink-700 border-rose-300',
+    badge: '❤️ ×3',
+    tileClass: 'tile-3d-rose text-white',
   },
   {
     key: 'full_mock',
-    titleEn: 'Full Topic Mastery (50 Qs)',
-    titleMl: 'സമ്പൂർണ്ണ വിഷയ പരീക്ഷ (50 ചോദ്യങ്ങൾ)',
-    subtitleEn: '50 Qs • 30s Timer • Deep Topic Mastery',
-    subtitleMl: '50 ചോദ്യങ്ങൾ • 30 സെക്കൻഡ് • സമഗ്ര പരിശീലനം',
+    titleEn: 'Full Mastery 50',
+    titleMl: 'സമ്പൂർണ്ണ 50 Qs',
+    shortTitleEn: 'Mastery 50',
+    shortTitleMl: 'മാസ്റ്ററി 50',
+    subtitleEn: '50 Qs • 30s • Deep Sim',
+    subtitleMl: '50 Qs • 30 സെ. • സമഗ്രം',
     questionCount: 50,
     secondsPerQ: 30,
     lives: null,
     speedMultiplier: 1,
-    badge: '📜 50 MCQs',
-    accent: 'from-indigo-600 to-blue-800 border-indigo-300',
+    badge: '📜 50 Qs',
+    tileClass: 'tile-3d-blue text-white',
   },
 ];
 
@@ -159,8 +168,8 @@ const TOPIC_DOMAIN_GROUPS: Array<{
   },
   {
     key: 'registration',
-    labelEn: 'Registration Act, Books & Fees',
-    labelMl: 'രജിസ്ട്രേഷൻ നിയമം, ബുക്കുകൾ & ഫീസ്',
+    labelEn: 'Registration Act & Fees',
+    labelMl: 'രജിസ്ട്രേഷൻ & ഫീസ്',
     slugs: [
       'registration-act-principles',
       'registration-books-office-manual',
@@ -169,7 +178,7 @@ const TOPIC_DOMAIN_GROUPS: Array<{
   },
   {
     key: 'stamp',
-    labelEn: 'Kerala Stamp Act & Fair Value',
+    labelEn: 'Stamp Act & Fair Value',
     labelMl: 'മുദ്രപത്ര നിയമം & ന്യായവില',
     slugs: [
       'kerala-stamp-act-principles',
@@ -179,14 +188,14 @@ const TOPIC_DOMAIN_GROUPS: Array<{
   },
   {
     key: 'deeds_wills',
-    labelEn: 'Deeds, Conveyance, Wills & POA',
-    labelMl: 'ആധാരങ്ങൾ, വിൽപത്രം & മുക്ത്യാർ',
+    labelEn: 'Deeds, Wills & POA',
+    labelMl: 'ആധാരങ്ങൾ & വിൽപത്രം',
     slugs: ['deeds-and-stamp-duty-schedule', 'wills-poa-and-adoption'],
   },
   {
     key: 'special_acts',
-    labelEn: 'Chitty, Marriage, Societies, Scribes & Limitation',
-    labelMl: 'ചിട്ടി, വിവാഹം, സൊസൈറ്റി, ആധാരമെഴുത്ത് & ലിമിറ്റേഷൻ',
+    labelEn: 'Chitty, Marriage & Scribes',
+    labelMl: 'ചിട്ടി, വിവാഹം & ആധാരമെഴുത്ത്',
     slugs: [
       'chitty-and-kuri-laws',
       'marriage-registration-laws',
@@ -212,42 +221,15 @@ const OFFICER_RANKS = [
   { minXp: 15000, titleEn: 'Sub-Registrar', titleMl: 'സബ് രജിസ്ട്രാർ', tier: 4 },
   { minXp: 30000, titleEn: 'District Registrar', titleMl: 'ജില്ലാ രജിസ്ട്രാർ', tier: 5 },
   { minXp: 60000, titleEn: 'Deputy Inspector General', titleMl: 'ഡെപ്യൂട്ടി ഐ.ജി.ആർ', tier: 6 },
-  { minXp: 100000, titleEn: 'Inspector General of Registration (IGR)', titleMl: 'രജിസ്ട്രേഷൻ ഇൻസ്പെക്ടർ ജനറൽ', tier: 7 },
+  { minXp: 100000, titleEn: 'Inspector General (IGR)', titleMl: 'രജിസ്ട്രേഷൻ ഐ.ജി', tier: 7 },
 ];
 
 const ARCADE_OPTION_TILES = [
-  {
-    idle: 'from-rose-600 to-red-700 hover:from-rose-500 hover:to-red-600 border-rose-400/70 text-white shadow-lg shadow-rose-950/20',
-    shape: '▲',
-  },
-  {
-    idle: 'from-blue-600 to-indigo-700 hover:from-blue-500 hover:to-indigo-600 border-blue-400/70 text-white shadow-lg shadow-indigo-950/20',
-    shape: '◆',
-  },
-  {
-    idle: 'from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 border-amber-300/80 text-white shadow-lg shadow-orange-950/20',
-    shape: '●',
-  },
-  {
-    idle: 'from-emerald-600 to-teal-700 hover:from-emerald-500 hover:to-teal-600 border-emerald-400/70 text-white shadow-lg shadow-emerald-950/20',
-    shape: '■',
-  },
+  { cls: 'tile-3d-rose text-white', shape: '▲' },
+  { cls: 'tile-3d-blue text-white', shape: '◆' },
+  { cls: 'tile-3d-amber text-white', shape: '●' },
+  { cls: 'tile-3d-emerald text-white', shape: '■' },
 ];
-
-const TOPIC_COLOR_BADGES: Record<string, string> = {
-  amber: 'from-amber-500/20 to-orange-500/10 border-amber-400/40 text-amber-300',
-  rose: 'from-rose-500/20 to-pink-500/10 border-rose-400/40 text-rose-300',
-  indigo: 'from-indigo-500/20 to-blue-500/10 border-indigo-400/40 text-indigo-300',
-  emerald: 'from-emerald-500/20 to-teal-500/10 border-emerald-400/40 text-emerald-300',
-  purple: 'from-purple-500/20 to-fuchsia-500/10 border-purple-400/40 text-purple-300',
-  cyan: 'from-cyan-500/20 to-sky-500/10 border-cyan-400/40 text-cyan-300',
-  orange: 'from-orange-500/20 to-amber-500/10 border-orange-400/40 text-orange-300',
-  teal: 'from-teal-500/20 to-emerald-500/10 border-teal-400/40 text-teal-300',
-  blue: 'from-blue-500/20 to-cyan-500/10 border-blue-400/40 text-blue-300',
-  yellow: 'from-yellow-500/20 to-amber-500/10 border-yellow-400/40 text-yellow-300',
-  sky: 'from-sky-500/20 to-indigo-500/10 border-sky-400/40 text-sky-300',
-  violet: 'from-violet-500/20 to-purple-500/10 border-violet-400/40 text-violet-300',
-};
 
 interface AnswerRecord {
   question: ArenaQuestion;
@@ -274,7 +256,10 @@ const DEFAULT_PROFILE: SavedProfile = {
   topicBestScores: {},
 };
 
-function LanguageToggleBar({
+/**
+ * Compact 3D Segmented Language Switcher (`മ+EN` | `മല` | `EN` on mobile, full labels on desktop)
+ */
+function LanguageToggle3D({
   lang,
   onChange,
   dark = true,
@@ -283,21 +268,18 @@ function LanguageToggleBar({
   onChange: (next: LangMode) => void;
   dark?: boolean;
 }) {
-  const options: Array<{ id: LangMode; label: string }> = [
-    { id: 'both', label: 'മലയാളം + EN' },
-    { id: 'ml', label: 'മലയാളം' },
-    { id: 'en', label: 'English' },
+  const options: Array<{ id: LangMode; short: string; full: string }> = [
+    { id: 'both', short: 'മ+EN', full: 'മലയാളം + EN' },
+    { id: 'ml', short: 'മലയാളം', full: 'മലയാളം' },
+    { id: 'en', short: 'EN', full: 'English' },
   ];
 
   return (
     <div
-      className={`inline-flex items-center gap-1 rounded-2xl p-1 border text-xs ${
-        dark
-          ? 'bg-black/30 border-white/15 text-white'
-          : 'bg-parchment-100 border-mudra-200 text-mudra-900'
+      className={`inline-flex items-center gap-1 rounded-full p-1 text-[11px] sm:text-xs ${
+        dark ? 'seg-3d-dark text-white' : 'seg-3d-light text-mudra-900'
       }`}
     >
-      <Languages className="h-3.5 w-3.5 ml-2 mr-0.5 text-amber-400 shrink-0" />
       {options.map((opt) => {
         const active = lang === opt.id;
         return (
@@ -305,15 +287,16 @@ function LanguageToggleBar({
             key={opt.id}
             type="button"
             onClick={() => onChange(opt.id)}
-            className={`rounded-xl px-2.5 py-1 font-black transition ${
+            className={`rounded-full px-2.5 sm:px-3 py-1 font-black transition ${
               active
-                ? 'bg-amber-400 text-[#0b192c] shadow-xs'
+                ? 'btn-3d-amber !shadow-[0_2px_0_0_#b46900]'
                 : dark
                 ? 'text-parchment-200 hover:bg-white/10'
-                : 'text-mudra-700 hover:bg-white'
+                : 'text-mudra-700 hover:bg-white/60'
             }`}
           >
-            {opt.label}
+            <span className="sm:hidden">{opt.short}</span>
+            <span className="hidden sm:inline">{opt.full}</span>
           </button>
         );
       })}
@@ -328,7 +311,6 @@ export default function GamifiedTopicTimedArenaPage() {
   const [searchFilter, setSearchFilter] = useState('');
   const [muted, setMuted] = useState(false);
 
-  // Catalog metadata loaded from /api/quiz/mudra-bank
   const [loadingMeta, setLoadingMeta] = useState(true);
   const [bankSummary, setBankSummary] = useState<{
     totalRawPdfs: number;
@@ -337,8 +319,6 @@ export default function GamifiedTopicTimedArenaPage() {
     highYieldRepeatQuestions: number;
   } | null>(null);
   const [topics, setTopics] = useState<TopicMeta[]>([]);
-
-  // Persistent Career Profile
   const [profile, setProfile] = useState<SavedProfile>(DEFAULT_PROFILE);
 
   // Active Game State
@@ -366,7 +346,7 @@ export default function GamifiedTopicTimedArenaPage() {
     doubled: boolean;
   } | null>(null);
 
-  // Power-ups per match
+  // Tactical 3D Power-ups per match
   const [power5050Left, setPower5050Left] = useState(2);
   const [powerFreezeLeft, setPowerFreezeLeft] = useState(2);
   const [powerDoubleLeft, setPowerDoubleLeft] = useState(1);
@@ -375,6 +355,7 @@ export default function GamifiedTopicTimedArenaPage() {
   const [timeFrozenThisQ, setTimeFrozenThisQ] = useState(false);
 
   const qStartTimestampRef = useRef<number>(Date.now());
+  const revealCardRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     setMuted(isQuizSoundMuted());
@@ -389,7 +370,7 @@ export default function GamifiedTopicTimedArenaPage() {
           setProfile({ ...DEFAULT_PROFILE, ...JSON.parse(raw) });
         }
       } catch {
-        // ignore storage parse error
+        // ignore storage error
       }
     }
   }, []);
@@ -412,7 +393,7 @@ export default function GamifiedTopicTimedArenaPage() {
         try {
           window.localStorage.setItem('mudra_psc_arena_profile_v1', JSON.stringify(next));
         } catch {
-          // ignore quota error
+          // ignore
         }
       }
       return next;
@@ -466,6 +447,9 @@ export default function GamifiedTopicTimedArenaPage() {
       setTimeFrozenThisQ(false);
       setRevealedChoice(null);
       qStartTimestampRef.current = Date.now();
+      if (typeof window !== 'undefined') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
     },
     []
   );
@@ -554,6 +538,9 @@ export default function GamifiedTopicTimedArenaPage() {
       });
 
       setScreen('summary');
+      if (typeof window !== 'undefined') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
     },
     [activeTrackKey, saveProfile]
   );
@@ -627,6 +614,10 @@ export default function GamifiedTopicTimedArenaPage() {
           streakAtAnswer: nextStreak,
         },
       ]);
+
+      setTimeout(() => {
+        revealCardRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 80);
     },
     [
       doubleActiveThisQ,
@@ -667,7 +658,7 @@ export default function GamifiedTopicTimedArenaPage() {
     screen,
   ]);
 
-  // Active Question Countdown Timer
+  // Countdown Timer
   useEffect(() => {
     if (screen !== 'playing' || revealedChoice || timeFrozenThisQ) return;
     const timer = setInterval(() => {
@@ -683,7 +674,7 @@ export default function GamifiedTopicTimedArenaPage() {
     return () => clearInterval(timer);
   }, [screen, revealedChoice, timeFrozenThisQ, handleSelectAnswer]);
 
-  // Keyboard shortcuts: 1-4 / A-D to answer, Enter / Space / ArrowRight to advance
+  // Keyboard shortcuts on desktop
   useEffect(() => {
     if (screen !== 'playing') return;
     const onKey = (e: KeyboardEvent) => {
@@ -721,7 +712,6 @@ export default function GamifiedTopicTimedArenaPage() {
     screen,
   ]);
 
-  // Power-Up Handlers
   function activate5050() {
     if (revealedChoice || power5050Left <= 0 || eliminatedOptionIds.length > 0) return;
     const currentQ = questions[qIndex];
@@ -775,223 +765,152 @@ export default function GamifiedTopicTimedArenaPage() {
     maxSecForCurrentQ > 0 ? Math.max(0, Math.min(100, (remainingSec / maxSecForCurrentQ) * 100)) : 0;
 
   return (
-    <div className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-6">
+    <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 py-3.5 sm:py-8 space-y-4 sm:space-y-6">
       {/* ===================================================================== */}
-      {/* SCREEN 1: BILINGUAL TOPIC-CLASSIFIED GAMIFIED QUIZ HUB                */}
+      {/* SCREEN 1: MOBILE-FIRST 3D TOPIC LAUNCHPAD HUB                         */}
       {/* ===================================================================== */}
       {screen === 'hub' && (
         <>
-          {/* Top Arcade Hero + Malayalam/English Toggle + Officer Career XP Card */}
-          <div className="rounded-3xl bg-gradient-to-br from-[#07111f] via-[#102341] to-[#1a1333] p-6 sm:p-9 text-white shadow-2xl border border-amber-400/30 relative overflow-hidden">
-            <div className="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b border-white/10">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-3.5 py-1 text-xs font-black text-[#0b192c] shadow">
-                  <Zap className="h-3.5 w-3.5 fill-current" />
-                  <span>GAMIFIED TOPIC TIMED QUIZ</span>
+          {/* Compact 3D Mobile Hero + Officer XP Bar */}
+          <div className="rounded-[28px] bg-gradient-to-br from-[#07111f] via-[#102341] to-[#1a1333] p-4 sm:p-8 text-white shadow-2xl border border-amber-400/30 space-y-3.5 sm:space-y-5">
+            {/* Row 1: Badge + 3D Language Switcher + Sound */}
+            <div className="flex items-center justify-between gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/15 border border-amber-400/40 px-2.5 sm:px-3.5 py-1 text-[11px] sm:text-xs font-black text-amber-300">
+                <Zap className="h-3.5 w-3.5 fill-current text-amber-400" />
+                <span>
+                  {bankSummary?.totalUniqueQuestions?.toLocaleString() || '2,526'} MCQs • 13 Topics
                 </span>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/20 px-3 py-1 text-xs font-bold text-amber-200">
-                  <span>
-                    {bankSummary?.totalUniqueQuestions?.toLocaleString() || '2,526'} MCQs • 13 Legal Topics • മലയാളം &amp; English
-                  </span>
-                </span>
-              </div>
+              </span>
 
-              {/* Global Malayalam / English / Bilingual Toggle */}
-              <LanguageToggleBar lang={lang} onChange={handleChangeLang} dark />
+              <div className="flex items-center gap-1.5">
+                <LanguageToggle3D lang={lang} onChange={handleChangeLang} dark />
+                <button
+                  type="button"
+                  onClick={() => {
+                    const next = !muted;
+                    setMuted(next);
+                    setQuizSoundMuted(next);
+                  }}
+                  className="rounded-full bg-white/10 border border-white/15 p-2 text-amber-300 active:scale-90 transition"
+                  aria-label="Toggle Sound"
+                >
+                  {muted ? <VolumeX className="h-3.5 w-3.5" /> : <Volume2 className="h-3.5 w-3.5" />}
+                </button>
+              </div>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
-              <div className="lg:col-span-7 space-y-4">
+            {/* Row 2: Title & High-Yield 3D Action */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 items-center">
+              <div className="lg:col-span-7 space-y-2">
                 {(lang === 'both' || lang === 'ml') && (
-                  <h1 className="font-serif text-2xl sm:text-4xl font-bold leading-tight text-white">
-                    മുദ്ര വിഷയാധിഷ്ഠിത ടൈംഡ് ക്വിസ് അരീന
+                  <h1 className="font-serif text-xl sm:text-3xl font-bold leading-snug text-white">
+                    മുദ്ര വിഷയാധിഷ്ഠിത ടൈംഡ് ക്വിസ്
                   </h1>
                 )}
                 {(lang === 'both' || lang === 'en') && (
                   <h2
-                    className={`font-serif font-bold leading-tight ${
+                    className={`font-serif font-bold leading-snug ${
                       lang === 'en'
-                        ? 'text-2xl sm:text-4xl text-white'
-                        : 'text-lg sm:text-2xl text-amber-300'
+                        ? 'text-xl sm:text-3xl text-white'
+                        : 'text-sm sm:text-xl text-amber-300'
                     }`}
                   >
-                    Mudra Topic-Wise Timed Quiz Championship
+                    Mudra Topic-Wise Timed Quiz Arena
                   </h2>
                 )}
 
-                {lang !== 'en' && (
-                  <p className="text-xs sm:text-sm text-parchment-200 leading-relaxed max-w-2xl">
-                    രജിസ്ട്രേഷൻ നിയമം, മുദ്രപത്ര നിയമം, ന്യായവില (28A), ആധാരങ്ങളും മുദ്രവില പട്ടികയും,
-                    വിൽപത്രം, മുക്ത്യാർ, ചിട്ടി നിയമം, വിവാഹ രജിസ്ട്രേഷൻ, സൊസൈറ്റി നിയമം,
-                    ആധാരമെഴുത്ത് ചട്ടങ്ങൾ, ലിമിറ്റേഷൻ ആക്ട് എന്നിങ്ങനെ <strong>13 വിഷയങ്ങളിലായി</strong>{' '}
-                    ക്രമീകരിച്ച <strong>2,526 ചോദ്യങ്ങൾ</strong> മലയാളത്തിലും ഇംഗ്ലീഷിലും കളിച്ചു പഠിക്കാം!
-                  </p>
-                )}
-                {lang !== 'ml' && (
-                  <p className="text-xs sm:text-sm text-parchment-200 leading-relaxed max-w-2xl">
-                    All <strong>2,526 verified questions</strong> from the 45 Mudra Quiz PDFs are
-                    classified purely by <strong>13 Legal Topics</strong> with instant{' '}
-                    <strong>Malayalam &amp; English</strong> switching, countdown timers, tactical
-                    power-ups (<strong>50:50</strong>, <strong>+15s Freeze</strong>,{' '}
-                    <strong>2x Score</strong>), and streak multipliers.
-                  </p>
-                )}
+                <p className="text-xs text-parchment-200 leading-relaxed hidden sm:block max-w-2xl">
+                  {lang === 'ml'
+                    ? '13 നിയമ വിഷയങ്ങളിലായി തരംതിരിച്ച 2,526 ചോദ്യങ്ങൾ മലയാളത്തിലും ഇംഗ്ലീഷിലും 3D പവർ-അപ്പുകളോടെ കളിച്ചു പഠിക്കാം.'
+                    : 'Master 2,526 questions classified across 13 legal topics in Malayalam & English with 3D controls, countdown timers, and tactical power-ups.'}
+                </p>
 
-                <div className="pt-1 flex flex-wrap items-center gap-3">
+                <div className="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
                   <button
                     type="button"
                     disabled={startingGame}
                     onClick={() =>
                       launchArenaGame({
                         trackKey: 'high-yield-repeats',
-                        titleEn: 'All Topics — Most-Repeated High-Yield Questions',
-                        titleMl: 'എല്ലാ വിഷയങ്ങളും — ആവർത്തിച്ച് ചോദിച്ച പ്രധാന ചോദ്യങ്ങൾ',
+                        titleEn: 'Most-Repeated High-Yield Questions',
+                        titleMl: 'ആവർത്തിച്ച് ചോദിച്ച പ്രധാന ചോദ്യങ്ങൾ',
                         query: { highYield: '1' },
                       })
                     }
-                    className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-orange-400 px-5 py-3 text-xs sm:text-sm font-black text-[#0b192c] shadow-xl hover:scale-[1.02] transition active:scale-95"
+                    className="btn-3d-amber rounded-2xl px-4 py-3 text-xs sm:text-sm font-black inline-flex items-center justify-center gap-2"
                   >
-                    <Flame className="h-4 w-4 fill-current text-orange-700" />
+                    <Flame className="h-4 w-4 fill-current text-orange-800 shrink-0" />
                     <span>
                       {lang === 'ml'
-                        ? `ആവർത്തിച്ച പ്രധാന ചോദ്യങ്ങൾ കളിക്കാം (${bankSummary?.highYieldRepeatQuestions || 280} Qs)`
-                        : `Play Most-Repeated Questions Across Topics (${bankSummary?.highYieldRepeatQuestions || 280} Qs)`}
+                        ? `ആവർത്തിച്ച പ്രധാന ചോദ്യങ്ങൾ (${bankSummary?.highYieldRepeatQuestions || 280} Qs)`
+                        : `Play Most-Repeated Questions (${bankSummary?.highYieldRepeatQuestions || 280} Qs)`}
                     </span>
-                    <ArrowRight className="h-4 w-4" />
+                    <ArrowRight className="h-4 w-4 shrink-0" />
                   </button>
 
                   <Link
                     href="/quiz"
-                    className="inline-flex items-center gap-2 rounded-2xl bg-white/10 border border-white/20 px-4 py-3 text-xs font-bold text-white hover:bg-white/20 transition"
+                    className="hidden sm:inline-flex items-center justify-center gap-2 rounded-2xl bg-white/10 border border-white/20 px-4 py-3 text-xs font-bold text-white hover:bg-white/20"
                   >
                     <Users className="h-4 w-4 text-amber-300" />
-                    <span>
-                      {lang === 'ml'
-                        ? 'മൾട്ടിപ്ലെയർ ലൈവ് റൂമുകൾ (REGACT / STAMPS / CHITTY)'
-                        : 'Multiplayer Topic Live Rooms (REGACT / STAMPS / CHITTY)'}
-                    </span>
+                    <span>Live Rooms (REGACT / CHITTY)</span>
                   </Link>
                 </div>
               </div>
 
-              {/* Officer Career Rank & Stats Card */}
+              {/* Compact Mobile / Full Desktop Officer Career XP Card */}
               <div className="lg:col-span-5">
-                <div className="rounded-3xl bg-white/10 backdrop-blur-md border border-amber-400/35 p-5 sm:p-6 space-y-4">
-                  <div className="flex items-center justify-between gap-3">
-                    <div className="flex items-center gap-3">
-                      <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-amber-300 to-orange-500 text-[#0b192c] shadow-lg">
-                        <Crown className="h-6 w-6" />
+                <div className="rounded-2xl bg-black/30 border border-white/15 p-3 sm:p-5 space-y-2.5">
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2.5 min-w-0">
+                      <div className="flex h-9 w-9 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-b from-amber-300 to-orange-500 text-[#0b192c] shadow-md">
+                        <Crown className="h-5 w-5" />
                       </div>
-                      <div>
-                        <div className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
-                          Tier {currentRank.current.tier} Rank
+                      <div className="min-w-0">
+                        <div className="text-[10px] font-bold uppercase tracking-wider text-amber-300">
+                          Tier {currentRank.current.tier} • {profile.xp.toLocaleString()} XP
                         </div>
-                        <div className="font-serif text-lg font-bold text-white">
+                        <div className="font-serif text-sm sm:text-base font-bold text-white truncate">
                           {lang === 'ml'
                             ? currentRank.current.titleMl
                             : currentRank.current.titleEn}
                         </div>
-                        {lang === 'both' && (
-                          <div className="text-xs text-parchment-200">
-                            {currentRank.current.titleMl}
-                          </div>
-                        )}
                       </div>
                     </div>
 
-                    <button
-                      type="button"
-                      onClick={() => {
-                        const next = !muted;
-                        setMuted(next);
-                        setQuizSoundMuted(next);
-                      }}
-                      className="rounded-xl bg-white/10 border border-white/15 p-2.5 text-amber-300 hover:bg-white/20"
-                      title={muted ? 'Unmute Sound Effects' : 'Mute Sound Effects'}
-                    >
-                      {muted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
-                    </button>
-                  </div>
-
-                  {/* XP Bar */}
-                  <div className="space-y-1.5">
-                    <div className="flex items-center justify-between text-xs font-mono">
-                      <span className="font-bold text-amber-300">
-                        {profile.xp.toLocaleString()} XP
+                    <div className="flex items-center gap-2 text-xs font-mono shrink-0">
+                      <span className="rounded-xl bg-white/10 px-2.5 py-1 font-black text-emerald-300">
+                        ✓ {profile.totalCorrect}
                       </span>
-                      <span className="text-parchment-300">
-                        {currentRank.next
-                          ? `Next: ${
-                              lang === 'ml'
-                                ? currentRank.next.titleMl
-                                : currentRank.next.titleEn
-                            } (${currentRank.next.minXp.toLocaleString()} XP)`
-                          : 'Max IGR Rank!'}
-                      </span>
-                    </div>
-                    <div className="h-2.5 w-full rounded-full bg-black/40 overflow-hidden p-0.5">
-                      <div
-                        className="h-full rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-emerald-400 transition-all duration-500"
-                        style={{ width: `${currentRank.progressPct}%` }}
-                      />
-                    </div>
-                  </div>
-
-                  {/* Career Mini Stats */}
-                  <div className="grid grid-cols-3 gap-2.5 pt-1 text-center">
-                    <div className="rounded-2xl bg-black/25 border border-white/10 p-2.5">
-                      <div className="font-mono text-base font-black text-white">
-                        {profile.gamesPlayed}
-                      </div>
-                      <div className="text-[10px] uppercase tracking-wider text-parchment-300">
-                        {lang === 'ml' ? 'മത്സരങ്ങൾ' : 'Runs Played'}
-                      </div>
-                    </div>
-                    <div className="rounded-2xl bg-black/25 border border-white/10 p-2.5">
-                      <div className="font-mono text-base font-black text-emerald-300">
-                        {profile.totalCorrect}
-                      </div>
-                      <div className="text-[10px] uppercase tracking-wider text-parchment-300">
-                        {lang === 'ml' ? 'ശരിയുത്തരങ്ങൾ' : 'MCQs Solved'}
-                      </div>
-                    </div>
-                    <div className="rounded-2xl bg-black/25 border border-white/10 p-2.5">
-                      <div className="font-mono text-base font-black text-orange-300">
+                      <span className="rounded-xl bg-white/10 px-2.5 py-1 font-black text-orange-300">
                         {profile.bestStreak}🔥
-                      </div>
-                      <div className="text-[10px] uppercase tracking-wider text-parchment-300">
-                        {lang === 'ml' ? 'മികച്ച സ്ട്രീക്ക്' : 'Best Streak'}
-                      </div>
+                      </span>
                     </div>
+                  </div>
+
+                  <div className="h-2 w-full rounded-full bg-white/10 overflow-hidden">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-amber-400 via-yellow-300 to-emerald-400 transition-all duration-500"
+                      style={{ width: `${currentRank.progressPct}%` }}
+                    />
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* STEP 1: CHOOSE TIMED GAME MODE */}
-          <div className="rounded-3xl border border-mudra-200 bg-white p-5 sm:p-6 shadow-xs space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <h2 className="font-serif text-lg sm:text-xl font-bold text-mudra-950">
-                  {lang === 'ml'
-                    ? '1. ടൈംഡ് ഗെയിം മോഡ് തിരഞ്ഞെടുക്കുക'
-                    : lang === 'en'
-                    ? '1. Choose Your Timed Game Mode'
-                    : '1. Choose Timed Game Mode (ടൈംഡ് ഗെയിം മോഡ് തിരഞ്ഞെടുക്കുക)'}
-                </h2>
-                <p className="text-xs text-mudra-600">
-                  {lang === 'ml'
-                    ? 'എല്ലാ മോഡുകളിലും 50:50, +15s Time Freeze, 2x Double Score പവർ-അപ്പുകൾ ലഭ്യമാണ്!'
-                    : 'Every mode includes 50:50, +15s Time Freeze, and 2x Double Score tactical power-ups!'}
-                </p>
-              </div>
-              <span className="rounded-xl bg-amber-100 border border-amber-300 px-3 py-1 text-xs font-black text-mudra-950">
-                {lang === 'ml' ? modeConfig.titleMl : modeConfig.titleEn} ({modeConfig.secondsPerQ}s / Q)
+          {/* COMPACT 2x2 3D TIMED GAME MODE SELECTOR (Fits right above the fold on phones!) */}
+          <div className="space-y-2">
+            <div className="flex items-center justify-between px-1">
+              <span className="text-xs sm:text-sm font-black uppercase tracking-wider text-mudra-800">
+                {lang === 'ml' ? '1. ടൈംഡ് മോഡ് തിരഞ്ഞെടുക്കുക' : '1. Tap a 3D Timed Mode'}
+              </span>
+              <span className="text-[11px] font-bold text-mudra-600">
+                50:50 • Freeze • 2x Pts
               </span>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5">
               {GAME_MODES.map((m) => {
                 const isSelected = m.key === selectedMode;
                 return (
@@ -1002,15 +921,15 @@ export default function GamifiedTopicTimedArenaPage() {
                       setSelectedMode(m.key);
                       playQuizSound('select');
                     }}
-                    className={`text-left rounded-2xl p-4 transition border-2 ${
+                    className={`text-left rounded-2xl p-3 sm:p-4 transition ${
                       isSelected
-                        ? `bg-gradient-to-br ${m.accent} text-white shadow-lg scale-[1.01]`
-                        : 'border-mudra-200 bg-parchment-50/70 text-mudra-950 hover:border-mudra-400 hover:bg-white'
+                        ? `${m.tileClass} ring-2 ring-offset-2 ring-[#0b192c]`
+                        : 'btn-3d-white text-mudra-950'
                     }`}
                   >
-                    <div className="flex items-center justify-between mb-1.5">
+                    <div className="flex items-center justify-between gap-1 mb-1">
                       <span
-                        className={`rounded-lg px-2 py-0.5 font-mono text-[10px] font-black uppercase ${
+                        className={`rounded-lg px-2 py-0.5 font-mono text-[10px] font-black ${
                           isSelected
                             ? 'bg-black/25 text-white'
                             : 'bg-[#0b192c] text-amber-300'
@@ -1018,25 +937,14 @@ export default function GamifiedTopicTimedArenaPage() {
                       >
                         {m.badge}
                       </span>
-                      {isSelected && <CheckCircle2 className="h-4 w-4 text-white" />}
+                      {isSelected && <CheckCircle2 className="h-4 w-4 text-white shrink-0" />}
                     </div>
-                    {lang !== 'ml' && (
-                      <div className="font-serif text-base font-bold">{m.titleEn}</div>
-                    )}
-                    {lang !== 'en' && (
-                      <div
-                        className={`${
-                          lang === 'ml'
-                            ? 'font-serif text-base font-bold'
-                            : 'text-[11px] font-medium'
-                        } ${isSelected ? 'text-white/95' : 'text-mudra-800'}`}
-                      >
-                        {m.titleMl}
-                      </div>
-                    )}
+                    <div className="font-serif text-xs sm:text-base font-bold leading-tight truncate">
+                      {lang === 'ml' ? m.titleMl : m.titleEn}
+                    </div>
                     <div
-                      className={`mt-2 text-xs font-bold ${
-                        isSelected ? 'text-amber-100' : 'text-mudra-700'
+                      className={`mt-1 text-[10px] sm:text-xs font-bold truncate ${
+                        isSelected ? 'text-white/90' : 'text-mudra-600'
                       }`}
                     >
                       {lang === 'ml' ? m.subtitleMl : m.subtitleEn}
@@ -1047,23 +955,14 @@ export default function GamifiedTopicTimedArenaPage() {
             </div>
           </div>
 
-          {/* STEP 2: SELECT A LEGAL TOPIC (13 PURE CONTENT TOPICS) */}
-          <div className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div>
-                <h2 className="font-serif text-xl sm:text-2xl font-bold text-mudra-950">
-                  {lang === 'ml'
-                    ? '2. വിഷയം തിരഞ്ഞെടുത്ത് ക്വിസ് ആരംഭിക്കുക (13 വിഷയങ്ങൾ)'
-                    : lang === 'en'
-                    ? '2. Choose a Legal Topic to Start Timed Quiz (13 Topics)'
-                    : '2. Choose a Legal Topic (വിഷയം തിരഞ്ഞെടുത്ത് ക്വിസ് ആരംഭിക്കുക)'}
-                </h2>
-                <p className="text-xs text-mudra-700">
-                  {lang === 'ml'
-                    ? 'ഓരോ വിഷയത്തിലും ഉള്ളടക്കമനുസരിച്ച് തരംതിരിച്ച മലയാളം-ഇംഗ്ലീഷ് ചോദ്യങ്ങൾ.'
-                    : 'Classified strictly by legal content & procedure — switch freely between Malayalam and English at any point.'}
-                </p>
-              </div>
+          {/* STEP 2: HORIZONTAL SWIPEABLE 3D TOPIC CHIPS + SEARCH + 13 3D TOPIC CARDS */}
+          <div className="space-y-3.5">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+              <h2 className="font-serif text-base sm:text-2xl font-bold text-mudra-950 px-1">
+                {lang === 'ml'
+                  ? '2. വിഷയം തിരഞ്ഞെടുക്കുക (13 വിഷയങ്ങൾ)'
+                  : '2. Select a Legal Topic (13 Topics)'}
+              </h2>
 
               <div className="relative w-full sm:w-72">
                 <Search className="h-4 w-4 text-mudra-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -1072,45 +971,44 @@ export default function GamifiedTopicTimedArenaPage() {
                   value={searchFilter}
                   onChange={(e) => setSearchFilter(e.target.value)}
                   placeholder={
-                    lang === 'ml' ? 'വിഷയം തിരയുക (ഉദാ: ചിട്ടി, ഭാഗപത്രം)…' : 'Search topics (e.g. Chitty, Partition, EC)…'
+                    lang === 'ml'
+                      ? 'വിഷയം തിരയുക (ചിട്ടി, ഭാഗപത്രം, EC)…'
+                      : 'Search topic (Chitty, Partition, EC)…'
                   }
-                  className="w-full rounded-2xl border border-mudra-300 bg-white pl-9 pr-3.5 py-2.5 text-xs font-semibold text-mudra-950 focus:border-[#0b192c] focus:outline-none"
+                  className="w-full rounded-2xl border border-mudra-300 bg-white pl-9 pr-3.5 py-2.5 text-xs font-semibold text-mudra-950 shadow-inner focus:border-[#0b192c] focus:outline-none"
                 />
               </div>
             </div>
 
-            {/* Topic Domain Filter Pills */}
-            <div className="flex flex-wrap items-center gap-2">
+            {/* Smooth Horizontal Swipeable 3D Pill Strip (Zero ugly multi-row wrapping on phones!) */}
+            <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1.5 -mx-1 px-1">
               {TOPIC_DOMAIN_GROUPS.map((grp) => {
                 const active = selectedDomainGroup === grp.key;
                 return (
                   <button
                     key={grp.key}
                     type="button"
-                    onClick={() => setSelectedDomainGroup(grp.key)}
-                    className={`rounded-2xl px-4 py-2 text-xs font-black transition ${
-                      active
-                        ? 'bg-[#0b192c] text-amber-300 shadow-md border border-amber-400/50'
-                        : 'bg-white border border-mudra-200 text-mudra-800 hover:border-mudra-400'
+                    onClick={() => {
+                      setSelectedDomainGroup(grp.key);
+                      playQuizSound('select');
+                    }}
+                    className={`shrink-0 rounded-full px-4 py-2 text-xs font-black transition ${
+                      active ? 'btn-3d-dark' : 'btn-3d-white'
                     }`}
                   >
-                    {lang === 'ml'
-                      ? grp.labelMl
-                      : lang === 'en'
-                      ? grp.labelEn
-                      : `${grp.labelMl} • ${grp.labelEn}`}
+                    {lang === 'ml' ? grp.labelMl : grp.labelEn}
                   </button>
                 );
               })}
             </div>
 
             {loadingMeta ? (
-              <div className="rounded-3xl border border-mudra-200 bg-white p-12 text-center text-sm text-mudra-700">
+              <div className="card-3d rounded-3xl p-10 text-center text-sm text-mudra-700">
                 <Loader2 className="h-6 w-6 animate-spin mx-auto mb-2" />
-                Loading 13 Legal Topics (Malayalam &amp; English)…
+                Loading 13 Bilingual Topics…
               </div>
             ) : (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
                 {filteredTopics.map((t, idx) => {
                   const stats = profile.topicBestScores[t.slug];
                   const masteryPct = stats
@@ -1119,26 +1017,22 @@ export default function GamifiedTopicTimedArenaPage() {
                         Math.round((stats.masteredCount / Math.max(1, t.questionCount)) * 100)
                       )
                     : 0;
-                  const badgeTone =
-                    TOPIC_COLOR_BADGES[t.color] || TOPIC_COLOR_BADGES.amber;
                   const liveRoomCode = TOPIC_LIVE_ROOM_MAP[t.slug];
 
                   return (
                     <div
                       key={t.slug}
-                      className="group flex flex-col justify-between rounded-3xl border border-mudra-200 bg-white p-5 shadow-xs hover:border-[#0b192c] hover:shadow-xl transition"
+                      className="card-3d rounded-3xl p-4 sm:p-5 flex flex-col justify-between gap-3.5"
                     >
                       <div>
-                        <div className="flex items-center justify-between gap-2 mb-3">
-                          <span
-                            className={`inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r ${badgeTone} bg-[#0b192c] px-3 py-1 text-[11px] font-black`}
-                          >
-                            <Layers className="h-3 w-3" />
+                        <div className="flex items-center justify-between gap-2 mb-2.5">
+                          <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 border border-amber-300 px-2.5 py-0.5 text-[11px] font-black text-mudra-950">
+                            <Layers className="h-3 w-3 text-amber-700" />
                             <span>
-                              {lang === 'ml' ? `വിഷയം #${idx + 1}` : `Topic #${idx + 1}`}
+                              {lang === 'ml' ? `വിഷയം ${idx + 1}` : `Topic ${idx + 1}`}
                             </span>
                           </span>
-                          <span className="rounded-xl bg-[#0b192c] px-2.5 py-1 font-mono text-xs font-bold text-amber-300">
+                          <span className="rounded-full bg-[#0b192c] px-2.5 py-0.5 font-mono text-[11px] font-bold text-amber-300">
                             {t.questionCount} {lang === 'ml' ? 'ചോദ്യങ്ങൾ' : 'MCQs'}
                           </span>
                         </div>
@@ -1160,33 +1054,24 @@ export default function GamifiedTopicTimedArenaPage() {
                           </p>
                         )}
 
-                        {lang !== 'en' && (
-                          <p className="text-xs text-mudra-700 mt-2.5 leading-relaxed">
-                            {t.descMl}
-                          </p>
-                        )}
-                        {lang !== 'ml' && (
-                          <p className="text-xs text-mudra-600 mt-1.5 leading-relaxed">
-                            {t.descEn}
-                          </p>
-                        )}
+                        <p className="text-xs text-mudra-600 mt-2 leading-relaxed line-clamp-2">
+                          {lang === 'en' ? t.descEn : t.descMl}
+                        </p>
                       </div>
 
-                      <div className="mt-5 pt-3.5 border-t border-mudra-100 space-y-3">
-                        {/* Mastery Bar */}
+                      <div className="space-y-2.5 pt-2.5 border-t border-mudra-100">
                         <div className="space-y-1">
                           <div className="flex items-center justify-between text-[11px] font-semibold text-mudra-700">
                             <span>
-                              {lang === 'ml' ? 'പഠന പുരോഗതി' : 'Topic Mastery'}:{' '}
-                              <strong>{masteryPct}%</strong>
+                              {lang === 'ml' ? 'പുരോഗതി' : 'Mastery'}: <strong>{masteryPct}%</strong>
                             </span>
                             {stats?.bestScore ? (
                               <span className="font-mono font-bold text-emerald-700">
-                                Best: {stats.bestScore.toLocaleString()} pts ({stats.bestAccuracy}%)
+                                ★ {stats.bestScore.toLocaleString()} ({stats.bestAccuracy}%)
                               </span>
                             ) : (
                               <span className="text-mudra-500">
-                                {lang === 'ml' ? 'തുടങ്ങാം' : 'Ready to play'}
+                                {modeConfig.secondsPerQ}s / Q
                               </span>
                             )}
                           </div>
@@ -1198,39 +1083,36 @@ export default function GamifiedTopicTimedArenaPage() {
                           </div>
                         </div>
 
-                        <div className="flex flex-col gap-2">
+                        <div className="flex items-center gap-2">
                           <button
                             type="button"
                             disabled={startingGame}
                             onClick={() =>
                               launchArenaGame({
                                 trackKey: t.slug,
-                                titleEn: t.titleEn,
-                                titleMl: t.titleMl,
+                                titleEn: t.shortEn || t.titleEn,
+                                titleMl: t.shortMl || t.titleMl,
                                 query: { topic: t.slug },
                               })
                             }
-                            className="w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-[#0b192c] px-4 py-3 text-xs font-black text-amber-300 group-hover:bg-amber-400 group-hover:text-[#0b192c] shadow transition active:scale-95"
+                            className="btn-3d-amber flex-1 rounded-2xl px-4 py-3 text-xs font-black inline-flex items-center justify-center gap-1.5"
                           >
-                            <Play className="h-4 w-4 fill-current" />
+                            <Play className="h-3.5 w-3.5 fill-current" />
                             <span>
                               {lang === 'ml'
-                                ? `ടൈംഡ് ക്വിസ് തുടങ്ങുക (${Math.min(modeConfig.questionCount, t.questionCount)} Qs)`
-                                : `Start Timed Quiz (${Math.min(modeConfig.questionCount, t.questionCount)} Qs)`}
+                                ? `കളിക്കാം (${Math.min(modeConfig.questionCount, t.questionCount)} Qs)`
+                                : `Play ${modeConfig.shortTitleEn} (${Math.min(modeConfig.questionCount, t.questionCount)})`}
                             </span>
                           </button>
 
                           {liveRoomCode && (
                             <Link
                               href={`/quiz?code=${liveRoomCode}`}
-                              className="w-full inline-flex items-center justify-center gap-1.5 rounded-xl border border-mudra-200 bg-parchment-50 px-3 py-1.5 text-[11px] font-bold text-mudra-800 hover:bg-mudra-100"
+                              className="btn-3d-white shrink-0 rounded-2xl px-3 py-3 text-[11px] font-black inline-flex items-center gap-1"
+                              title={`Multiplayer Live Room: ${liveRoomCode}`}
                             >
-                              <Users className="h-3.5 w-3.5 text-mudra-700" />
-                              <span>
-                                {lang === 'ml'
-                                  ? `മൾട്ടിപ്ലെയർ ലൈവ് റൂം: ${liveRoomCode}`
-                                  : `Multiplayer Live Room: ${liveRoomCode}`}
-                              </span>
+                              <Users className="h-3.5 w-3.5 text-mudra-800" />
+                              <span className="font-mono">{liveRoomCode}</span>
                             </Link>
                           )}
                         </div>
@@ -1245,51 +1127,36 @@ export default function GamifiedTopicTimedArenaPage() {
       )}
 
       {/* ===================================================================== */}
-      {/* SCREEN 2: ACTIVE BILINGUAL GAMIFIED TIMED QUIZ ARENA                  */}
+      {/* SCREEN 2: THUMB-OPTIMIZED 3D MOBILE GAMEPLAY ARENA                    */}
       {/* ===================================================================== */}
       {screen === 'playing' && currentQ && (
-        <div className="mx-auto max-w-4xl space-y-4">
-          {/* Top Arcade HUD with Instant Malayalam/English Toggle */}
-          <div className="rounded-3xl bg-gradient-to-r from-[#07111f] via-[#0f223d] to-[#07111f] p-4 sm:p-6 text-white shadow-2xl border border-amber-400/30 space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="flex items-center gap-3 min-w-0">
+        <div className="mx-auto max-w-3xl space-y-3 sm:space-y-4">
+          {/* Compact 2-Row 3D HUD (Never pushes options off-screen on phones!) */}
+          <div className="rounded-[24px] bg-gradient-to-r from-[#07111f] via-[#0f223d] to-[#07111f] p-3.5 sm:p-5 text-white shadow-xl border border-amber-400/30 space-y-2.5">
+            {/* HUD Row 1: Back + Q Counter + Hearts/Streak/Score + Language Switch */}
+            <div className="flex items-center justify-between gap-1.5">
+              <div className="flex items-center gap-2 min-w-0">
                 <button
                   type="button"
                   onClick={() => setScreen('hub')}
-                  className="rounded-xl bg-white/10 border border-white/15 px-3 py-2 text-xs font-bold text-parchment-200 hover:bg-white/20 inline-flex items-center gap-1 shrink-0"
+                  className="btn-3d-white !py-1.5 !px-2.5 rounded-xl text-xs font-black inline-flex items-center gap-1 shrink-0"
+                  aria-label="Back to Topics"
                 >
                   <ArrowLeft className="h-3.5 w-3.5" />
-                  <span>{lang === 'ml' ? 'വിഷയങ്ങൾ' : 'Topics'}</span>
+                  <span className="hidden sm:inline">{lang === 'ml' ? 'വിഷയങ്ങൾ' : 'Topics'}</span>
                 </button>
-                <div className="min-w-0">
-                  <div className="text-xs font-bold text-amber-300 truncate">
-                    {lang === 'ml'
-                      ? activeArenaTitleMl
-                      : lang === 'en'
-                      ? activeArenaTitleEn
-                      : `${activeArenaTitleMl} • ${activeArenaTitleEn}`}
-                  </div>
-                  <div className="text-[11px] text-parchment-300">
-                    {lang === 'ml'
-                      ? `ചോദ്യം ${qIndex + 1} / ${questions.length} • ${modeConfig.titleMl}`
-                      : `Question ${qIndex + 1} of ${questions.length} • ${modeConfig.titleEn}`}
-                  </div>
-                </div>
-              </div>
 
-              {/* Right HUD: Language Toggle, Score, Lives, Streak & Mute */}
-              <div className="flex flex-wrap items-center gap-2">
-                <LanguageToggleBar lang={lang} onChange={handleChangeLang} dark />
+                <span className="rounded-xl bg-white/10 border border-white/15 px-2.5 py-1 font-mono text-xs font-black text-parchment-100 shrink-0">
+                  {qIndex + 1}/{questions.length}
+                </span>
 
                 {livesLeft !== null && (
-                  <div className="inline-flex items-center gap-1 rounded-xl bg-rose-500/20 border border-rose-400/40 px-2.5 py-1.5">
+                  <div className="inline-flex items-center gap-0.5 rounded-xl bg-rose-500/20 border border-rose-400/40 px-2 py-1 shrink-0">
                     {[0, 1, 2].map((i) => (
                       <Heart
                         key={i}
-                        className={`h-4 w-4 ${
-                          i < livesLeft
-                            ? 'text-rose-400 fill-rose-400'
-                            : 'text-white/20'
+                        className={`h-3.5 w-3.5 ${
+                          i < livesLeft ? 'text-rose-400 fill-rose-400' : 'text-white/20'
                         }`}
                       />
                     ))}
@@ -1297,141 +1164,75 @@ export default function GamifiedTopicTimedArenaPage() {
                 )}
 
                 {streak >= 2 && (
-                  <div className="inline-flex items-center gap-1 rounded-xl bg-orange-500/25 border border-orange-400/60 px-3 py-1.5 text-xs font-black text-orange-300 animate-pulse">
-                    <Flame className="h-4 w-4 text-orange-400 fill-current" />
-                    <span>{streak}x</span>
-                  </div>
+                  <span className="inline-flex items-center gap-0.5 rounded-xl bg-orange-500/25 border border-orange-400/60 px-2 py-1 text-[11px] font-black text-orange-300 shrink-0">
+                    <Flame className="h-3.5 w-3.5 text-orange-400 fill-current" />
+                    {streak}x
+                  </span>
                 )}
+              </div>
 
-                <div className="rounded-xl bg-amber-400 px-3.5 py-1.5 font-mono text-sm font-black text-[#0b192c] shadow">
-                  {score.toLocaleString()} PTS
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    const next = !muted;
-                    setMuted(next);
-                    setQuizSoundMuted(next);
-                  }}
-                  className="rounded-xl bg-white/10 border border-white/15 p-2 text-parchment-200 hover:bg-white/20"
-                >
-                  {muted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
-                </button>
+              <div className="flex items-center gap-1.5 shrink-0">
+                <span className="rounded-xl bg-amber-400 px-2.5 py-1 font-mono text-xs sm:text-sm font-black text-[#0b192c] shadow">
+                  {score.toLocaleString()}
+                </span>
+                <LanguageToggle3D lang={lang} onChange={handleChangeLang} dark />
               </div>
             </div>
 
-            {/* Visual Countdown Timer Bar */}
-            <div className="space-y-1.5">
-              <div className="flex items-center justify-between gap-2 text-xs">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-lg bg-white/10 px-2.5 py-0.5 text-[11px] font-bold text-amber-200">
+            {/* HUD Row 2: Topic Pill + Live Countdown Bar & Clock */}
+            <div className="flex items-center gap-2.5">
+              <div className="flex-1 space-y-1 min-w-0">
+                <div className="flex items-center justify-between text-[11px] text-amber-200 font-bold truncate">
+                  <span className="truncate">
                     {lang === 'ml' ? currentQ.sectionMl : currentQ.sectionEn}
                   </span>
                   {currentQ.appearancesCount >= 2 && (
-                    <span className="rounded-lg bg-orange-500/30 border border-orange-400/50 px-2.5 py-0.5 text-[11px] font-black text-orange-200">
-                      🔥 {lang === 'ml' ? `${currentQ.appearancesCount} തവണ ആവർത്തിച്ച ചോദ്യം!` : `Repeated ${currentQ.appearancesCount}x in Exams!`}
+                    <span className="text-orange-300 font-black shrink-0 ml-2">
+                      🔥 {currentQ.appearancesCount}x Exam Repeat
                     </span>
                   )}
                 </div>
-
-                <span
-                  className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1 font-mono text-sm font-black shrink-0 ${
-                    timeFrozenThisQ
-                      ? 'bg-cyan-400 text-slate-950'
-                      : remainingSec <= 5 && !revealedChoice
-                      ? 'bg-red-500 text-white animate-bounce'
-                      : 'bg-white/15 text-amber-300'
-                  }`}
-                >
-                  {timeFrozenThisQ ? (
-                    <>
-                      <Snowflake className="h-4 w-4" />
-                      <span>FROZEN ({remainingSec}s)</span>
-                    </>
-                  ) : (
-                    <>
-                      <Clock className="h-4 w-4" />
-                      <span>{remainingSec}s</span>
-                    </>
-                  )}
-                </span>
+                <div className="h-2.5 w-full rounded-full bg-white/15 overflow-hidden p-0.5">
+                  <div
+                    className={`h-full rounded-full transition-all duration-300 ${
+                      timeFrozenThisQ
+                        ? 'bg-cyan-400'
+                        : remainingSec <= 5
+                        ? 'bg-red-500'
+                        : remainingSec <= 10
+                        ? 'bg-amber-400'
+                        : 'bg-emerald-400'
+                    }`}
+                    style={{ width: `${timerPct}%` }}
+                  />
+                </div>
               </div>
 
-              <div className="h-3 w-full rounded-full bg-white/10 overflow-hidden p-0.5">
-                <div
-                  className={`h-full rounded-full transition-all duration-300 ${
-                    timeFrozenThisQ
-                      ? 'bg-cyan-400'
-                      : remainingSec <= 5
-                      ? 'bg-red-500'
-                      : remainingSec <= 10
-                      ? 'bg-amber-400'
-                      : 'bg-emerald-400'
-                  }`}
-                  style={{ width: `${timerPct}%` }}
-                />
-              </div>
-            </div>
-
-            {/* Tactical Power-Ups Bar */}
-            <div className="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-white/10">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-parchment-300">
-                {lang === 'ml' ? 'പവർ-അപ്പുകൾ (Lifelines):' : 'Tactical Power-Ups:'}
-              </span>
-              <div className="flex flex-wrap items-center gap-2">
-                <button
-                  type="button"
-                  disabled={Boolean(revealedChoice) || power5050Left <= 0 || eliminatedOptionIds.length > 0}
-                  onClick={activate5050}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-purple-500/25 border border-purple-400/50 px-3 py-1.5 text-xs font-black text-purple-200 hover:bg-purple-500/40 disabled:opacity-35 transition"
-                >
-                  <Scissors className="h-3.5 w-3.5" />
-                  <span>50:50 ({power5050Left})</span>
-                </button>
-
-                <button
-                  type="button"
-                  disabled={Boolean(revealedChoice) || powerFreezeLeft <= 0 || timeFrozenThisQ}
-                  onClick={activateTimeFreeze}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-cyan-500/25 border border-cyan-400/50 px-3 py-1.5 text-xs font-black text-cyan-200 hover:bg-cyan-500/40 disabled:opacity-35 transition"
-                >
+              <span
+                className={`inline-flex items-center gap-1 rounded-2xl px-3 py-1.5 font-mono text-xs sm:text-sm font-black shrink-0 shadow ${
+                  timeFrozenThisQ
+                    ? 'bg-cyan-400 text-slate-950'
+                    : remainingSec <= 5 && !revealedChoice
+                    ? 'bg-red-500 text-white animate-bounce'
+                    : 'bg-white/15 text-amber-300 border border-white/15'
+                }`}
+              >
+                {timeFrozenThisQ ? (
                   <Snowflake className="h-3.5 w-3.5" />
-                  <span>+15s Freeze ({powerFreezeLeft})</span>
-                </button>
-
-                <button
-                  type="button"
-                  disabled={Boolean(revealedChoice) || powerDoubleLeft <= 0 || doubleActiveThisQ}
-                  onClick={activateDoublePoints}
-                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-black transition disabled:opacity-35 ${
-                    doubleActiveThisQ
-                      ? 'bg-amber-400 border-amber-200 text-[#0b192c] shadow-lg'
-                      : 'bg-amber-500/25 border-amber-400/50 text-amber-200 hover:bg-amber-500/40'
-                  }`}
-                >
-                  <Zap className="h-3.5 w-3.5 fill-current" />
-                  <span>{doubleActiveThisQ ? '2x ACTIVE!' : `2x Points (${powerDoubleLeft})`}</span>
-                </button>
-              </div>
+                ) : (
+                  <Clock className="h-3.5 w-3.5" />
+                )}
+                <span>{remainingSec}s</span>
+              </span>
             </div>
           </div>
 
-          {/* Bilingual Question Prompt & 4 Arcade Tiles */}
-          <div className="rounded-3xl border-2 border-mudra-200 bg-white p-5 sm:p-8 shadow-lg space-y-6">
-            <div className="space-y-2.5">
-              <div className="inline-flex flex-wrap items-center gap-2 rounded-xl bg-amber-50 border border-amber-200 px-3 py-1 text-xs font-bold text-mudra-900">
-                <span>
-                  {lang === 'ml'
-                    ? currentQ.sectionMl
-                    : lang === 'en'
-                    ? currentQ.sectionEn
-                    : `${currentQ.sectionMl} • ${currentQ.sectionEn}`}
-                </span>
-              </div>
-
+          {/* Question Card + 4 Raised 3D Arcade Push-Buttons */}
+          <div className="card-3d rounded-[28px] p-4 sm:p-7 space-y-4 sm:space-y-5">
+            {/* Bilingual Question Prompt */}
+            <div className="space-y-2">
               {(lang === 'both' || lang === 'ml') && (
-                <h2 className="font-serif text-lg sm:text-2xl font-bold text-mudra-950 leading-relaxed">
+                <h2 className="font-serif text-base sm:text-2xl font-bold text-mudra-950 leading-relaxed">
                   {currentQ.promptMl || currentQ.promptEn}
                 </h2>
               )}
@@ -1440,8 +1241,8 @@ export default function GamifiedTopicTimedArenaPage() {
                 <p
                   className={`${
                     lang === 'en'
-                      ? 'font-serif text-lg sm:text-2xl font-bold text-mudra-950'
-                      : 'text-sm sm:text-base font-semibold text-mudra-700 pt-1 border-t border-mudra-100'
+                      ? 'font-serif text-base sm:text-2xl font-bold text-mudra-950'
+                      : 'text-xs sm:text-base font-semibold text-mudra-700 pt-1.5 border-t border-mudra-100'
                   } leading-snug`}
                 >
                   {currentQ.promptEn}
@@ -1449,7 +1250,8 @@ export default function GamifiedTopicTimedArenaPage() {
               )}
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            {/* 4 Physical 3D Option Push-Tiles */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {currentQ.options.map((opt, idx) => {
                 const tile = ARCADE_OPTION_TILES[idx % ARCADE_OPTION_TILES.length];
                 const isEliminated = eliminatedOptionIds.includes(opt.optionId);
@@ -1457,18 +1259,17 @@ export default function GamifiedTopicTimedArenaPage() {
                 const isRight = opt.optionId === currentQ.correctOptionId;
                 const sameText = (opt.textMl || '').trim() === (opt.textEn || '').trim();
 
-                let cls = `bg-gradient-to-br ${tile.idle}`;
+                let cls = tile.cls;
                 if (isEliminated && !revealedChoice) {
-                  cls = 'border-gray-200 bg-gray-100 text-gray-400 opacity-35 pointer-events-none';
+                  cls =
+                    'border border-gray-200 bg-gray-100 text-gray-400 opacity-35 pointer-events-none';
                 } else if (revealedChoice) {
                   if (isRight) {
-                    cls =
-                      'bg-gradient-to-br from-emerald-500 to-green-700 border-emerald-300 text-white ring-4 ring-emerald-400/60 scale-[1.01] shadow-xl';
+                    cls = 'tile-3d-correct text-white scale-[1.01]';
                   } else if (isPicked && !isRight) {
-                    cls =
-                      'bg-gradient-to-br from-red-600 to-rose-800 border-red-300 text-white ring-2 ring-red-400';
+                    cls = 'tile-3d-wrong text-white';
                   } else {
-                    cls = 'border-gray-200 bg-gray-100 text-gray-400 opacity-55';
+                    cls = 'border border-gray-200 bg-gray-100 text-gray-400 opacity-55';
                   }
                 }
 
@@ -1478,88 +1279,127 @@ export default function GamifiedTopicTimedArenaPage() {
                     type="button"
                     disabled={Boolean(revealedChoice) || isEliminated}
                     onClick={() => handleSelectAnswer(opt.optionId)}
-                    className={`w-full text-left rounded-2xl border-2 p-4 sm:p-5 transition active:scale-[0.99] ${cls}`}
+                    className={`w-full text-left rounded-2xl p-3.5 sm:p-4 flex items-start gap-3 ${cls}`}
                   >
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="inline-flex items-center gap-1.5 rounded-xl bg-black/25 px-2.5 py-1 font-mono text-xs font-black">
-                        <span>{tile.shape}</span>
-                        <span>Option {opt.optionId}</span>
-                      </span>
-                      {revealedChoice && isRight && (
-                        <CheckCircle2 className="h-5 w-5 text-white" />
-                      )}
-                      {revealedChoice && isPicked && !isRight && (
-                        <XCircle className="h-5 w-5 text-white" />
+                    <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-black/25 border border-white/20 font-mono text-xs font-black">
+                      {opt.optionId}
+                    </span>
+
+                    <div className="flex-1 min-w-0 space-y-0.5 pt-0.5">
+                      {isEliminated && !revealedChoice ? (
+                        <div className="text-xs font-bold">— 50:50 Eliminated —</div>
+                      ) : (
+                        <>
+                          {(lang === 'both' || lang === 'ml') && (
+                            <div className="text-sm sm:text-base font-bold leading-snug">
+                              {opt.textMl || opt.textEn}
+                            </div>
+                          )}
+                          {(lang === 'en' || (lang === 'both' && !sameText)) && (
+                            <div
+                              className={
+                                lang === 'en'
+                                  ? 'text-sm sm:text-base font-bold leading-snug'
+                                  : 'text-xs font-medium opacity-90 leading-snug'
+                              }
+                            >
+                              {opt.textEn}
+                            </div>
+                          )}
+                        </>
                       )}
                     </div>
 
-                    {isEliminated && !revealedChoice ? (
-                      <div className="text-sm font-bold">— 50:50 Eliminated —</div>
-                    ) : (
-                      <div className="space-y-1">
-                        {(lang === 'both' || lang === 'ml') && (
-                          <div className="text-sm sm:text-base font-bold leading-snug">
-                            {opt.textMl || opt.textEn}
-                          </div>
-                        )}
-                        {(lang === 'en' || (lang === 'both' && !sameText)) && (
-                          <div
-                            className={
-                              lang === 'en'
-                                ? 'text-sm sm:text-base font-bold leading-snug'
-                                : 'text-xs font-medium opacity-90 leading-snug'
-                            }
-                          >
-                            {opt.textEn}
-                          </div>
-                        )}
-                      </div>
+                    {revealedChoice && isRight && (
+                      <CheckCircle2 className="h-5 w-5 text-white shrink-0 mt-1" />
+                    )}
+                    {revealedChoice && isPicked && !isRight && (
+                      <XCircle className="h-5 w-5 text-white shrink-0 mt-1" />
                     )}
                   </button>
                 );
               })}
             </div>
 
-            {/* Instant Bilingual Gamified Score Breakdown & Explanation */}
+            {/* Thumb-Zone 3D Tactical Power-Ups Dock (Visible before answering) */}
+            {!revealedChoice && (
+              <div className="grid grid-cols-3 gap-2 pt-1">
+                <button
+                  type="button"
+                  disabled={power5050Left <= 0 || eliminatedOptionIds.length > 0}
+                  onClick={activate5050}
+                  className="btn-3d-white rounded-2xl py-2.5 px-2 text-xs font-black inline-flex items-center justify-center gap-1.5 disabled:opacity-40"
+                >
+                  <Scissors className="h-3.5 w-3.5 text-purple-600 shrink-0" />
+                  <span>50:50 ({power5050Left})</span>
+                </button>
+
+                <button
+                  type="button"
+                  disabled={powerFreezeLeft <= 0 || timeFrozenThisQ}
+                  onClick={activateTimeFreeze}
+                  className="btn-3d-white rounded-2xl py-2.5 px-2 text-xs font-black inline-flex items-center justify-center gap-1.5 disabled:opacity-40"
+                >
+                  <Snowflake className="h-3.5 w-3.5 text-cyan-600 shrink-0" />
+                  <span>+15s ({powerFreezeLeft})</span>
+                </button>
+
+                <button
+                  type="button"
+                  disabled={powerDoubleLeft <= 0 || doubleActiveThisQ}
+                  onClick={activateDoublePoints}
+                  className={`rounded-2xl py-2.5 px-2 text-xs font-black inline-flex items-center justify-center gap-1.5 disabled:opacity-40 ${
+                    doubleActiveThisQ ? 'btn-3d-amber' : 'btn-3d-white'
+                  }`}
+                >
+                  <Zap className="h-3.5 w-3.5 text-amber-600 fill-current shrink-0" />
+                  <span>{doubleActiveThisQ ? '2x ON!' : `2x (${powerDoubleLeft})`}</span>
+                </button>
+              </div>
+            )}
+
+            {/* Instant 3D Reveal Panel + Full-Width Thumb Next Button */}
             {revealedChoice && (
               <div
-                className={`rounded-2xl border-2 p-4 sm:p-5 space-y-3 animate-in fade-in duration-200 ${
+                ref={revealCardRef}
+                className={`rounded-2xl border-2 p-4 space-y-3 animate-in fade-in duration-150 ${
                   revealedChoice.isCorrect
-                    ? 'border-emerald-400 bg-emerald-50/90'
-                    : 'border-red-300 bg-red-50/90'
+                    ? 'border-emerald-400 bg-emerald-50/95'
+                    : 'border-red-300 bg-red-50/95'
                 }`}
               >
-                <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div>
                     {revealedChoice.isCorrect ? (
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="font-serif text-lg font-black text-emerald-950">
-                          ✓ {lang === 'ml' ? 'ശരിയായ ഉത്തരം!' : 'Correct!'} +
+                        <span className="font-serif text-base sm:text-lg font-black text-emerald-950">
+                          ✓ {lang === 'ml' ? 'ശരിയുത്തരം!' : 'Spot On!'} +
                           {revealedChoice.pointsEarned.toLocaleString()} pts
                         </span>
-                        <span className="rounded-lg bg-emerald-200/80 px-2.5 py-0.5 font-mono text-[11px] font-bold text-emerald-950">
-                          Base {revealedChoice.basePts} + Speed {revealedChoice.speedPts}
-                          {revealedChoice.streakPts > 0 ? ` + Streak ${revealedChoice.streakPts}` : ''}
-                          {revealedChoice.doubled ? ' (×2!)' : ''}
+                        <span className="rounded-lg bg-emerald-200/80 px-2 py-0.5 font-mono text-[11px] font-bold text-emerald-950">
+                          +{revealedChoice.speedPts} speed
+                          {revealedChoice.streakPts > 0 ? ` +${revealedChoice.streakPts} streak` : ''}
+                          {revealedChoice.doubled ? ' ×2!' : ''}
                         </span>
                       </div>
                     ) : (
-                      <div className="font-serif text-base sm:text-lg font-black text-red-900">
+                      <div className="font-serif text-base font-black text-red-900">
                         {revealedChoice.selectedOptionId === 'TIMEOUT'
                           ? lang === 'ml'
-                            ? `⏰ സമയം കഴിഞ്ഞു! ശരിയായ ഉത്തരം: ഓപ്ഷൻ ${currentQ.correctOptionId}`
-                            : `⏰ Time's Up! Correct Answer: Option ${currentQ.correctOptionId}`
+                            ? `⏰ സമയം കഴിഞ്ഞു! ഉത്തരം: ഓപ്ഷൻ ${currentQ.correctOptionId}`
+                            : `⏰ Time's Up! Answer: Option ${currentQ.correctOptionId}`
                           : lang === 'ml'
-                          ? `✗ തെറ്റായ ഉത്തരം! ശരിയായ ഉത്തരം: ഓപ്ഷൻ ${currentQ.correctOptionId}`
-                          : `✗ Incorrect! Correct Answer: Option ${currentQ.correctOptionId}`}
+                          ? `✗ തെറ്റായ ഉത്തരം! ശരി: ഓപ്ഷൻ ${currentQ.correctOptionId}`
+                          : `✗ Missed! Correct Answer: Option ${currentQ.correctOptionId}`}
                       </div>
                     )}
                   </div>
 
+                  {/* Full-width on mobile for effortless 1-thumb tap! */}
                   <button
                     type="button"
                     onClick={handleAdvanceNext}
-                    className="inline-flex items-center gap-2 rounded-2xl bg-[#0b192c] px-5 py-3 text-xs sm:text-sm font-black text-amber-300 hover:bg-mudra-900 shadow-lg transition active:scale-95"
+                    className="btn-3d-dark w-full sm:w-auto rounded-2xl px-6 py-3.5 text-xs sm:text-sm font-black inline-flex items-center justify-center gap-2"
                   >
                     <span>
                       {(livesLeft !== null && livesLeft <= 0) || qIndex + 1 >= questions.length
@@ -1567,21 +1407,21 @@ export default function GamifiedTopicTimedArenaPage() {
                           ? 'ഫലം കാണുക'
                           : 'View Trophy Summary'
                         : lang === 'ml'
-                        ? 'അടുത്ത ചോദ്യം (Enter)'
-                        : 'Next Question (Enter)'}
+                        ? 'അടുത്ത ചോദ്യം'
+                        : 'Next Question'}
                     </span>
                     <ArrowRight className="h-4 w-4" />
                   </button>
                 </div>
 
-                <div className="space-y-1 text-xs sm:text-sm text-mudra-900 leading-relaxed">
+                <div className="space-y-1 text-xs text-mudra-900 leading-relaxed">
                   {(lang === 'both' || lang === 'ml') && (
                     <p>
                       <strong>വിശദീകരണം:</strong> {currentQ.explanationMl}
                     </p>
                   )}
                   {(lang === 'both' || lang === 'en') && (
-                    <p className={lang === 'both' ? 'text-xs text-mudra-700' : ''}>
+                    <p className={lang === 'both' ? 'text-mudra-700' : ''}>
                       <strong>Explanation:</strong> {currentQ.explanationEn}
                     </p>
                   )}
@@ -1593,10 +1433,10 @@ export default function GamifiedTopicTimedArenaPage() {
       )}
 
       {/* ===================================================================== */}
-      {/* SCREEN 3: BILINGUAL TROPHY PODIUM & FULL TOPIC REVIEW                 */}
+      {/* SCREEN 3: 3D TROPHY PODIUM & FULL TOPIC REVIEW                        */}
       {/* ===================================================================== */}
       {screen === 'summary' && (
-        <div className="mx-auto max-w-4xl space-y-6">
+        <div className="mx-auto max-w-3xl space-y-5">
           {(() => {
             const totalAnswered = history.length;
             const correctCount = history.filter((h) => h.isCorrect).length;
@@ -1615,12 +1455,11 @@ export default function GamifiedTopicTimedArenaPage() {
 
             return (
               <>
-                <div className="rounded-3xl bg-gradient-to-br from-[#07111f] via-[#122849] to-[#1d1438] p-6 sm:p-10 text-center text-white shadow-2xl border border-amber-400/40 space-y-5">
+                <div className="rounded-[28px] bg-gradient-to-br from-[#07111f] via-[#122849] to-[#1d1438] p-5 sm:p-9 text-center text-white shadow-2xl border border-amber-400/40 space-y-5">
                   <div className="flex justify-end">
-                    <LanguageToggleBar lang={lang} onChange={handleChangeLang} dark />
+                    <LanguageToggle3D lang={lang} onChange={handleChangeLang} dark />
                   </div>
 
-                  {/* Stars Row */}
                   <div className="flex items-center justify-center gap-2">
                     {[1, 2, 3].map((s) => (
                       <Star
@@ -1638,14 +1477,14 @@ export default function GamifiedTopicTimedArenaPage() {
                     <div className="text-xs font-black uppercase tracking-widest text-amber-300">
                       {lang === 'ml' ? activeArenaTitleMl : activeArenaTitleEn}
                     </div>
-                    <h2 className="mt-1 font-serif text-3xl sm:text-4xl font-bold">
+                    <h2 className="mt-1 font-serif text-2xl sm:text-4xl font-bold">
                       {accuracy >= 85
                         ? lang === 'ml'
-                          ? 'മികച്ച വിജയം! (Distinction Champion!)'
+                          ? 'മികച്ച വിജയം! (Champion!)'
                           : 'Distinction Champion!'
                         : accuracy >= 60
                         ? lang === 'ml'
-                          ? 'നല്ല മുന്നേറ്റം! (Topic Passed!)'
+                          ? 'നല്ല മുന്നേറ്റം!'
                           : 'Strong Topic Pass!'
                         : lang === 'ml'
                         ? 'ക്വിസ് പൂർത്തിയായി!'
@@ -1653,42 +1492,42 @@ export default function GamifiedTopicTimedArenaPage() {
                     </h2>
                   </div>
 
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl mx-auto">
-                    <div className="rounded-2xl bg-white/10 border border-white/15 p-3.5">
-                      <div className="font-mono text-xl font-black text-amber-300">
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                    <div className="rounded-2xl bg-white/10 border border-white/15 p-3">
+                      <div className="font-mono text-lg sm:text-xl font-black text-amber-300">
                         {score.toLocaleString()}
                       </div>
-                      <div className="text-[11px] text-parchment-300 uppercase">
-                        {lang === 'ml' ? 'ആകെ പോയിന്റ്' : 'Total Score'}
+                      <div className="text-[10px] text-parchment-300 uppercase">
+                        {lang === 'ml' ? 'പോയിന്റ്' : 'Score'}
                       </div>
                     </div>
-                    <div className="rounded-2xl bg-white/10 border border-white/15 p-3.5">
-                      <div className="font-mono text-xl font-black text-emerald-300">
+                    <div className="rounded-2xl bg-white/10 border border-white/15 p-3">
+                      <div className="font-mono text-lg sm:text-xl font-black text-emerald-300">
                         {correctCount}/{totalAnswered} ({accuracy}%)
                       </div>
-                      <div className="text-[11px] text-parchment-300 uppercase">
+                      <div className="text-[10px] text-parchment-300 uppercase">
                         {lang === 'ml' ? 'കൃത്യത' : 'Accuracy'}
                       </div>
                     </div>
-                    <div className="rounded-2xl bg-white/10 border border-white/15 p-3.5">
-                      <div className="font-mono text-xl font-black text-orange-300">
+                    <div className="rounded-2xl bg-white/10 border border-white/15 p-3">
+                      <div className="font-mono text-lg sm:text-xl font-black text-orange-300">
                         {maxRunStreak}🔥
                       </div>
-                      <div className="text-[11px] text-parchment-300 uppercase">
-                        {lang === 'ml' ? 'സ്ട്രീക്ക്' : 'Max Streak'}
+                      <div className="text-[10px] text-parchment-300 uppercase">
+                        {lang === 'ml' ? 'സ്ട്രീക്ക്' : 'Streak'}
                       </div>
                     </div>
-                    <div className="rounded-2xl bg-white/10 border border-white/15 p-3.5">
-                      <div className="font-mono text-xl font-black text-cyan-300">
+                    <div className="rounded-2xl bg-white/10 border border-white/15 p-3">
+                      <div className="font-mono text-lg sm:text-xl font-black text-cyan-300">
                         {avgTime}s
                       </div>
-                      <div className="text-[11px] text-parchment-300 uppercase">
-                        {lang === 'ml' ? 'ശരാശരി സമയം' : 'Avg Speed'}
+                      <div className="text-[10px] text-parchment-300 uppercase">
+                        {lang === 'ml' ? 'വേഗത' : 'Avg Time'}
                       </div>
                     </div>
                   </div>
 
-                  <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
+                  <div className="pt-1 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center gap-2.5">
                     <button
                       type="button"
                       onClick={() =>
@@ -1702,11 +1541,11 @@ export default function GamifiedTopicTimedArenaPage() {
                               : { topic: activeTrackKey },
                         })
                       }
-                      className="inline-flex items-center gap-2 rounded-2xl bg-amber-400 px-5 py-3 text-xs sm:text-sm font-black text-[#0b192c] hover:bg-amber-300 shadow-lg"
+                      className="btn-3d-amber rounded-2xl px-5 py-3.5 text-xs sm:text-sm font-black inline-flex items-center justify-center gap-2"
                     >
                       <RotateCcw className="h-4 w-4" />
                       <span>
-                        {lang === 'ml' ? 'വീണ്ടും പുതിയ ചോദ്യങ്ങൾ കളിക്കുക' : 'Play Fresh Shuffled Round'}
+                        {lang === 'ml' ? 'പുതിയ ചോദ്യങ്ങൾ കളിക്കുക' : 'Play Fresh Shuffled Round'}
                       </span>
                     </button>
 
@@ -1716,18 +1555,18 @@ export default function GamifiedTopicTimedArenaPage() {
                         onClick={() =>
                           launchArenaGame({
                             trackKey: activeTrackKey,
-                            titleEn: `${activeArenaTitleEn} (Retry Missed)`,
-                            titleMl: `${activeArenaTitleMl} (തെറ്റിയ ചോദ്യങ്ങൾ)`,
+                            titleEn: `${activeArenaTitleEn} (Retry)`,
+                            titleMl: `${activeArenaTitleMl} (തെറ്റിയവ)`,
                             query: {},
                             customQuestions: missedQuestions,
                           })
                         }
-                        className="inline-flex items-center gap-2 rounded-2xl bg-rose-500 px-5 py-3 text-xs sm:text-sm font-black text-white hover:bg-rose-400 shadow-lg"
+                        className="tile-3d-rose text-white rounded-2xl px-5 py-3.5 text-xs sm:text-sm font-black inline-flex items-center justify-center gap-2"
                       >
                         <Target className="h-4 w-4" />
                         <span>
                           {lang === 'ml'
-                            ? `തെറ്റിയ ${missedQuestions.length} ചോദ്യങ്ങൾ വീണ്ടും പരിശീലിക്കുക`
+                            ? `തെറ്റിയ ${missedQuestions.length} ചോദ്യങ്ങൾ വീണ്ടും കളിക്കുക`
                             : `Retry ${missedQuestions.length} Missed Questions`}
                         </span>
                       </button>
@@ -1736,21 +1575,21 @@ export default function GamifiedTopicTimedArenaPage() {
                     <button
                       type="button"
                       onClick={() => setScreen('hub')}
-                      className="inline-flex items-center gap-2 rounded-2xl bg-white/10 border border-white/20 px-5 py-3 text-xs sm:text-sm font-bold text-white hover:bg-white/20"
+                      className="btn-3d-white rounded-2xl px-5 py-3.5 text-xs sm:text-sm font-black inline-flex items-center justify-center gap-2"
                     >
                       <Layers className="h-4 w-4" />
-                      <span>{lang === 'ml' ? 'മറ്റൊരു വിഷയം തിരഞ്ഞെടുക്കുക' : 'Choose Another Topic'}</span>
+                      <span>{lang === 'ml' ? 'മറ്റൊരു വിഷയം' : 'All 13 Topics'}</span>
                     </button>
                   </div>
                 </div>
 
-                {/* Complete Bilingual Question & Answer Key Review */}
-                <div className="rounded-3xl border border-mudra-200 bg-white p-6 shadow-xs space-y-4">
+                {/* Bilingual Question Review */}
+                <div className="card-3d rounded-3xl p-4 sm:p-6 space-y-3.5">
                   <div className="flex items-center justify-between">
-                    <h3 className="font-serif text-xl font-bold text-mudra-950">
+                    <h3 className="font-serif text-base sm:text-xl font-bold text-mudra-950">
                       {lang === 'ml'
-                        ? `ചോദ്യോത്തര അവലോകനം (${history.length} ചോദ്യങ്ങൾ)`
-                        : `Complete Topic Answer Review (${history.length} Questions)`}
+                        ? `ഉത്തര അവലോകനം (${history.length})`
+                        : `Answer Review (${history.length} Questions)`}
                     </h3>
                     <Award className="h-5 w-5 text-amber-600" />
                   </div>
@@ -1760,42 +1599,26 @@ export default function GamifiedTopicTimedArenaPage() {
                       const rightOpt = item.question.options.find(
                         (o) => o.optionId === item.question.correctOptionId
                       );
-                      const pickedOpt = item.question.options.find(
-                        (o) => o.optionId === item.selectedOptionId
-                      );
-
                       return (
                         <div
                           key={`${item.question.questionId}-${idx}`}
-                          className={`rounded-2xl border p-4 text-xs space-y-1.5 ${
+                          className={`rounded-2xl border p-3.5 text-xs space-y-1.5 ${
                             item.isCorrect
                               ? 'border-emerald-300 bg-emerald-50/50'
                               : 'border-red-200 bg-red-50/50'
                           }`}
                         >
-                          <div className="flex flex-wrap items-center justify-between gap-2 font-bold">
-                            <span className="text-mudra-800">
+                          <div className="flex items-center justify-between gap-2 font-bold">
+                            <span className="text-mudra-800 truncate">
                               Q{idx + 1} •{' '}
-                              {lang === 'ml'
-                                ? item.question.sectionMl
-                                : item.question.sectionEn}
+                              {lang === 'ml' ? item.question.sectionMl : item.question.sectionEn}
                             </span>
                             <span
-                              className={
+                              className={`shrink-0 ${
                                 item.isCorrect ? 'text-emerald-800' : 'text-red-800'
-                              }
+                              }`}
                             >
-                              {item.isCorrect
-                                ? `✓ +${item.pointsEarned} pts (${item.timeTakenSec}s)`
-                                : `✗ ${
-                                    item.selectedOptionId === 'TIMEOUT'
-                                      ? 'Timed Out'
-                                      : `${item.selectedOptionId} (${
-                                          lang === 'ml'
-                                            ? pickedOpt?.textMl || pickedOpt?.textEn || ''
-                                            : pickedOpt?.textEn || ''
-                                        })`
-                                  }`}
+                              {item.isCorrect ? `✓ +${item.pointsEarned}` : `✗ (${item.selectedOptionId})`}
                             </span>
                           </div>
 
@@ -1817,11 +1640,12 @@ export default function GamifiedTopicTimedArenaPage() {
                           )}
 
                           <p className="text-emerald-950 font-bold pt-0.5">
+                            ✓ {item.question.correctOptionId}:{' '}
                             {lang === 'ml'
-                              ? `ശരിയായ ഉത്തരം: ഓപ്ഷൻ ${item.question.correctOptionId} — ${rightOpt?.textMl}`
+                              ? rightOpt?.textMl
                               : lang === 'en'
-                              ? `Correct Answer: Option ${item.question.correctOptionId} — ${rightOpt?.textEn}`
-                              : `ശരിയായ ഉത്തരം / Correct: Option ${item.question.correctOptionId} — ${rightOpt?.textMl} (${rightOpt?.textEn})`}
+                              ? rightOpt?.textEn
+                              : `${rightOpt?.textMl} (${rightOpt?.textEn})`}
                           </p>
                         </div>
                       );

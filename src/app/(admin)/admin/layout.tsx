@@ -19,7 +19,7 @@ export default async function AdminLayout({
   });
 
   return (
-    <div className="min-h-dvh flex flex-col bg-parchment-50 pb-20 md:pb-0">
+    <div className="min-h-dvh flex flex-col bg-parchment-50 pb-24 md:pb-0">
       <header className="bg-[#0b192c] text-parchment-100 border-b border-mudra-800 sticky top-0 z-30 shadow-md">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
           <div className="flex items-center gap-6">
