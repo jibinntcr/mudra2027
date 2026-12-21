@@ -374,7 +374,7 @@ export default function ExclusiveLaymanModelExamPage() {
                 setCurrentIdx(0);
               }}
               placeholder="Search any concept (e.g. Sale Deed, BTR, EC, Thandaper, Will, Q25)…"
-              className="w-full rounded-2xl border border-mudra-300 bg-parchment-50 pl-10 pr-4 py-2 text-xs font-semibold text-mudra-950 focus:border-[#0b192c] focus:bg-white focus:outline-none"
+              className="w-full rounded-2xl border border-mudra-300 bg-parchment-50 pl-10 pr-4 py-2 text-base sm:text-xs font-semibold text-mudra-950 focus:border-[#0b192c] focus:bg-white focus:outline-none"
             />
           </div>
 

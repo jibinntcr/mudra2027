@@ -294,7 +294,7 @@ function LoginFormInner() {
                   value={loginId}
                   onChange={(e) => setLoginId(e.target.value)}
                   placeholder="e.g. reader.kerala"
-                  className="w-full rounded-xl border border-mudra-300 bg-parchment-50 px-3.5 py-2.5 text-sm text-mudra-950"
+                  className="w-full rounded-xl border border-mudra-300 bg-parchment-50 px-3.5 py-2.5 text-base sm:text-sm text-mudra-950"
                 />
               </div>
 
@@ -313,7 +313,7 @@ function LoginFormInner() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Enter password"
-                  className="w-full rounded-xl border border-mudra-300 bg-parchment-50 px-3.5 py-2.5 text-sm text-mudra-950"
+                  className="w-full rounded-xl border border-mudra-300 bg-parchment-50 px-3.5 py-2.5 text-base sm:text-sm text-mudra-950"
                 />
               </div>
 

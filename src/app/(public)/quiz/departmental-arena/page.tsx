@@ -448,7 +448,7 @@ export default function GamifiedTopicTimedArenaPage() {
       setRevealedChoice(null);
       qStartTimestampRef.current = Date.now();
       if (typeof window !== 'undefined') {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0, behavior: 'auto' });
       }
     },
     []
@@ -539,7 +539,7 @@ export default function GamifiedTopicTimedArenaPage() {
 
       setScreen('summary');
       if (typeof window !== 'undefined') {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0, behavior: 'auto' });
       }
     },
     [activeTrackKey, saveProfile]
@@ -976,7 +976,7 @@ export default function GamifiedTopicTimedArenaPage() {
                       ? 'വിഷയം തിരയുക (ചിട്ടി, ഭാഗപത്രം, EC)…'
                       : 'Search topic (Chitty, Partition, EC)…'
                   }
-                  className="w-full rounded-2xl border border-mudra-300 bg-white pl-9 pr-3.5 py-2.5 text-xs font-semibold text-mudra-950 shadow-inner focus:border-[#0b192c] focus:outline-none"
+                  className="w-full rounded-2xl border border-mudra-300 bg-white pl-9 pr-3.5 py-2.5 text-base sm:text-xs font-semibold text-mudra-950 shadow-inner focus:border-[#0b192c] focus:outline-none"
                 />
               </div>
             </div>

@@ -43,6 +43,7 @@ export default function MudraPdfReader({
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const touchStartXRef = useRef<number | null>(null);
+  const touchStartYRef = useRef<number | null>(null);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const pdfDocRef = useRef<any>(null);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -81,12 +82,13 @@ export default function MudraPdfReader({
 
         let effectiveScale = targetScale;
         if (containerRef.current) {
-          const containerWidth = Math.max(300, containerRef.current.clientWidth - 32);
+          const pad = containerRef.current.clientWidth < 500 ? 16 : 32;
+          const containerWidth = Math.max(240, containerRef.current.clientWidth - pad);
           const unscaledViewport = page.getViewport({ scale: 1, rotation: targetRotation });
           if (useFitWidth) {
             effectiveScale = Math.min(
               2.0,
-              Math.max(0.75, (containerWidth - 16) / unscaledViewport.width)
+              Math.max(0.42, (containerWidth - 8) / unscaledViewport.width)
             );
           }
         }
@@ -201,14 +203,26 @@ export default function MudraPdfReader({
   const handleTouchStart = (e: React.TouchEvent) => {
     if (e.touches.length === 1) {
       touchStartXRef.current = e.touches[0].clientX;
+      touchStartYRef.current = e.touches[0].clientY;
     }
   };
 
   const handleTouchEnd = (e: React.TouchEvent) => {
-    if (touchStartXRef.current === null || e.changedTouches.length === 0) return;
+    if (
+      !fitToWidth ||
+      touchStartXRef.current === null ||
+      touchStartYRef.current === null ||
+      e.changedTouches.length === 0
+    ) {
+      touchStartXRef.current = null;
+      touchStartYRef.current = null;
+      return;
+    }
     const deltaX = e.changedTouches[0].clientX - touchStartXRef.current;
+    const deltaY = e.changedTouches[0].clientY - touchStartYRef.current;
     touchStartXRef.current = null;
-    if (Math.abs(deltaX) > 65) {
+    touchStartYRef.current = null;
+    if (Math.abs(deltaX) > 75 && Math.abs(deltaX) > Math.abs(deltaY) * 1.8) {
       if (deltaX < 0 && pageNumber < numPages) {
         setPageNumber((p) => Math.min(numPages, p + 1));
       } else if (deltaX > 0 && pageNumber > 1) {

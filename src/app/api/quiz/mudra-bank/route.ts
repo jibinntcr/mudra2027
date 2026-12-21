@@ -58,6 +58,46 @@ interface BankData {
 
 const BANK = mudraPdfBank as unknown as BankData;
 
+const CACHED_EXAM_SESSIONS = (() => {
+  const sessionMap = new Map<
+    string,
+    { key: string; paperCode: string; paperNameEn: string; examDate: string; count: number }
+  >();
+  for (const q of BANK.questions) {
+    const k = `${q.paperCode}:${q.examDate}`;
+    const existing = sessionMap.get(k);
+    if (existing) {
+      existing.count++;
+    } else {
+      sessionMap.set(k, {
+        key: k,
+        paperCode: q.paperCode,
+        paperNameEn: q.paperNameEn,
+        examDate: q.examDate,
+        count: 1,
+      });
+    }
+  }
+  return Array.from(sessionMap.values()).sort((a, b) =>
+    a.paperCode === b.paperCode
+      ? b.examDate.localeCompare(a.examDate)
+      : a.paperCode.localeCompare(b.paperCode)
+  );
+})();
+
+const CACHED_META_PAYLOAD = {
+  summary: {
+    generatedFrom: BANK.generatedFrom,
+    totalRawPdfs: BANK.totalRawPdfs,
+    distinctExamPapers: BANK.distinctExamPapers,
+    totalUniqueQuestions: BANK.totalUniqueQuestions,
+    highYieldRepeatQuestions: BANK.highYieldRepeatQuestions,
+  },
+  topics: BANK.topics,
+  papers: BANK.papers,
+  examSessions: CACHED_EXAM_SESSIONS,
+};
+
 function mulberry32(seed: number) {
   let a = seed >>> 0;
   return function () {
@@ -79,52 +119,11 @@ export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url);
   const isPlay = searchParams.get('play') === '1';
 
-  // Compute distinct 29 exam sessions summary
-  const sessionMap = new Map<
-    string,
-    { key: string; paperCode: string; paperNameEn: string; examDate: string; count: number }
-  >();
-  for (const q of BANK.questions) {
-    const k = `${q.paperCode}:${q.examDate}`;
-    const existing = sessionMap.get(k);
-    if (existing) {
-      existing.count++;
-    } else {
-      sessionMap.set(k, {
-        key: k,
-        paperCode: q.paperCode,
-        paperNameEn: q.paperNameEn,
-        examDate: q.examDate,
-        count: 1,
-      });
-    }
-  }
-
-  const examSessions = Array.from(sessionMap.values()).sort((a, b) =>
-    a.paperCode === b.paperCode
-      ? b.examDate.localeCompare(a.examDate)
-      : a.paperCode.localeCompare(b.paperCode)
-  );
-
   if (!isPlay) {
-    return NextResponse.json(
-      {
-        summary: {
-          generatedFrom: BANK.generatedFrom,
-          totalRawPdfs: BANK.totalRawPdfs,
-          distinctExamPapers: BANK.distinctExamPapers,
-          totalUniqueQuestions: BANK.totalUniqueQuestions,
-          highYieldRepeatQuestions: BANK.highYieldRepeatQuestions,
-        },
-        topics: BANK.topics,
-        papers: BANK.papers,
-        examSessions,
-      },
-      {
-        status: 200,
-        headers: { 'Cache-Control': 'public, max-age=60' },
-      }
-    );
+    return NextResponse.json(CACHED_META_PAYLOAD, {
+      status: 200,
+      headers: { 'Cache-Control': 'public, max-age=300, s-maxage=3600, stale-while-revalidate=86400' },
+    });
   }
 
   const topic = (searchParams.get('topic') || '').trim();

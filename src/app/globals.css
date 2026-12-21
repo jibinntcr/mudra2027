@@ -5,15 +5,23 @@
 @layer base {
   html {
     -webkit-tap-highlight-color: transparent;
-    scroll-behavior: smooth;
-    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
   }
 
   body {
-    @apply bg-parchment-50 text-mudra-950 antialiased overflow-x-hidden;
+    @apply bg-parchment-50 text-mudra-950 antialiased;
     font-family: var(--font-inter), var(--font-malayalam), system-ui, -apple-system, sans-serif;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
-    overscroll-behavior-y: none;
+  }
+
+  /* Eliminate 300ms tap delay & allow vertical scroll swipes starting directly on 3D buttons/cards */
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  [role="button"] {
+    touch-action: manipulation;
   }
 
   h1, h2, h3, .font-serif {
@@ -21,7 +29,7 @@
   }
 }
 
-/* Hide scrollbars on horizontal mobile chip bars while keeping smooth touch momentum scroll */
+/* Hide scrollbars on horizontal mobile chip bars while keeping smooth touch momentum scroll & vertical scroll chaining */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
@@ -29,6 +37,7 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
 }
 
 /* ============================================================================
@@ -38,9 +47,10 @@
 /* Floating 3D Capsule Bottom Dock (iOS / Modern Social Pill Dock Style) */
 .dock-3d-capsule {
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(247, 248, 251, 0.97) 100%);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.95);
+  transform: translateZ(0);
   box-shadow:
     0 18px 38px -8px rgba(11, 25, 44, 0.24),
     0 6px 16px -2px rgba(11, 25, 44, 0.12),

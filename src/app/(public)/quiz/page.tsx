@@ -330,7 +330,7 @@ function QuizLobbyInner() {
                     value={displayName}
                     onChange={(e) => setDisplayName(e.target.value)}
                     placeholder="Enter your name…"
-                    className="w-full rounded-xl border border-mudra-300 bg-parchment-50 px-4 py-3 text-sm font-semibold text-mudra-950 focus:border-[#0b192c] focus:bg-white focus:outline-none"
+                    className="w-full rounded-xl border border-mudra-300 bg-parchment-50 px-4 py-3 text-base sm:text-sm font-semibold text-mudra-950 focus:border-[#0b192c] focus:bg-white focus:outline-none"
                   />
                 </div>
 
