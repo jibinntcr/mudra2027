@@ -60,6 +60,12 @@ export default async function ProtectedLayout({
                   <span>Mudra Quiz</span>
                 </Link>
                 <Link
+                  href="/quiz/departmental-arena"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-400 px-3 py-1.5 text-[#0b192c] hover:brightness-105 transition font-black"
+                >
+                  <span>PSC Timed Arena</span>
+                </Link>
+                <Link
                   href="/quiz/model-exam"
                   className="inline-flex items-center gap-1.5 rounded-xl bg-amber-400/20 border border-amber-400/40 px-3 py-1.5 text-amber-300 hover:bg-amber-400/30 transition font-bold"
                 >

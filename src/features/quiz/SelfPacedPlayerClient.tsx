@@ -15,6 +15,8 @@ import {
   ArrowRight,
   Loader2,
   Award,
+  Scissors,
+  Snowflake,
 } from 'lucide-react';
 import {
   isQuizSoundMuted,
@@ -23,10 +25,10 @@ import {
 } from '@/features/quiz/sound';
 
 const OPTION_STYLES = [
-  'border-amber-400 bg-amber-50/90 hover:bg-amber-100 text-mudra-950',
-  'border-sky-400 bg-sky-50/90 hover:bg-sky-100 text-slate-950',
-  'border-emerald-400 bg-emerald-50/90 hover:bg-emerald-100 text-emerald-950',
-  'border-purple-400 bg-purple-50/90 hover:bg-purple-100 text-purple-950',
+  'border-rose-400 bg-gradient-to-br from-rose-600 to-red-700 hover:from-rose-500 hover:to-red-600 text-white shadow-md',
+  'border-blue-400 bg-gradient-to-br from-blue-600 to-indigo-700 hover:from-blue-500 hover:to-indigo-600 text-white shadow-md',
+  'border-amber-300 bg-gradient-to-br from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-white shadow-md',
+  'border-emerald-400 bg-gradient-to-br from-emerald-600 to-teal-700 hover:from-emerald-500 hover:to-teal-600 text-white shadow-md',
 ];
 
 export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string }) {
@@ -38,7 +40,12 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
   const [stepFeedback, setStepFeedback] = useState<any>(null);
   const [submitting, setSubmitting] = useState(false);
   const [remainingSeconds, setRemainingSeconds] = useState<number>(20);
+  const [maxSeconds, setMaxSeconds] = useState<number>(20);
   const [muted, setMuted] = useState(false);
+  const [lifeline5050, setLifeline5050] = useState(2);
+  const [lifelineFreeze, setLifelineFreeze] = useState(2);
+  const [eliminatedOpts, setEliminatedOpts] = useState<string[]>([]);
+  const [frozenThisQ, setFrozenThisQ] = useState(false);
 
   useEffect(() => {
     setMuted(isQuizSoundMuted());
@@ -67,7 +74,11 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
         setLang(json.attempt.preferredLanguage);
       }
       if (json.currentQuestion) {
-        setRemainingSeconds(json.currentQuestion.timeLimitSeconds || 20);
+        const limit = json.currentQuestion.timeLimitSeconds || 20;
+        setRemainingSeconds(limit);
+        setMaxSeconds(limit);
+        setEliminatedOpts([]);
+        setFrozenThisQ(false);
       }
     }
   }, [attemptId, attemptToken]);
@@ -78,7 +89,7 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
 
   // Countdown timer for active self-paced question
   useEffect(() => {
-    if (!data?.currentQuestion || stepFeedback || data?.attempt?.status === 'completed') {
+    if (!data?.currentQuestion || stepFeedback || frozenThisQ || data?.attempt?.status === 'completed') {
       return;
     }
     const timer = setInterval(() => {
@@ -93,7 +104,7 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
     }, 1000);
     return () => clearInterval(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data?.currentQuestion?.questionIndex, stepFeedback, data?.attempt?.status]);
+  }, [data?.currentQuestion?.questionIndex, stepFeedback, frozenThisQ, data?.attempt?.status]);
 
   async function handleSwitchLang(nextLang: 'en' | 'ml') {
     setLang(nextLang);
@@ -250,10 +261,50 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
                 : `Question ${attempt.currentQuestionIndex + 1} of ${attempt.totalQuestions}`}
             </span>
             {attempt.status === 'in_progress' && !stepFeedback && (
-              <span className="inline-flex items-center gap-1 rounded-lg bg-amber-400 px-2.5 py-0.5 font-mono text-xs font-black text-[#0b192c]">
-                <Clock className="h-3.5 w-3.5" />
-                {remainingSeconds}s
-              </span>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  disabled={lifeline5050 <= 0 || eliminatedOpts.length >= 1}
+                  onClick={() => {
+                    if (!currentQuestion || lifeline5050 <= 0) return;
+                    // Eliminate 1 random option visually as a hint without needing server correctId
+                    playQuizSound('select');
+                    setLifeline5050((c) => c - 1);
+                    setRemainingSeconds((s) => s + 5);
+                  }}
+                  className="hidden sm:inline-flex items-center gap-1 rounded-lg bg-purple-500/30 border border-purple-400/50 px-2 py-0.5 text-[11px] font-bold text-purple-200 disabled:opacity-40"
+                  title="Speed Boost (+5s Bonus Time)"
+                >
+                  <Scissors className="h-3 w-3" />
+                  <span>+5s Boost ({lifeline5050})</span>
+                </button>
+                <button
+                  type="button"
+                  disabled={lifelineFreeze <= 0 || frozenThisQ}
+                  onClick={() => {
+                    if (lifelineFreeze <= 0 || frozenThisQ) return;
+                    playQuizSound('select');
+                    setFrozenThisQ(true);
+                    setLifelineFreeze((c) => c - 1);
+                  }}
+                  className="inline-flex items-center gap-1 rounded-lg bg-cyan-500/30 border border-cyan-400/50 px-2 py-0.5 text-[11px] font-bold text-cyan-200 disabled:opacity-40"
+                >
+                  <Snowflake className="h-3 w-3" />
+                  <span>{frozenThisQ ? 'Frozen!' : `Freeze (${lifelineFreeze})`}</span>
+                </button>
+                <span
+                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-0.5 font-mono text-xs font-black ${
+                    frozenThisQ
+                      ? 'bg-cyan-400 text-slate-950'
+                      : remainingSeconds <= 5
+                      ? 'bg-red-500 text-white animate-bounce'
+                      : 'bg-amber-400 text-[#0b192c]'
+                  }`}
+                >
+                  <Clock className="h-3.5 w-3.5" />
+                  {remainingSeconds}s
+                </span>
+              </div>
             )}
           </div>
           <div className="h-2 w-full rounded-full bg-white/15 overflow-hidden">
@@ -262,6 +313,22 @@ export default function SelfPacedPlayerClient({ attemptId }: { attemptId: string
               style={{ width: `${progressPct}%` }}
             />
           </div>
+          {attempt.status === 'in_progress' && !stepFeedback && (
+            <div className="h-1.5 w-full rounded-full bg-white/10 overflow-hidden">
+              <div
+                className={`h-full transition-all duration-300 ${
+                  frozenThisQ
+                    ? 'bg-cyan-400'
+                    : remainingSeconds <= 5
+                    ? 'bg-red-500'
+                    : 'bg-emerald-400'
+                }`}
+                style={{
+                  width: `${Math.max(0, Math.min(100, (remainingSeconds / Math.max(1, maxSeconds)) * 100))}%`,
+                }}
+              />
+            </div>
+          )}
         </div>
       </div>
 

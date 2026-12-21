@@ -36,8 +36,14 @@ export default async function PublicLayout({
               <span>Mudra Quiz</span>
             </Link>
             <Link
+              href="/quiz/departmental-arena"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-400 px-3 py-1.5 text-xs font-black text-[#0b192c] hover:brightness-105 transition shadow-2xs"
+            >
+              <span>PSC Timed Arena</span>
+            </Link>
+            <Link
               href="/quiz/model-exam"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#0b192c] px-3 py-1.5 text-xs font-bold text-amber-300 hover:bg-mudra-900 transition shadow-2xs"
+              className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-[#0b192c] px-3 py-1.5 text-xs font-bold text-amber-300 hover:bg-mudra-900 transition shadow-2xs"
             >
               <span>100 Model Exam</span>
             </Link>

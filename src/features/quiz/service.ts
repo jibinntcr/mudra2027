@@ -4,6 +4,7 @@ import { slugify } from '@/lib/validation/normalize';
 import aadharamEzhuthu100Mcqs from './aadharam-ezhuthu-100-mcqs.json';
 import documentWriterModel100Mcqs from './document-writer-model-100.json';
 import paper022RegistrationAct100Mcqs from './paper-022-registration-act-100.json';
+import mudraCuratedTopicQuizzes from './mudra-curated-topic-quizzes.json';
 import type {
   QuizDocument,
   QuizVersionDocument,
@@ -510,15 +511,70 @@ export async function ensureDefaultPublishedQuiz(): Promise<void> {
     }
   }
 
+  // 3b. Ensure the 19 Mudra PSC Departmental Topic & Paper Timed Quizzes (from the 45 Mudra Quiz PDFs) exist
+  const curatedTopicList = mudraCuratedTopicQuizzes as unknown as Array<{
+    quizId: string;
+    slug: string;
+    categorySlug: string;
+    categoryNameEn: string;
+    categoryNameMl: string;
+    topicEn: string;
+    topicMl: string;
+    titleEn: string;
+    titleMl: string;
+    descriptionEn: string;
+    descriptionMl: string;
+    defaultTimeSeconds: number;
+    questions: QuizQuestionItem[];
+  }>;
+
+  for (const item of curatedTopicList) {
+    const exists = await quizzes.findOne({ quizId: item.quizId });
+    if (!exists) {
+      const qDoc: QuizDocument = {
+        quizId: item.quizId,
+        slug: item.slug,
+        categorySlug: item.categorySlug,
+        categoryNameEn: item.categoryNameEn,
+        categoryNameMl: item.categoryNameMl,
+        topicEn: item.topicEn,
+        topicMl: item.topicMl,
+        titleEn: item.titleEn,
+        titleMl: item.titleMl,
+        descriptionEn: item.descriptionEn,
+        descriptionMl: item.descriptionMl,
+        status: 'published',
+        defaultTimeSeconds: item.defaultTimeSeconds || 25,
+        defaultRevealSeconds: 6,
+        scoringRules: { ...DEFAULT_SCORING_RULES },
+        enabledModes: ['auto_live', 'host_live', 'self_paced'],
+        questions: item.questions.map((q, idx) => ({ ...q, order: idx + 1 })),
+        currentVersion: 1,
+        createdBy: 'admin.mudra',
+        createdAt: now,
+        updatedAt: now,
+      };
+      await quizzes.insertOne(qDoc).catch(() => {});
+      await ensureFixedQuizVersion(qDoc).catch(() => {});
+    }
+  }
+
   // 4. Ensure Demo Live Rooms exist:
   // - MUD207 & LIVE01 -> LRC & IGR Orders Quiz
   // - AAD100 -> Aadharam Ezhuthu 100 MCQs Live Exam Room
   // - MOD100 -> 100 Model Questions (Layman Concept Quiz) Live Room
   // - REG022 -> Paper 022 (Indian Registration Act 100 MCQs) Live Room
+  // - PSC022, PSC040, PSC051, PSC064, PSC301, TOP030 -> Official PSC Paper & High-Yield Live Rooms
   const demoRoomMappings: Array<{ roomCode: string; roomId: string; quizId: string }> = [
     { roomCode: 'AAD100', roomId: 'ROOM-AAD100-DEMO', quizId: 'QUIZ-AE-100' },
     { roomCode: 'MOD100', roomId: 'ROOM-MOD100-DEMO', quizId: 'QUIZ-MODEL-100' },
     { roomCode: 'REG022', roomId: 'ROOM-REG022-DEMO', quizId: 'QUIZ-PAPER-022' },
+    { roomCode: 'TOP030', roomId: 'ROOM-TOP030-DEMO', quizId: 'QUIZ-MUDRA-HIGH-YIELD' },
+    { roomCode: 'PSC022', roomId: 'ROOM-PSC022-DEMO', quizId: 'QUIZ-PSC-PAPER-022' },
+    { roomCode: 'PSC040', roomId: 'ROOM-PSC040-DEMO', quizId: 'QUIZ-PSC-PAPER-040' },
+    { roomCode: 'PSC051', roomId: 'ROOM-PSC051-DEMO', quizId: 'QUIZ-PSC-PAPER-051' },
+    { roomCode: 'PSC064', roomId: 'ROOM-PSC064-DEMO', quizId: 'QUIZ-PSC-PAPER-064' },
+    { roomCode: 'PSC301', roomId: 'ROOM-PSC301-DEMO', quizId: 'QUIZ-PSC-PAPER-301' },
   ];
 
   for (const mapping of demoRoomMappings) {

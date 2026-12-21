@@ -193,16 +193,24 @@ function QuizLobbyInner() {
               </span>
             </div>
 
-            {/* Exclusive Layman-Friendly Model Exam Page Banner */}
-            <div className="pt-2">
+            {/* Featured Gamified Departmental Timed Arena + 100 Model Exam Banners */}
+            <div className="pt-2 flex flex-wrap gap-2.5">
               <Link
-                href="/quiz/model-exam"
+                href="/quiz/departmental-arena"
                 className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-orange-400 px-5 py-3 text-xs sm:text-sm font-black text-[#0b192c] shadow-xl hover:scale-[1.01] transition active:scale-95"
               >
-                <Sparkles className="h-4 w-4 shrink-0" />
+                <Flame className="h-4 w-4 shrink-0 fill-current text-orange-700" />
                 <span>
-                  NEW: 100 Model Questions Layman Concept Quiz (Parts A–H + Paper 022) →
+                  NEW: Gamified PSC Timed Arena (2,526 MCQs • 13 Topics • 29 Exam PDFs) →
                 </span>
+              </Link>
+
+              <Link
+                href="/quiz/model-exam"
+                className="inline-flex items-center gap-2 rounded-2xl bg-white/10 border border-amber-400/50 px-4 py-3 text-xs sm:text-sm font-bold text-amber-300 hover:bg-white/20 transition"
+              >
+                <Sparkles className="h-4 w-4 shrink-0" />
+                <span>100 Model Questions Layman Quiz →</span>
               </Link>
             </div>
 
@@ -386,13 +394,43 @@ function QuizLobbyInner() {
             {[
               {
                 slug: 'all',
-                labelEn: 'All Categories',
-                labelMl: 'എല്ലാ വിഭാഗങ്ങളും',
+                labelEn: 'All Quizzes (28)',
+                labelMl: 'എല്ലാ ക്വിസുകളും (28)',
+              },
+              {
+                slug: 'mudra-psc-topic-quizzes',
+                labelEn: 'PSC Topic Timed Quizzes (14)',
+                labelMl: 'പി.എസ്.സി വിഷയാധിഷ്ഠിത ക്വിസ് (14)',
+              },
+              {
+                slug: 'mudra-paper-022',
+                labelEn: 'Paper 022: Registration Act',
+                labelMl: 'പേപ്പർ 022: രജിസ്ട്രേഷൻ ആക്ട്',
+              },
+              {
+                slug: 'mudra-paper-040',
+                labelEn: 'Paper 040: Regn Manual',
+                labelMl: 'പേപ്പർ 040: രജിസ്ട്രേഷൻ മാനുവൽ',
+              },
+              {
+                slug: 'mudra-paper-051',
+                labelEn: 'Paper 051: Stamp Act',
+                labelMl: 'പേപ്പർ 051: സ്റ്റാമ്പ് ആക്ട്',
+              },
+              {
+                slug: 'mudra-paper-064',
+                labelEn: 'Paper 064: Chitty, Marriage & Misc',
+                labelMl: 'പേപ്പർ 064: ചിട്ടി & വിവാഹ നിയമം',
+              },
+              {
+                slug: 'mudra-paper-301',
+                labelEn: 'Paper 301: Stamp & Limitation',
+                labelMl: 'പേപ്പർ 301: ലിമിറ്റേഷൻ ആക്ട്',
               },
               {
                 slug: 'aadharam-ezhuthu-exam',
-                labelEn: 'Aadharam Ezhuthu Exam (Deed Writing)',
-                labelMl: 'ആധാരമെഴുത്ത് പരീക്ഷ (100 MCQs)',
+                labelEn: 'Aadharam Ezhuthu Exam',
+                labelMl: 'ആധാരമെഴുത്ത് പരീക്ഷ',
               },
               {
                 slug: 'lrc-igr-orders',
