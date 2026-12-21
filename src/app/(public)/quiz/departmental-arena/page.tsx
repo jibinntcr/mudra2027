@@ -270,13 +270,13 @@ function LanguageToggle3D({
 }) {
   const options: Array<{ id: LangMode; short: string; full: string }> = [
     { id: 'both', short: 'മ+EN', full: 'മലയാളം + EN' },
-    { id: 'ml', short: 'മലയാളം', full: 'മലയാളം' },
+    { id: 'ml', short: 'മല', full: 'മലയാളം' },
     { id: 'en', short: 'EN', full: 'English' },
   ];
 
   return (
     <div
-      className={`inline-flex items-center gap-1 rounded-full p-1 text-[11px] sm:text-xs ${
+      className={`inline-flex items-center gap-0.5 rounded-full p-1 text-[11px] sm:text-xs ${
         dark ? 'seg-3d-dark text-white' : 'seg-3d-light text-mudra-900'
       }`}
     >
@@ -287,7 +287,7 @@ function LanguageToggle3D({
             key={opt.id}
             type="button"
             onClick={() => onChange(opt.id)}
-            className={`rounded-full px-2.5 sm:px-3 py-1 font-black transition ${
+            className={`rounded-full px-2 sm:px-3 py-1 font-black transition ${
               active
                 ? 'btn-3d-amber !shadow-[0_2px_0_0_#b46900]'
                 : dark
@@ -765,19 +765,20 @@ export default function GamifiedTopicTimedArenaPage() {
     maxSecForCurrentQ > 0 ? Math.max(0, Math.min(100, (remainingSec / maxSecForCurrentQ) * 100)) : 0;
 
   return (
-    <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 py-3.5 sm:py-8 space-y-4 sm:space-y-6">
+    <div className="mx-auto w-full min-w-0 max-w-7xl px-3 sm:px-6 lg:px-8 py-3.5 sm:py-8 space-y-4 sm:space-y-6">
       {/* ===================================================================== */}
       {/* SCREEN 1: MOBILE-FIRST 3D TOPIC LAUNCHPAD HUB                         */}
       {/* ===================================================================== */}
       {screen === 'hub' && (
         <>
           {/* Compact 3D Mobile Hero + Officer XP Bar */}
-          <div className="rounded-[28px] bg-gradient-to-br from-[#07111f] via-[#102341] to-[#1a1333] p-4 sm:p-8 text-white shadow-2xl border border-amber-400/30 space-y-3.5 sm:space-y-5">
+          <div className="w-full min-w-0 rounded-[26px] bg-gradient-to-br from-[#07111f] via-[#102341] to-[#1a1333] p-4 sm:p-8 text-white shadow-2xl border border-amber-400/30 space-y-3.5 sm:space-y-5">
             {/* Row 1: Badge + 3D Language Switcher + Sound */}
-            <div className="flex items-center justify-between gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/15 border border-amber-400/40 px-2.5 sm:px-3.5 py-1 text-[11px] sm:text-xs font-black text-amber-300">
-                <Zap className="h-3.5 w-3.5 fill-current text-amber-400" />
-                <span>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/15 border border-amber-400/40 px-2.5 sm:px-3.5 py-1 text-[11px] sm:text-xs font-black text-amber-300">
+                <Zap className="h-3.5 w-3.5 fill-current text-amber-400 shrink-0" />
+                <span className="sm:hidden">13 Topics • 2,526 Qs</span>
+                <span className="hidden sm:inline">
                   {bankSummary?.totalUniqueQuestions?.toLocaleString() || '2,526'} MCQs • 13 Topics
                 </span>
               </span>
@@ -981,25 +982,27 @@ export default function GamifiedTopicTimedArenaPage() {
             </div>
 
             {/* Smooth Horizontal Swipeable 3D Pill Strip (Zero ugly multi-row wrapping on phones!) */}
-            <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1.5 -mx-1 px-1">
-              {TOPIC_DOMAIN_GROUPS.map((grp) => {
-                const active = selectedDomainGroup === grp.key;
-                return (
-                  <button
-                    key={grp.key}
-                    type="button"
-                    onClick={() => {
-                      setSelectedDomainGroup(grp.key);
-                      playQuizSound('select');
-                    }}
-                    className={`shrink-0 rounded-full px-4 py-2 text-xs font-black transition ${
-                      active ? 'btn-3d-dark' : 'btn-3d-white'
-                    }`}
-                  >
-                    {lang === 'ml' ? grp.labelMl : grp.labelEn}
-                  </button>
-                );
-              })}
+            <div className="w-full max-w-full overflow-x-auto no-scrollbar pb-1.5">
+              <div className="inline-flex items-center gap-2 pr-2">
+                {TOPIC_DOMAIN_GROUPS.map((grp) => {
+                  const active = selectedDomainGroup === grp.key;
+                  return (
+                    <button
+                      key={grp.key}
+                      type="button"
+                      onClick={() => {
+                        setSelectedDomainGroup(grp.key);
+                        playQuizSound('select');
+                      }}
+                      className={`shrink-0 rounded-full px-4 py-2 text-xs font-black transition ${
+                        active ? 'btn-3d-dark' : 'btn-3d-white'
+                      }`}
+                    >
+                      {lang === 'ml' ? grp.labelMl : grp.labelEn}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
             {loadingMeta ? (

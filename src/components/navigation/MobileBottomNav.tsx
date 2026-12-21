@@ -239,10 +239,10 @@ export function MobileBottomNav({
       )}
 
       {/* FLOATING 3D CAPSULE PILL DOCK (Matches Reference Screenshot) */}
-      <div className="md:hidden fixed bottom-0 inset-x-0 z-40 pointer-events-none px-3.5 pb-[max(0.65rem,env(safe-area-inset-bottom))]">
+      <div className="md:hidden fixed bottom-0 left-0 right-0 w-full max-w-[100vw] z-40 pointer-events-none px-3 pb-[max(0.65rem,env(safe-area-inset-bottom))]">
         <nav
           aria-label="Mobile 3D Navigation Dock"
-          className="pointer-events-auto mx-auto max-w-[400px] h-[62px] rounded-full dock-3d-capsule px-2 flex items-center justify-between"
+          className="pointer-events-auto mx-auto w-full max-w-[380px] h-[60px] rounded-full dock-3d-capsule px-2.5 flex items-center justify-between"
         >
           {/* Slot 1: Home / Library */}
           <Link
@@ -250,8 +250,8 @@ export function MobileBottomNav({
             aria-label={isSignedIn ? 'Library Home' : 'Home'}
             className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
               isHomeActive
-                ? 'dock-3d-active-pill rounded-full px-5 text-[#0b192c]'
-                : 'w-12 rounded-full text-slate-800 hover:bg-slate-100/70'
+                ? 'dock-3d-active-pill rounded-full px-4 text-[#0b192c]'
+                : 'w-11 rounded-full text-slate-800 hover:bg-slate-100/70'
             }`}
           >
             <Home
@@ -267,12 +267,12 @@ export function MobileBottomNav({
             aria-label="Topic Timed Quiz Arena"
             className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
               isArenaActive
-                ? 'dock-3d-active-pill rounded-full px-5 text-[#0b192c]'
-                : 'w-12 rounded-full text-slate-800 hover:bg-slate-100/70'
+                ? 'dock-3d-active-pill rounded-full px-4 text-[#0b192c]'
+                : 'w-11 rounded-full text-slate-800 hover:bg-slate-100/70'
             }`}
           >
             <span
-              className={`flex h-[24px] w-[24px] items-center justify-center rounded-[7px] border-2 ${
+              className={`flex h-[23px] w-[23px] items-center justify-center rounded-[7px] border-2 ${
                 isArenaActive
                   ? 'border-[#0b192c] bg-[#0b192c] text-amber-300'
                   : 'border-slate-900 text-slate-900'
@@ -288,12 +288,12 @@ export function MobileBottomNav({
             aria-label="Live Quiz Rooms"
             className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
               isLiveQuizActive
-                ? 'dock-3d-active-pill rounded-full px-5 text-[#0b192c]'
-                : 'w-12 rounded-full text-slate-800 hover:bg-slate-100/70'
+                ? 'dock-3d-active-pill rounded-full px-4 text-[#0b192c]'
+                : 'w-11 rounded-full text-slate-800 hover:bg-slate-100/70'
             }`}
           >
             <Send
-              className="h-[21px] w-[21px] -rotate-12"
+              className="h-[20px] w-[20px] -rotate-12"
               strokeWidth={isLiveQuizActive ? 2.5 : 2}
             />
           </Link>
@@ -304,12 +304,12 @@ export function MobileBottomNav({
             aria-label={isSignedIn ? 'Search Library' : '100 Model Exam Lookup'}
             className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
               isSearchActive
-                ? 'dock-3d-active-pill rounded-full px-5 text-[#0b192c]'
-                : 'w-12 rounded-full text-slate-800 hover:bg-slate-100/70'
+                ? 'dock-3d-active-pill rounded-full px-4 text-[#0b192c]'
+                : 'w-11 rounded-full text-slate-800 hover:bg-slate-100/70'
             }`}
           >
             <Search
-              className="h-[22px] w-[22px]"
+              className="h-[21px] w-[21px]"
               strokeWidth={isSearchActive ? 2.6 : 2.1}
             />
           </Link>
@@ -321,11 +321,11 @@ export function MobileBottomNav({
             aria-label="Open Mudra Quick Menu & Categories"
             className={`relative flex items-center justify-center h-11 transition-all duration-150 active:scale-90 ${
               drawerOpen
-                ? 'dock-3d-active-pill rounded-full px-3.5'
-                : 'w-12 rounded-full'
+                ? 'dock-3d-active-pill rounded-full px-3'
+                : 'w-11 rounded-full'
             }`}
           >
-            <div className="relative h-9 w-9 rounded-full bg-[#0b192c] p-0.5 ring-2 ring-slate-200 shadow-md overflow-visible">
+            <div className="relative h-8 w-8 rounded-full bg-[#0b192c] p-0.5 ring-2 ring-slate-200 shadow-md overflow-visible">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/mudrapublications_logo.jpeg"
@@ -333,7 +333,7 @@ export function MobileBottomNav({
                 className="h-full w-full rounded-full object-cover"
               />
               <span
-                className={`absolute -bottom-0.5 -right-0.5 h-3 w-3 rounded-full ring-2 ring-white ${
+                className={`absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full ring-2 ring-white ${
                   isSignedIn ? 'bg-emerald-500' : 'bg-[#ff4d4f]'
                 }`}
               />

@@ -12,9 +12,9 @@ export default async function PublicLayout({
   const user = await getCurrentUser();
 
   return (
-    <div className="min-h-dvh flex flex-col pb-24 md:pb-0">
+    <div className="min-h-dvh w-full max-w-[100vw] overflow-x-clip flex flex-col pb-24 md:pb-0">
       {/* App-Like Sticky Top Header with Official Mudra Logo */}
-      <header className="border-b border-mudra-200/80 bg-white/95 backdrop-blur-md sticky top-0 z-30 shadow-xs">
+      <header className="w-full border-b border-mudra-200/80 bg-white/95 backdrop-blur-md sticky top-0 z-30 shadow-xs">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3.5 py-2.5 sm:px-6 sm:py-3 lg:px-8">
           <Link href="/" className="group focus:outline-none min-w-0">
             <MudraBrandLogo
@@ -37,7 +37,7 @@ export default async function PublicLayout({
             </Link>
             <Link
               href="/quiz/departmental-arena"
-              className="btn-3d-amber inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-black"
+              className="hidden sm:inline-flex btn-3d-amber items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-black"
             >
               <span>Topic Quiz</span>
             </Link>
@@ -85,7 +85,7 @@ export default async function PublicLayout({
         </div>
       </header>
 
-      <main className="flex-1">{children}</main>
+      <main className="flex-1 min-w-0 w-full">{children}</main>
 
       {/* Public Footer with Official Mudra Logo */}
       <footer className="border-t border-mudra-800 bg-[#0b192c] text-parchment-200">

@@ -16,7 +16,7 @@ export default async function ProtectedLayout({
   const user = await requireServerUser({ allowPendingPasswordChange: true });
 
   return (
-    <div className="min-h-dvh flex flex-col bg-parchment-50 pb-24 md:pb-0">
+    <div className="min-h-dvh w-full max-w-[100vw] overflow-x-clip flex flex-col bg-parchment-50 pb-24 md:pb-0">
       {/* Authenticated Mudra Top Navigation with Official Emblem */}
       <header className="bg-[#0b192c] text-parchment-100 border-b border-mudra-800 sticky top-0 z-30 shadow-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2.5 px-3.5 py-2.5 sm:px-6 sm:py-3 lg:px-8">
@@ -111,7 +111,7 @@ export default async function ProtectedLayout({
         </div>
       </header>
 
-      <main className="flex-1">{children}</main>
+      <main className="flex-1 min-w-0 w-full">{children}</main>
 
       <footer className="hidden md:block border-t border-mudra-200 bg-white py-6 text-xs text-mudra-700">
         <div className="mx-auto flex max-w-7xl flex-col sm:flex-row items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">

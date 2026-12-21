@@ -155,7 +155,7 @@ function QuizLobbyInner() {
   }
 
   return (
-    <div className="mx-auto max-w-6xl px-3 sm:px-6 lg:px-8 py-4 sm:py-10 space-y-6 sm:space-y-8">
+    <div className="mx-auto w-full min-w-0 max-w-6xl px-3 sm:px-6 lg:px-8 py-4 sm:py-10 space-y-6 sm:space-y-8">
       {/* Top Arena Hero + Room Code Join Card */}
       <div className="rounded-[28px] bg-gradient-to-br from-[#0b192c] via-[#132743] to-mudra-950 p-4 sm:p-10 text-white shadow-2xl border border-amber-400/20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-8 items-center">
@@ -392,8 +392,9 @@ function QuizLobbyInner() {
           </div>
 
           {/* Horizontal Swipeable 3D Topic Filter Pills on Mobile */}
-          <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1.5 -mx-1 px-1">
-            {[
+          <div className="w-full max-w-full overflow-x-auto no-scrollbar pb-1.5">
+            <div className="inline-flex items-center gap-2 pr-2">
+              {[
               {
                 slug: 'all',
                 labelEn: 'All Topics (23)',
@@ -449,6 +450,7 @@ function QuizLobbyInner() {
                 </button>
               );
             })}
+            </div>
           </div>
         </div>
 
